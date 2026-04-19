@@ -3,24 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Jana Cafetería Ibiza — Tu cafetería de confianza en el corazón de Ibiza. Café de calidad, comida saludable y el mejor ambiente mediterráneo." />
-  <meta name="keywords" content="cafetería Ibiza, café Ibiza, breakfast Ibiza, comida saludable, Jana cafetería" />
-  <meta name="author" content="Jana Cafetería" />
-  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Jana Cafetería Ibiza — Tu rincón mediterráneo en el corazón de Ibiza. Café, brunch y el mejor ambiente con vistas al mar." />
+  <meta name="keywords" content="cafetería Ibiza, brunch Ibiza, café mar, vista al mar Ibiza, Jana cafetería" />
   
   <!-- Open Graph -->
-  <meta property="og:title" content="Jana Cafetería — Ibiza" />
-  <meta property="og:description" content="Tu cafetería de confianza en el corazón de Ibiza. Café de calidad y comida saludable." />
-  <meta property="og:image" content="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80" />
+  <meta property="og:title" content="Jana Cafetería — Ibiza ☀️🌊" />
+  <meta property="og:description" content="Tu rincón mediterráneo en el corazón de Ibiza. Café, brunch y el mejor ambiente con vistas al mar." />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=1200&q=80" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://atyflo-collab.github.io/jana-cafeteria-ibiza/" />
   
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Jana Cafetería — Ibiza" />
-  <meta name="twitter:description" content="Tu cafetería de confianza en el corazón de Ibiza." />
-  
-  <title>Jana Cafetería — Ibiza ☕</title>
+  <title>Jana Cafetería ☀️🌊 Ibiza</title>
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,30 +26,27 @@
   
   <style>
     /* ═══════════════════════════════════════════
-       VARIABLES & RESET
+       VARIABLES
     ═══════════════════════════════════════════ */
     :root {
-      --sand:        #F7F0E6;
-      --sand-dk:     #EDE4D3;
-      --sand-lt:     #FDFAF5;
-      --ocean:       #2E86AB;
-      --ocean-dk:    #1B4965;
-      --ocean-lt:    #E8F4F8;
-      --terracotta:  #C65D3B;
-      --terracotta-lt:#F5E6E0;
-      --sunset:      #E8A87C;
-      --palm:        #3D8B6E;
-      --palm-lt:     #E0F2EB;
-      --gold:        #D4A843;
-      --gold-lt:     #FBF3E0;
-      --text:        #1A1A2E;
-      --text-soft:   #5A5A7A;
-      --text-muted:  #9090A8;
+      --sand:        #FAF3E8;
+      --sand-dk:     #EDD9C0;
+      --ocean:       #0077B6;
+      --ocean-lt:    #90E0EF;
+      --ocean-dk:    #023E8A;
+      --terracotta:  #E76F51;
+      --terracotta-lt:#F4A896;
+      --palm:        #2D6A4F;
+      --palm-lt:     #D8F3DC;
+      --gold:        #E9C46A;
+      --gold-lt:     #FFF1BD;
       --white:       #FFFFFF;
+      --text:        #1A1A1A;
+      --text-soft:   #5A5A5A;
+      --text-muted:  #999999;
       --shadow-sm:   0 2px 8px rgba(0,0,0,0.06);
       --shadow-md:   0 8px 32px rgba(0,0,0,0.10);
       --shadow-lg:   0 20px 60px rgba(0,0,0,0.15);
-      --shadow-xl:   0 40px 100px rgba(0,0,0,0.20);
       --radius-sm:   8px;
       --radius-md:   16px;
       --radius-lg:   24px;
@@ -66,7 +55,6 @@
       --font-display: 'Playfair Display', Georgia, serif;
       --font-body:    'Lato', system-ui, sans-serif;
       --font-script:  'Great Vibes', cursive;
-      --font-mono:    'Fira Code', monospace;
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -80,50 +68,14 @@
       overflow-x: hidden;
     }
 
-    /* Premium Scrollbar */
     ::-webkit-scrollbar { width: 8px; }
     ::-webkit-scrollbar-track { background: var(--sand-dk); }
     ::-webkit-scrollbar-thumb { background: var(--ocean); border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--ocean-dk); }
 
     /* ═══════════════════════════════════════════
-       UTILITY CLASSES
+       UTILITIES
     ═══════════════════════════════════════════ */
     .container { max-width: 1240px; margin: 0 auto; padding: 0 2rem; }
-    .section-label {
-      font-family: var(--font-mono);
-      font-size: 0.75rem;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--terracotta);
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.75rem;
-    }
-    .section-label::before {
-      content: '';
-      width: 24px;
-      height: 2px;
-      background: var(--terracotta);
-    }
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(2rem, 4vw, 3.2rem);
-      font-weight: 900;
-      line-height: 1.15;
-      color: var(--text);
-    }
-    .section-title em {
-      font-style: italic;
-      color: var(--ocean);
-    }
-    .section-desc {
-      font-size: 1.05rem;
-      color: var(--text-soft);
-      max-width: 580px;
-      margin-top: 0.75rem;
-    }
     .tag {
       display: inline-flex;
       align-items: center;
@@ -134,10 +86,10 @@
       font-weight: 700;
       letter-spacing: 0.04em;
     }
-    .tag-ocean  { background: var(--ocean-lt);  color: var(--ocean); }
+    .tag-ocean  { background: rgba(0,119,182,0.12); color: var(--ocean); }
     .tag-palm   { background: var(--palm-lt);   color: var(--palm); }
-    .tag-sunset { background: var(--terracotta-lt); color: var(--terracotta); }
-    .tag-gold   { background: var(--gold-lt);   color: var(--gold); }
+    .tag-terra  { background: var(--terracotta-lt); color: var(--terracotta); }
+    .tag-gold   { background: var(--gold-lt);   color: #9A7B2A; }
     .btn {
       display: inline-flex;
       align-items: center;
@@ -154,26 +106,238 @@
       white-space: nowrap;
     }
     .btn-primary {
-      background: linear-gradient(135deg, var(--ocean) 0%, var(--ocean-dk) 100%);
+      background: linear-gradient(135deg, var(--terracotta) 0%, #c1442a 100%);
       color: white;
-      box-shadow: 0 4px 20px rgba(46,134,171,0.35);
+      box-shadow: 0 4px 20px rgba(231,111,81,0.40);
     }
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(46,134,171,0.45);
+      box-shadow: 0 8px 30px rgba(231,111,81,0.50);
     }
     .btn-outline {
-      background: transparent;
-      color: var(--ocean);
-      border: 2px solid var(--ocean);
+      background: rgba(255,255,255,0.15);
+      color: white;
+      border: 2px solid rgba(255,255,255,0.5);
+      backdrop-filter: blur(10px);
     }
-    .btn-outline:hover { background: var(--ocean); color: white; }
+    .btn-outline:hover { background: rgba(255,255,255,0.3); }
     .btn-ghost {
-      background: var(--white);
-      color: var(--text);
-      box-shadow: var(--shadow-sm);
+      background: rgba(255,255,255,0.20);
+      color: white;
+      backdrop-filter: blur(10px);
+      border: 2px solid rgba(255,255,255,0.4);
     }
-    .btn-ghost:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .btn-ghost:hover { background: rgba(255,255,255,0.35); }
+    .btn-ibiza {
+      background: linear-gradient(135deg, var(--ocean) 0%, var(--ocean-dk) 100%);
+      color: white;
+      box-shadow: 0 4px 20px rgba(0,119,182,0.35);
+    }
+    .btn-ibiza:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,119,182,0.50);
+    }
+
+    /* ═══════════════════════════════════════════
+       VIDEO HERO — IBIZA WAVES
+    ═══════════════════════════════════════════ */
+    .video-hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .video-hero video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .video-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(0,0,0,0.2) 0%,
+        rgba(0,60,100,0.55) 50%,
+        rgba(0,40,70,0.75) 100%
+      );
+      z-index: 1;
+    }
+    .video-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: white;
+      padding: 0 2rem;
+      max-width: 800px;
+    }
+
+    /* The Logo */
+    .logo-main {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 2.5rem;
+      animation: fadeInDown 1s ease both;
+    }
+    .logo-icon {
+      width: 90px;
+      height: 90px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.8rem;
+      margin-bottom: 1rem;
+      backdrop-filter: blur(15px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+    }
+    .logo-script {
+      font-family: var(--font-script);
+      font-size: 1.1rem;
+      opacity: 0.9;
+      letter-spacing: 0.05em;
+      color: rgba(255,255,255,0.9);
+    }
+    .logo-script span {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 3.2rem;
+      font-weight: 900;
+      font-style: italic;
+      background: linear-gradient(135deg, #FFE8D6, #FFD166);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.1;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-tagline {
+      font-size: clamp(0.9rem, 2vw, 1.1rem);
+      font-weight: 300;
+      opacity: 0.88;
+      max-width: 480px;
+      margin: 0 auto 2.5rem;
+      line-height: 1.8;
+      animation: fadeInUp 1s ease 0.3s both;
+    }
+    .hero-open-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 0.5rem 1.25rem;
+      border-radius: 100px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 1s ease 0.5s both;
+    }
+    .hero-open-badge .dot {
+      width: 8px; height: 8px;
+      background: #6EE7B7;
+      border-radius: 50%;
+      animation: pulse-dot 2s ease-in-out infinite;
+    }
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.4); }
+    }
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      animation: fadeInUp 1s ease 0.7s both;
+    }
+    .hero-stats {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      animation: fadeInUp 1s ease 0.9s both;
+    }
+    .hero-stat { text-align: center; color: rgba(255,255,255,0.9); }
+    .hero-stat-num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 900;
+      display: block;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      opacity: 0.7;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .hero-divider {
+      width: 1px;
+      height: 40px;
+      background: rgba(255,255,255,0.25);
+    }
+    .scroll-hint {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      color: rgba(255,255,255,0.7);
+      font-size: 0.75rem;
+      text-align: center;
+      animation: fadeInUp 1s ease 1.2s both;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .scroll-arrow {
+      width: 24px;
+      height: 24px;
+      border-right: 2px solid rgba(255,255,255,0.5);
+      border-bottom: 2px solid rgba(255,255,255,0.5);
+      transform: rotate(45deg);
+      animation: bounce-down 1.5s ease-in-out infinite;
+    }
+    @keyframes bounce-down {
+      0%, 100% { transform: rotate(45deg) translateY(0); }
+      50% { transform: rotate(45deg) translateY(6px); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ═══════════════════════════════════════════
+       IBIZA BANNER
+    ═══════════════════════════════════════════ */
+    .ibiza-banner {
+      background: linear-gradient(135deg, var(--ocean) 0%, var(--ocean-dk) 100%);
+      color: white;
+      text-align: center;
+      padding: 1rem 2rem;
+      font-size: 0.9rem;
+      font-weight: 400;
+      letter-spacing: 0.03em;
+    }
+    .ibiza-banner strong { font-weight: 700; }
 
     /* ═══════════════════════════════════════════
        NAVIGATION
@@ -186,9 +350,8 @@
       transition: var(--transition);
     }
     .navbar.scrolled {
-      background: rgba(247,240,230,0.92);
+      background: rgba(250,243,232,0.95);
       backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
       box-shadow: 0 2px 30px rgba(0,0,0,0.08);
       padding: 0.75rem 0;
     }
@@ -207,24 +370,19 @@
     }
     .navbar.scrolled .nav-logo { color: var(--text); }
     .nav-logo-icon {
-      width: 44px; height: 44px;
-      background: linear-gradient(135deg, var(--terracotta), var(--sunset));
-      border-radius: 12px;
+      width: 40px; height: 40px;
+      background: linear-gradient(135deg, var(--terracotta), #c1442a);
+      border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.3rem;
+      font-size: 1.2rem;
       box-shadow: 0 4px 15px rgba(198,93,59,0.3);
     }
     .nav-logo-text {
       font-family: var(--font-display);
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 700;
-    }
-    .nav-logo-script {
-      font-family: var(--font-script);
-      font-size: 0.9rem;
-      opacity: 0.7;
     }
     .nav-links {
       display: flex;
@@ -233,7 +391,7 @@
       list-style: none;
     }
     .nav-links a {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 600;
       color: rgba(255,255,255,0.85);
       text-decoration: none;
@@ -251,7 +409,7 @@
       border-radius: var(--radius-xl) !important;
       box-shadow: 0 4px 15px rgba(198,93,59,0.3);
     }
-    .nav-links .nav-cta:hover { background: var(--sunset) !important; transform: translateY(-1px); }
+    .nav-links .nav-cta:hover { background: #c1442a !important; transform: translateY(-1px); }
     .nav-mobile-toggle {
       display: none;
       background: none;
@@ -261,122 +419,6 @@
       padding: 0.5rem;
     }
     .navbar.scrolled .nav-mobile-toggle { color: var(--text); }
-
-    /* ═══════════════════════════════════════════
-       HERO
-    ═══════════════════════════════════════════ */
-    .hero {
-      position: relative;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      background:
-        linear-gradient(160deg, rgba(27,73,101,0.7) 0%, rgba(198,93,59,0.45) 100%),
-        url('https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=1800&q=80') center/cover no-repeat fixed;
-      overflow: hidden;
-    }
-    .hero::before {
-      content: '';
-      position: absolute;
-      bottom: -2px; left: 0; right: 0;
-      height: 120px;
-      background: linear-gradient(to top, var(--sand), transparent);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      color: white;
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 8rem 2rem 6rem;
-    }
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(255,255,255,0.15);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255,255,255,0.25);
-      padding: 0.5rem 1.25rem;
-      border-radius: 100px;
-      font-size: 0.82rem;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      margin-bottom: 2rem;
-      animation: fadeInDown 0.8s ease both;
-    }
-    .hero-badge-dot {
-      width: 8px; height: 8px;
-      background: #6EE7B7;
-      border-radius: 50%;
-      animation: pulse-dot 2s ease-in-out infinite;
-    }
-    @keyframes pulse-dot {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(1.3); }
-    }
-    .hero h1 {
-      font-family: var(--font-display);
-      font-size: clamp(3rem, 7vw, 5.5rem);
-      font-weight: 900;
-      line-height: 1.05;
-      margin-bottom: 1.5rem;
-      animation: fadeInUp 0.8s ease 0.2s both;
-    }
-    .hero h1 em {
-      font-style: italic;
-      background: linear-gradient(135deg, var(--sunset), var(--gold));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-    .hero-subtitle {
-      font-size: clamp(1rem, 2vw, 1.25rem);
-      font-weight: 300;
-      opacity: 0.88;
-      max-width: 520px;
-      margin: 0 auto 2.5rem;
-      line-height: 1.8;
-      animation: fadeInUp 0.8s ease 0.4s both;
-    }
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-      animation: fadeInUp 0.8s ease 0.6s both;
-    }
-    .hero-stats {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 2.5rem;
-      margin-top: 3rem;
-      animation: fadeInUp 0.8s ease 0.8s both;
-    }
-    .hero-stat {
-      text-align: center;
-      color: rgba(255,255,255,0.9);
-    }
-    .hero-stat-num {
-      font-family: var(--font-display);
-      font-size: 2rem;
-      font-weight: 900;
-      display: block;
-    }
-    .hero-stat-label {
-      font-size: 0.78rem;
-      opacity: 0.7;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-    .hero-stat-divider {
-      width: 1px;
-      height: 40px;
-      background: rgba(255,255,255,0.25);
-    }
 
     /* ═══════════════════════════════════════════
        FEATURES BAR
@@ -409,26 +451,17 @@
       flex-shrink: 0;
       font-size: 1.3rem;
     }
-    .feature-icon.blue  { background: var(--ocean-lt);  color: var(--ocean); }
+    .feature-icon.blue  { background: rgba(0,119,182,0.1); color: var(--ocean); }
     .feature-icon.green { background: var(--palm-lt);    color: var(--palm); }
     .feature-icon.orange{ background: var(--terracotta-lt); color: var(--terracotta); }
-    .feature-icon.gold  { background: var(--gold-lt);    color: var(--gold); }
-    .feature-item h4 {
-      font-size: 0.92rem;
-      font-weight: 700;
-      margin-bottom: 0.1rem;
-    }
-    .feature-item p {
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    .feature-icon.gold  { background: var(--gold-lt);    color: #9A7B2A; }
+    .feature-item h4 { font-size: 0.92rem; font-weight: 700; margin-bottom: 0.1rem; }
+    .feature-item p { font-size: 0.78rem; color: var(--text-muted); }
 
     /* ═══════════════════════════════════════════
        ABOUT SECTION
     ═══════════════════════════════════════════ */
-    .about-section {
-      padding: 6rem 0;
-    }
+    .about-section { padding: 6rem 0; }
     .about-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -440,17 +473,17 @@
       height: 560px;
     }
     .about-img-main {
-      width: 75%;
-      height: 420px;
+      width: 72%;
+      height: 400px;
       object-fit: cover;
       border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-xl);
+      box-shadow: var(--shadow-lg);
       position: absolute;
       top: 0; left: 0;
     }
     .about-img-float {
-      width: 52%;
-      height: 280px;
+      width: 50%;
+      height: 260px;
       object-fit: cover;
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-lg);
@@ -458,12 +491,12 @@
       bottom: 0; right: 0;
       border: 6px solid var(--sand);
     }
-    .about-experience {
+    .about-exp-badge {
       position: absolute;
-      bottom: 100px; left: 0;
+      bottom: 80px; left: 0;
       background: var(--ocean);
       color: white;
-      padding: 1.25rem 1.75rem;
+      padding: 1rem 1.5rem;
       border-radius: var(--radius-md);
       text-align: center;
       box-shadow: var(--shadow-lg);
@@ -471,23 +504,19 @@
     }
     .about-exp-num {
       font-family: var(--font-display);
-      font-size: 2.5rem;
+      font-size: 2.2rem;
       font-weight: 900;
       display: block;
       line-height: 1;
     }
     .about-exp-label {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       opacity: 0.85;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
-    .about-text .section-title { margin-bottom: 1.5rem; }
-    .about-text p {
-      color: var(--text-soft);
-      margin-bottom: 1.25rem;
-      font-size: 1.02rem;
-    }
+    .about-text .section-title { margin-bottom: 1.5rem; font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 900; line-height: 1.15; }
+    .about-text p { color: var(--text-soft); margin-bottom: 1.25rem; font-size: 1.02rem; }
     .about-highlights {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -502,13 +531,28 @@
       font-weight: 600;
       color: var(--text);
     }
-    .about-highlight i {
-      color: var(--palm);
-      flex-shrink: 0;
+    .about-highlight span { font-size: 1.2rem; }
+    .section-label {
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      font-weight: 700;
+    }
+    .section-label::before {
+      content: '';
+      width: 24px;
+      height: 2px;
+      background: var(--terracotta);
     }
 
     /* ═══════════════════════════════════════════
-       MENU SECTION
+       MENU SECTION — REAL IBIZAN FOOD
     ═══════════════════════════════════════════ */
     .menu-section {
       padding: 6rem 0;
@@ -518,7 +562,7 @@
       text-align: center;
       margin-bottom: 3.5rem;
     }
-    .menu-header .section-desc { margin: 0.75rem auto 0; }
+    .menu-header .section-desc { margin: 0.75rem auto 0; color: var(--text-soft); }
     .menu-tabs {
       display: flex;
       align-items: center;
@@ -544,18 +588,18 @@
       background: var(--ocean);
       border-color: var(--ocean);
       color: white;
-      box-shadow: 0 4px 15px rgba(46,134,171,0.3);
+      box-shadow: 0 4px 15px rgba(0,119,182,0.3);
     }
     .menu-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
       gap: 1.5rem;
     }
     .menu-card {
-      background: var(--sand-lt);
+      background: var(--sand);
       border: 1px solid var(--sand-dk);
       border-radius: var(--radius-lg);
-      padding: 1.75rem;
+      padding: 1.5rem;
       transition: var(--transition);
       cursor: default;
     }
@@ -564,51 +608,35 @@
       box-shadow: var(--shadow-md);
       transform: translateY(-3px);
     }
-    .menu-card-header {
+    .menu-card-top {
       display: flex;
       align-items: flex-start;
       justify-content: space-between;
       margin-bottom: 0.75rem;
     }
-    .menu-card-emoji { font-size: 2.2rem; }
+    .menu-card-emoji { font-size: 2rem; }
     .menu-card-price {
       font-family: var(--font-display);
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 900;
       color: var(--terracotta);
     }
-    .menu-card h4 {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 0.4rem;
-    }
-    .menu-card p {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
+    .menu-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 0.3rem; }
+    .menu-card p { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
     .menu-card-footer {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-top: 1rem;
+      margin-top: 0.75rem;
       padding-top: 0.75rem;
       border-top: 1px solid var(--sand-dk);
     }
-    .menu-card-badge {
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 0.2rem 0.65rem;
-      border-radius: 100px;
-    }
+    .menu-card-badge { font-size: 0.7rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 100px; }
 
     /* ═══════════════════════════════════════════
-       BLOG SECTION (PREMIUM)
+       BLOG SECTION
     ═══════════════════════════════════════════ */
-    .blog-section {
-      padding: 6rem 0;
-      background: var(--sand);
-    }
+    .blog-section { padding: 6rem 0; background: var(--sand); }
     .blog-header {
       display: flex;
       align-items: flex-end;
@@ -635,11 +663,7 @@
       transition: var(--transition);
     }
     .blog-filter:hover { border-color: var(--ocean); color: var(--ocean); }
-    .blog-filter.active {
-      background: var(--ocean);
-      border-color: var(--ocean);
-      color: white;
-    }
+    .blog-filter.active { background: var(--ocean); border-color: var(--ocean); color: white; }
     .blog-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -655,10 +679,7 @@
       cursor: pointer;
       border: 1px solid rgba(0,0,0,0.04);
     }
-    .blog-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-xl);
-    }
+    .blog-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
     .blog-card-img {
       width: 100%;
       height: 200px;
@@ -666,50 +687,42 @@
       transition: transform 0.5s ease;
     }
     .blog-card:hover .blog-card-img { transform: scale(1.05); }
-    .blog-card-img-wrap {
-      overflow: hidden;
-      position: relative;
-    }
+    .blog-card-img-wrap { overflow: hidden; position: relative; }
     .blog-card-category {
       position: absolute;
-      top: 1rem; left: 1rem;
-      padding: 0.3rem 0.85rem;
+      top: 0.75rem; left: 0.75rem;
+      padding: 0.3rem 0.8rem;
       border-radius: 100px;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       letter-spacing: 0.05em;
-      text-transform: uppercase;
       backdrop-filter: blur(10px);
     }
-    .blog-card-body { padding: 1.5rem; }
+    .blog-card-body { padding: 1.25rem; }
     .blog-card-meta {
       display: flex;
       align-items: center;
       gap: 1rem;
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: var(--text-muted);
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
     }
-    .blog-card-meta span {
-      display: flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
+    .blog-card-meta span { display: flex; align-items: center; gap: 0.3rem; }
     .blog-card h3 {
       font-family: var(--font-display);
-      font-size: 1.15rem;
+      font-size: 1.1rem;
       font-weight: 700;
-      line-height: 1.35;
-      margin-bottom: 0.6rem;
+      line-height: 1.3;
+      margin-bottom: 0.5rem;
       color: var(--text);
       transition: color 0.3s;
     }
     .blog-card:hover h3 { color: var(--ocean); }
     .blog-card-excerpt {
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       color: var(--text-soft);
-      line-height: 1.6;
-      margin-bottom: 1rem;
+      line-height: 1.55;
+      margin-bottom: 0.75rem;
       display: -webkit-box;
       -webkit-line-clamp: 3;
       -webkit-box-orient: vertical;
@@ -719,26 +732,15 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-top: 1rem;
+      padding-top: 0.75rem;
       border-top: 1px solid var(--sand-dk);
     }
-    .blog-card-rating {
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-    }
-    .stars-display { color: var(--gold); font-size: 0.85rem; letter-spacing: 1px; }
-    .rating-count { font-size: 0.75rem; color: var(--text-muted); }
-    .read-time {
-      font-size: 0.75rem;
-      color: var(--text-muted);
-      display: flex;
-      align-items: center;
-      gap: 0.3rem;
-    }
+    .stars-display { color: var(--gold); font-size: 0.8rem; letter-spacing: 1px; }
+    .rating-count { font-size: 0.72rem; color: var(--text-muted); }
+    .read-time { font-size: 0.72rem; color: var(--text-muted); display: flex; align-items: center; gap: 0.25rem; }
 
     /* ═══════════════════════════════════════════
-       BLOG MODAL (ARTICLE VIEWER)
+       BLOG MODAL
     ═══════════════════════════════════════════ */
     .blog-modal-overlay {
       position: fixed;
@@ -754,10 +756,7 @@
       visibility: hidden;
       transition: var(--transition);
     }
-    .blog-modal-overlay.open {
-      opacity: 1;
-      visibility: visible;
-    }
+    .blog-modal-overlay.open { opacity: 1; visibility: visible; }
     .blog-modal {
       background: var(--white);
       border-radius: var(--radius-xl);
@@ -769,9 +768,7 @@
       transform: translateY(30px) scale(0.97);
       transition: var(--transition);
     }
-    .blog-modal-overlay.open .blog-modal {
-      transform: translateY(0) scale(1);
-    }
+    .blog-modal-overlay.open .blog-modal { transform: translateY(0) scale(1); }
     .blog-modal-close {
       position: sticky;
       top: 1rem;
@@ -792,7 +789,7 @@
     .blog-modal-close:hover { background: var(--sand-dk); transform: rotate(90deg); }
     .blog-modal-hero {
       width: 100%;
-      height: 340px;
+      height: 320px;
       object-fit: cover;
       border-radius: var(--radius-xl) var(--radius-xl) 0 0;
     }
@@ -801,40 +798,34 @@
       display: flex;
       align-items: center;
       gap: 1.5rem;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-muted);
       margin-bottom: 1.5rem;
     }
     .blog-modal-meta span { display: flex; align-items: center; gap: 0.3rem; }
     .blog-modal h2 {
       font-family: var(--font-display);
-      font-size: 2.1rem;
+      font-size: 2rem;
       font-weight: 900;
       line-height: 1.2;
       margin-bottom: 1.25rem;
       color: var(--text);
     }
-    .blog-modal-content {
-      font-size: 1.02rem;
-      line-height: 1.85;
-      color: var(--text-soft);
-    }
+    .blog-modal-content { font-size: 1rem; line-height: 1.85; color: var(--text-soft); }
     .blog-modal-content p { margin-bottom: 1.25rem; }
     .blog-modal-content h3 {
       font-family: var(--font-display);
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       font-weight: 700;
       color: var(--text);
       margin: 2rem 0 0.75rem;
     }
-    .blog-modal-content ul, .blog-modal-content ol {
-      margin: 1rem 0 1.25rem 1.5rem;
-    }
+    .blog-modal-content ul, .blog-modal-content ol { margin: 1rem 0 1.25rem 1.5rem; }
     .blog-modal-content li { margin-bottom: 0.5rem; }
     .blog-modal-content blockquote {
       border-left: 4px solid var(--ocean);
       padding: 1rem 1.5rem;
-      background: var(--ocean-lt);
+      background: rgba(0,119,182,0.07);
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
       font-style: italic;
       color: var(--ocean-dk);
@@ -850,25 +841,12 @@
       align-items: flex-start;
     }
     .blog-modal-tip-icon { font-size: 1.5rem; flex-shrink: 0; }
-    .blog-modal-tip p { margin: 0; font-size: 0.92rem; }
+    .blog-modal-tip p { margin: 0; font-size: 0.9rem; }
 
     /* Feedback */
-    .blog-feedback {
-      margin-top: 2.5rem;
-      padding-top: 2rem;
-      border-top: 2px solid var(--sand-dk);
-    }
-    .blog-feedback-question {
-      font-family: var(--font-display);
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-    }
-    .feedback-buttons {
-      display: flex;
-      gap: 0.75rem;
-      margin-bottom: 1rem;
-    }
+    .blog-feedback { margin-top: 2.5rem; padding-top: 2rem; border-top: 2px solid var(--sand-dk); }
+    .blog-feedback-question { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; margin-bottom: 1rem; }
+    .feedback-buttons { display: flex; gap: 0.75rem; margin-bottom: 1rem; }
     .feedback-btn {
       display: flex;
       align-items: center;
@@ -885,18 +863,10 @@
       color: var(--text-soft);
     }
     .feedback-btn:hover { border-color: var(--ocean); color: var(--ocean); }
-    .feedback-btn.selected-yes {
-      background: var(--palm-lt);
-      border-color: var(--palm);
-      color: var(--palm);
-    }
-    .feedback-btn.selected-no {
-      background: var(--terracotta-lt);
-      border-color: var(--terracotta);
-      color: var(--terracotta);
-    }
+    .feedback-btn.selected-yes { background: var(--palm-lt); border-color: var(--palm); color: var(--palm); }
+    .feedback-btn.selected-no { background: var(--terracotta-lt); border-color: var(--terracotta); color: var(--terracotta); }
     .feedback-thanks {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--palm);
       font-weight: 600;
       display: none;
@@ -908,13 +878,13 @@
       align-items: center;
       gap: 1.5rem;
       margin-top: 1rem;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--text-muted);
     }
     .blog-stat-item { display: flex; align-items: center; gap: 0.3rem; }
 
     /* ═══════════════════════════════════════════
-       AUTO-IMPROVEMENT WIDGET
+       AUTO-IMPROVER WIDGET
     ═══════════════════════════════════════════ */
     .auto-improver {
       background: linear-gradient(135deg, var(--ocean-dk), var(--ocean));
@@ -939,58 +909,31 @@
       font-size: 2.2rem;
       font-weight: 900;
       margin-bottom: 0.75rem;
+      position: relative;
+      z-index: 1;
     }
-    .auto-improver p {
-      opacity: 0.82;
-      max-width: 500px;
-      margin: 0 auto 2rem;
-      font-size: 1.02rem;
-    }
-    .improver-stats {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 3rem;
-      margin-bottom: 2rem;
-    }
-    .improver-stat-num {
-      font-family: var(--font-display);
-      font-size: 2.5rem;
-      font-weight: 900;
-      display: block;
-      line-height: 1;
-    }
-    .improver-stat-label {
-      font-size: 0.78rem;
-      opacity: 0.7;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
+    .auto-improver p { opacity: 0.85; max-width: 500px; margin: 0 auto 2rem; font-size: 1rem; position: relative; z-index: 1; }
+    .improver-stats { display: flex; align-items: center; justify-content: center; gap: 3rem; margin-bottom: 2rem; position: relative; z-index: 1; }
+    .improver-stat-num { font-family: var(--font-display); font-size: 2.5rem; font-weight: 900; display: block; line-height: 1; }
+    .improver-stat-label { font-size: 0.75rem; opacity: 0.7; text-transform: uppercase; letter-spacing: 0.1em; }
     .auto-improver .btn {
       background: white;
       color: var(--ocean);
       font-weight: 700;
+      position: relative;
+      z-index: 1;
     }
-    .auto-improver .btn:hover {
-      background: var(--sand-lt);
-      transform: translateY(-2px);
-    }
+    .auto-improver .btn:hover { background: var(--sand-lt); transform: translateY(-2px); }
 
     /* ═══════════════════════════════════════════
        TESTIMONIALS
     ═══════════════════════════════════════════ */
-    .testimonials-section {
-      padding: 6rem 0;
-      background: var(--white);
-    }
+    .testimonials-section { padding: 6rem 0; background: var(--white); }
     .testimonials-header { text-align: center; margin-bottom: 3.5rem; }
-    .testimonials-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-    }
+    .testimonials-header .section-desc { color: var(--text-soft); margin-top: 0.75rem; }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
     .testimonial-card {
-      background: var(--sand-lt);
+      background: var(--sand);
       border-radius: var(--radius-lg);
       padding: 2rem;
       position: relative;
@@ -1000,59 +943,46 @@
       font-family: var(--font-display);
       font-size: 3rem;
       color: var(--ocean);
-      opacity: 0.3;
+      opacity: 0.25;
       position: absolute;
       top: 1rem; right: 1.5rem;
       line-height: 1;
     }
-    .testimonial-stars { color: var(--gold); margin-bottom: 1rem; font-size: 0.9rem; letter-spacing: 2px; }
+    .testimonial-stars { color: var(--gold); margin-bottom: 1rem; font-size: 0.85rem; letter-spacing: 2px; }
     .testimonial-text {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       color: var(--text-soft);
       line-height: 1.7;
       margin-bottom: 1.5rem;
       font-style: italic;
     }
-    .testimonial-author {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
+    .testimonial-author { display: flex; align-items: center; gap: 0.75rem; }
     .testimonial-avatar {
       width: 44px; height: 44px;
       border-radius: 50%;
       object-fit: cover;
-      background: var(--sand-dk);
+      background: var(--ocean);
       display: flex;
       align-items: center;
       justify-content: center;
       font-weight: 700;
-      color: var(--ocean);
+      color: white;
       font-size: 1rem;
     }
-    .testimonial-name { font-weight: 700; font-size: 0.92rem; }
-    .testimonial-date { font-size: 0.75rem; color: var(--text-muted); }
+    .testimonial-name { font-weight: 700; font-size: 0.9rem; }
+    .testimonial-date { font-size: 0.72rem; color: var(--text-muted); }
 
     /* ═══════════════════════════════════════════
-       CONTACT / INFO
+       CONTACT
     ═══════════════════════════════════════════ */
     .contact-section { padding: 6rem 0; }
-    .contact-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: start;
-    }
-    .contact-info-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-      margin-top: 2rem;
-    }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+    .contact-grid .section-title { font-family: var(--font-display); font-size: clamp(1.8rem, 3.5vw, 2.5rem); font-weight: 900; line-height: 1.15; margin-bottom: 1rem; }
+    .contact-info-cards { display: flex; flex-direction: column; gap: 1.25rem; margin-top: 2rem; }
     .contact-card {
       background: var(--white);
       border-radius: var(--radius-md);
-      padding: 1.5rem;
+      padding: 1.25rem 1.5rem;
       display: flex;
       gap: 1rem;
       align-items: flex-start;
@@ -1061,119 +991,39 @@
       transition: var(--transition);
     }
     .contact-card:hover { box-shadow: var(--shadow-md); transform: translateX(4px); }
-    .contact-card-icon {
-      width: 48px; height: 48px;
-      border-radius: var(--radius-sm);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.2rem;
-      flex-shrink: 0;
-    }
-    .contact-card h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.2rem; }
-    .contact-card p { font-size: 0.85rem; color: var(--text-soft); }
+    .contact-card-icon { width: 44px; height: 44px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+    .contact-card h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 0.15rem; }
+    .contact-card p { font-size: 0.82rem; color: var(--text-soft); }
     .contact-card a { color: var(--ocean); text-decoration: none; font-weight: 600; }
     .contact-card a:hover { text-decoration: underline; }
-    .contact-cta-buttons {
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      margin-top: 1.5rem;
-    }
+    .contact-cta-buttons { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1.5rem; }
     .contact-hours-table { width: 100%; }
-    .contact-hours-table td {
-      padding: 0.6rem 0;
-      font-size: 0.9rem;
-      border-bottom: 1px solid var(--sand-dk);
-    }
+    .contact-hours-table td { padding: 0.55rem 0; font-size: 0.88rem; border-bottom: 1px solid var(--sand-dk); }
     .contact-hours-table td:first-child { font-weight: 600; width: 40%; }
     .contact-hours-table tr:last-child td { border-bottom: none; }
-    .contact-hours-table .today-row td {
-      background: var(--ocean-lt);
-      border-radius: var(--radius-sm);
-      color: var(--ocean);
-      font-weight: 700;
-      padding: 0.6rem 0.75rem;
-    }
-    .contact-map {
-      border-radius: var(--radius-xl);
-      overflow: hidden;
-      box-shadow: var(--shadow-lg);
-      height: 100%;
-      min-height: 400px;
-    }
-    .contact-map iframe {
-      width: 100%;
-      height: 100%;
-      border: none;
-      min-height: 400px;
-    }
+    .contact-hours-table .today-row td { background: rgba(0,119,182,0.1); border-radius: var(--radius-sm); color: var(--ocean); font-weight: 700; padding: 0.55rem 0.75rem; }
+    .contact-map { border-radius: var(--radius-xl); overflow: hidden; box-shadow: var(--shadow-lg); height: 100%; min-height: 400px; }
+    .contact-map iframe { width: 100%; height: 100%; border: none; min-height: 400px; }
 
     /* ═══════════════════════════════════════════
        FOOTER
     ═══════════════════════════════════════════ */
-    .footer {
-      background: var(--text);
-      color: rgba(255,255,255,0.7);
-      padding: 4rem 0 2rem;
-    }
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr 1fr;
-      gap: 3rem;
-      margin-bottom: 3rem;
-    }
-    .footer-brand { color: white; }
-    .footer-brand h3 {
-      font-family: var(--font-display);
-      font-size: 1.5rem;
-      margin-bottom: 0.5rem;
-    }
-    .footer-brand p { font-size: 0.88rem; line-height: 1.6; margin-top: 0.75rem; }
-    .footer h4 {
-      color: white;
-      font-size: 0.88rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 1.25rem;
-    }
+    .footer { background: #1A1A2E; color: rgba(255,255,255,0.65); padding: 4rem 0 2rem; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
+    .footer-brand h3 { font-family: var(--font-display); font-size: 1.5rem; color: white; margin-bottom: 0.5rem; }
+    .footer-brand p { font-size: 0.85rem; line-height: 1.7; margin-top: 0.75rem; }
+    .footer h4 { color: white; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.25rem; }
     .footer-links { list-style: none; }
     .footer-links li { margin-bottom: 0.6rem; }
-    .footer-links a {
-      color: rgba(255,255,255,0.6);
-      text-decoration: none;
-      font-size: 0.88rem;
-      transition: color 0.3s;
-    }
-    .footer-links a:hover { color: var(--sunset); }
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,0.1);
-      padding-top: 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 0.8rem;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
+    .footer-links a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.85rem; transition: color 0.3s; }
+    .footer-links a:hover { color: var(--terracotta); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; display: flex; align-items: center; justify-content: space-between; font-size: 0.78rem; flex-wrap: wrap; gap: 0.5rem; }
     .footer-socials { display: flex; gap: 0.75rem; }
-    .footer-socials a {
-      width: 36px; height: 36px;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.1);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-decoration: none;
-      font-size: 0.9rem;
-      transition: var(--transition);
-    }
+    .footer-socials a { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; font-size: 0.9rem; transition: var(--transition); }
     .footer-socials a:hover { background: var(--terracotta); transform: translateY(-2px); }
 
     /* ═══════════════════════════════════════════
-       BACK TO TOP
+       BACK TO TOP + LIVE BADGE
     ═══════════════════════════════════════════ */
     .back-to-top {
       position: fixed;
@@ -1196,10 +1046,6 @@
     }
     .back-to-top.visible { opacity: 1; visibility: visible; }
     .back-to-top:hover { background: var(--ocean-dk); transform: translateY(-3px); }
-
-    /* ═══════════════════════════════════════════
-       LIVE INDICATOR
-    ═══════════════════════════════════════════ */
     .live-badge {
       position: fixed;
       bottom: 2rem; left: 2rem;
@@ -1210,36 +1056,15 @@
       display: flex;
       align-items: center;
       gap: 0.5rem;
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 600;
       color: var(--text);
       z-index: 500;
       cursor: pointer;
       transition: var(--transition);
     }
-    .live-badge:hover { transform: translateY(-2px); box-shadow: var(--shadow-xl); }
-    .live-dot {
-      width: 8px; height: 8px;
-      background: var(--palm);
-      border-radius: 50%;
-      animation: pulse-dot 2s ease-in-out infinite;
-    }
-
-    /* ═══════════════════════════════════════════
-       ANIMATIONS
-    ═══════════════════════════════════════════ */
-    @keyframes fadeInUp {
-      from { opacity: 0; transform: translateY(30px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeInDown {
-      from { opacity: 0; transform: translateY(-20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50% { transform: translateY(-10px); }
-    }
+    .live-badge:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+    .live-dot { width: 8px; height: 8px; background: var(--palm); border-radius: 50%; animation: pulse-dot 2s ease-in-out infinite; }
 
     /* ═══════════════════════════════════════════
        RESPONSIVE
@@ -1299,7 +1124,7 @@
     }
     .mobile-menu a {
       font-family: var(--font-display);
-      font-size: 1.8rem;
+      font-size: 1.6rem;
       font-weight: 700;
       color: var(--text);
       text-decoration: none;
@@ -1314,19 +1139,15 @@
   <nav class="navbar" id="navbar">
     <div class="container">
       <div class="nav-inner">
-        <a href="#" class="nav-logo">
-          <div class="nav-logo-icon">☕</div>
-          <div>
-            <div class="nav-logo-text">Jana Cafetería</div>
-            <div class="nav-logo-script">Ibiza</div>
-          </div>
+        <a href="#inicio" class="nav-logo">
+          <div class="nav-logo-icon">☀️</div>
+          <div class="nav-logo-text">Jana Cafetería</div>
         </a>
         <ul class="nav-links">
           <li><a href="#inicio">Inicio</a></li>
           <li><a href="#nosotros">Nosotros</a></li>
-          <li><a href="#menu">Carta</a></li>
+          <li><a href="#menu">La Carta</a></li>
           <li><a href="#blog">Blog</a></li>
-          <li><a href="#opiniones">Opiniones</a></li>
           <li><a href="#contacto">Contacto</a></li>
           <li><a href="tel:+34659588610" class="nav-cta">📞 Llamar</a></li>
         </ul>
@@ -1342,50 +1163,78 @@
     <button class="mobile-menu-close" onclick="toggleMobileMenu()">✕</button>
     <a href="#inicio" onclick="toggleMobileMenu()">Inicio</a>
     <a href="#nosotros" onclick="toggleMobileMenu()">Nosotros</a>
-    <a href="#menu" onclick="toggleMobileMenu()">Carta</a>
+    <a href="#menu" onclick="toggleMobileMenu()">La Carta</a>
     <a href="#blog" onclick="toggleMobileMenu()">Blog</a>
-    <a href="#opiniones" onclick="toggleMobileMenu()">Opiniones</a>
     <a href="#contacto" onclick="toggleMobileMenu()">Contacto</a>
     <a href="tel:+34659588610" style="color:var(--ocean);font-family:var(--font-display);font-size:1.4rem">📞 +34 659 58 86 10</a>
   </div>
 
-  <!-- ═══ HERO ═══ -->
-  <section class="hero" id="inicio">
-    <div class="container hero-content">
-      <div class="hero-badge">
-        <div class="hero-badge-dot"></div>
+  <!-- ═══ VIDEO HERO — IBIZA WAVES ═══ -->
+  <section class="video-hero" id="inicio">
+    <!-- YouTube/Pexels free beach waves video -->
+    <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1800&q=80">
+      <source src="https://www.pexels.com/download/video/3243275/?fps=25.0&h=1080&w=1920" type="video/mp4" />
+      <source src="https://cdn.coverr.co/videos/coverr-waves-on-the-beach-1574/1080p.mp4" type="video/mp4" />
+    </video>
+    <!-- Fallback gradient if video doesn't load -->
+    <div class="video-overlay"></div>
+
+    <div class="video-content">
+      <!-- Logo principal -->
+      <div class="logo-main">
+        <div class="logo-icon">☀️🌊</div>
+        <div class="logo-script">
+          <span>Jana</span>
+          Cafetería · Ibiza
+        </div>
+      </div>
+
+      <div class="hero-open-badge">
+        <div class="dot"></div>
         Abiertos 7 días · 7:00 — 22:00
       </div>
-      <h1>Donde cada taza cuenta una <em>historia</em></h1>
-      <p class="hero-subtitle">
-        Tu rincón favorito en el corazón de Ibiza. Café de especialidad, comida casera y el sabor del Mediterráneo en cada detalle.
+
+      <p class="hero-tagline">
+        Tu rincón mediterráneo en el corazón de Ibiza. Café con vistas al mar, brunch recién hecho y el mejor ambiente ibicenco bajo el sol.
       </p>
+
       <div class="hero-actions">
         <a href="tel:+34659588610" class="btn btn-primary">
           <i data-lucide="phone" style="width:16px;height:16px"></i> Reservar Mesa
         </a>
         <a href="#menu" class="btn btn-ghost">
-          Ver Carta
+          <i data-lucide="book-open" style="width:16px;height:16px"></i> Ver Carta
         </a>
       </div>
+
       <div class="hero-stats">
         <div class="hero-stat">
-          <span class="hero-stat-num" id="stat-reviews">4.680</span>
+          <span class="hero-stat-num">4.680</span>
           <span class="hero-stat-label">Reseñas Google</span>
         </div>
-        <div class="hero-stat-divider"></div>
+        <div class="hero-divider"></div>
         <div class="hero-stat">
           <span class="hero-stat-num">⭐ 4.2</span>
           <span class="hero-stat-label">Valoración</span>
         </div>
-        <div class="hero-stat-divider"></div>
+        <div class="hero-divider"></div>
         <div class="hero-stat">
-          <span class="hero-stat-num">7:00–22:00</span>
+          <span class="hero-stat-num">7–22h</span>
           <span class="hero-stat-label">Abierto hoy</span>
         </div>
       </div>
     </div>
+
+    <div class="scroll-hint">
+      <span>Ves cap avall</span>
+      <div class="scroll-arrow"></div>
+    </div>
   </section>
+
+  <!-- ═══ IBIZA BANNER ═══ -->
+  <div class="ibiza-banner">
+    🌊 <strong>Ibiza</strong> — A 5 minuts del port · <strong>Terraza amb sol</strong> tot el dia · wifi gratuït ☕
+  </div>
 
   <!-- ═══ FEATURES BAR ═══ -->
   <div class="container">
@@ -1394,28 +1243,28 @@
         <div class="feature-icon blue"><i data-lucide="coffee" style="width:22px;height:22px"></i></div>
         <div>
           <h4>Café de especialidad</h4>
-          <p>Granos seleccionados de origen</p>
+          <p>Granos de origen · tueste artesanal</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon green"><i data-lucide="leaf" style="width:22px;height:22px"></i></div>
+        <div class="feature-icon green"><i data-lucide="sun" style="width:22px;height:22px"></i></div>
         <div>
-          <h4>Productos frescos</h4>
-          <p>De proveedores locales diarios</p>
+          <h4>Terraza soleada</h4>
+          <p>El millor sol d'Eivissa cada día</p>
         </div>
       </div>
       <div class="feature-item">
         <div class="feature-icon orange"><i data-lucide="heart" style="width:22px;height:22px"></i></div>
         <div>
-          <h4>Hecho con amor</h4>
-          <p>Recetas propias y tradición</p>
+          <h4>Feito con amor</h4>
+          <p>Receptes pròpies i tradició ibicenca</p>
         </div>
       </div>
       <div class="feature-item">
-        <div class="feature-icon gold"><i data-lucide="sun" style="width:22px;height:22px"></i></div>
+        <div class="feature-icon gold"><i data-lucide="map-pin" style="width:22px;height:22px"></i></div>
         <div>
-          <h4>Terraza soleada</h4>
-          <p>El mejor clima de Ibiza</p>
+          <h4>Centre d'Ibiza</h4>
+          <p>A 5 min del port i la Platja</p>
         </div>
       </div>
     </div>
@@ -1427,68 +1276,59 @@
       <div class="about-grid">
         <div class="about-images" data-aos="fade-right">
           <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=800&q=80"
-               alt="Interior de Jana Cafetería" class="about-img-main" />
-          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80"
-               alt="Café recién hecho" class="about-img-float" />
-          <div class="about-experience">
+               alt="Terraza de Jana Cafetería con sol de Ibiza" class="about-img-main" />
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80"
+               alt="Café con vistas al mar" class="about-img-float" />
+          <div class="about-exp-badge">
             <span class="about-exp-num">15+</span>
-            <span class="about-exp-label">Años de experiencia</span>
+            <span class="about-exp-label">Anys d'experiència</span>
           </div>
         </div>
         <div class="about-text" data-aos="fade-left">
-          <div class="section-label">Nuestra historia</div>
-          <h2 class="section-title">Tradición e Ibiza en cada rincón</h2>
+          <div class="section-label">La nostra història</div>
+          <h2 class="section-title">Tradició ibicenca<br><em>sota el sol</em></h2>
           <p>
-            Jana Cafetería nació del amor por el buen café y la cocina mediterránea. Ubicados en el corazón de Ibiza, llevamos más de 15 años siendo el punto de encuentro favorito de locales y visitantes.
+            Jana Cafetería neix de l'amor per l'illa i el bon fer de la vida mediterrània. Al cor d'Eivissa, som el punt de trobada on locals i visitants comparteixen un café, un plat de tapes o un brunch davant el mar.
           </p>
           <p>
-            Cada mañana seleccionamos los mejores ingredientes de los mercados locales para ofrecerte desayunos frescos, almuerzo saludables y ese café perfecto que te pone de buen humor.
+            Cada matí seleccionem el millor de cada cosa: el café dels millors orígens, el pa calent del forn del barri, la fruita del mercat de Santa Eulàlia. Perquè a Ibiza, el detall importa.
           </p>
           <div class="about-highlights">
-            <div class="about-highlight">
-              <i data-lucide="check-circle" style="width:18px;height:18px"></i>
-              Productos de km 0
-            </div>
-            <div class="about-highlight">
-              <i data-lucide="check-circle" style="width:18px;height:18px"></i>
-              Recetas artesanales
-            </div>
-            <div class="about-highlight">
-              <i data-lucide="check-circle" style="width:18px;height:18px"></i>
-              Ambiente familiar
-            </div>
-            <div class="about-highlight">
-              <i data-lucide="check-circle" style="width:18px;height:18px"></i>
-              WiFi gratuito
-            </div>
+            <div class="about-highlight"><span>🌿</span> Productes de km 0</div>
+            <div class="about-highlight"><span>☀️</span> Terraza oberta tot el dia</div>
+            <div class="about-highlight"><span>🐟</span> Peix fresc de la llotja</div>
+            <div class="about-highlight"><span>📶</span> WiFi gratuït</div>
           </div>
-          <a href="#menu" class="btn btn-primary">
-            <i data-lucide="utensils" style="width:16px;height:16px"></i> Explorar la Carta
+          <a href="#menu" class="btn btn-ibiza">
+            <i data-lucide="utensils" style="width:16px;height:16px"></i> Veure la Carta
           </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══ MENU ═══ -->
+  <!-- ═══ MENU — REAL IBIZAN FOOD ═══ -->
   <section class="menu-section" id="menu">
     <div class="container">
       <div class="menu-header" data-aos="fade-up">
-        <div class="section-label" style="justify-content:center">Nuestra carta</div>
-        <h2 class="section-title" style="text-align:center">Productos que enamoran</h2>
-        <p class="section-desc" style="text-align:center;margin:0.75rem auto 0">
-          Ingredients frescos, recetas tradicionales y mucho cariño
+        <div class="section-label" style="justify-content:center">La nostra carta</div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;text-align:center">
+          Sabors d'aquí i d'avui
+        </h2>
+        <p class="section-desc" style="text-align:center">
+          Cuina mediterrània amb ingredients de l'illa. Tot fet al moment, amb molt d'amor.
         </p>
       </div>
+
       <div class="menu-tabs" id="menuTabs" data-aos="fade-up" data-aos-delay="100">
-        <button class="menu-tab active" data-category="all">Todo</button>
+        <button class="menu-tab active" data-category="all">Tot</button>
         <button class="menu-tab" data-category="cafes">☕ Cafés</button>
-        <button class="menu-tab" data-category="desayunos">🥐 Desayunos</button>
+        <button class="menu-tab" data-category="brunch">🍳 Brunch</button>
+        <button class="menu-tab" data-category="tapes">🍷 Tapes</button>
         <button class="menu-tab" data-category="bocadillos">🥪 Bocadillos</button>
-        <button class="menu-tab" data-category="platos">🍽️ Platos</button>
-        <button class="menu-tab" data-category="tapas">🍷 Tapas</button>
-        <button class="menu-tab" data-category="zumos">🧃 Zumos</button>
+        <button class="menu-tab" data-category="begudes">🧃 Begudes</button>
       </div>
+
       <div class="menu-grid" id="menuGrid"></div>
     </div>
   </section>
@@ -1499,24 +1339,26 @@
       <div class="blog-header" data-aos="fade-up">
         <div>
           <div class="section-label">Blog de Jana</div>
-          <h2 class="section-title">Artículos que inspiran</h2>
-          <p class="section-desc">
-            Café, salud y lifestyle mediterráneo. Contenido que mejora tu día a día.
+          <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900">
+            Vida ibicenca i benestar
+          </h2>
+          <p style="color:var(--text-soft);margin-top:0.75rem;max-width:520px">
+            Café, salud y lifestyle mediterráneo. Contenido que mejora tu día a día desde Ibiza.
           </p>
         </div>
         <div class="blog-filters" id="blogFilters">
-          <button class="blog-filter active" data-filter="all">Todos</button>
-          <button class="blog-filter" data-filter="salud">🏥 Salud</button>
-          <button class="blog-filter" data-filter="café">☕ Café</button>
-          <button class="blog-filter" data-filter="recetas">🍳 Recetas</button>
-          <button class="blog-filter" data-filter="lifestyle">🌿 Lifestyle</button>
+          <button class="blog-filter active" data-filter="all">Tot</button>
+          <button class="blog-filter" data-filter="salud">🌿 Salut</button>
+          <button class="blog-filter" data-filter="cafe">☕ Café</button>
+          <button class="blog-filter" data-filter="recetas">🍳 Receptes</button>
+          <button class="blog-filter" data-filter="ibiza">🌊 Ibiza</button>
         </div>
       </div>
       <div class="blog-grid" id="blogGrid"></div>
       <div style="text-align:center;margin-top:2rem" data-aos="fade-up">
-        <button class="btn btn-outline" id="loadMoreBtn" onclick="generateNewArticle()">
+        <button class="btn btn-ibiza" id="loadMoreBtn" onclick="generateNewArticle()">
           <i data-lucide="sparkles" style="width:16px;height:16px"></i>
-          Generar nuevo artículo ✨
+          Generar article nou ✨
         </button>
       </div>
     </div>
@@ -1526,28 +1368,28 @@
   <div class="container">
     <div class="auto-improver" data-aos="fade-up">
       <div style="position:relative;z-index:1">
-        <div class="section-label" style="justify-content:center;color:rgba(255,255,255,0.7)">Sistema automático</div>
-        <h2>🤖 Blog que mejora solo</h2>
+        <div class="section-label" style="justify-content:center;color:rgba(255,255,255,0.7)">Sistema automàtic</div>
+        <h2>🌊 Blog que millora sol</h2>
         <p>
-          Cada vez que un lector valora un artículo, el sistema aprende qué temas funcionan mejor y genera contenido más relevante automáticamente.
+          Cada vegada que un lector valora un article, el sistema aprèn quins temes funcionen millor i genera contingut més rellevant automàticament.
         </p>
         <div class="improver-stats">
           <div>
             <span class="improver-stat-num" id="totalArticles">0</span>
-            <span class="improver-stat-label">Artículos totales</span>
+            <span class="improver-stat-label">Articles totals</span>
           </div>
           <div>
             <span class="improver-stat-num" id="totalFeedback">0</span>
-            <span class="improver-stat-label">Valoraciones recibidas</span>
+            <span class="improver-stat-label">Valoracions rebudes</span>
           </div>
           <div>
             <span class="improver-stat-num" id="avgRating">—</span>
-            <span class="improver-stat-label">Valoración media</span>
+            <span class="improver-stat-label">Valoració mitjana</span>
           </div>
         </div>
         <button class="btn" onclick="generateNewArticle()">
           <i data-lucide="zap" style="width:16px;height:16px"></i>
-          Forzar nuevo artículo
+          Forçar article nou
         </button>
       </div>
     </div>
@@ -1557,10 +1399,12 @@
   <section class="testimonials-section" id="opiniones">
     <div class="container">
       <div class="testimonials-header" data-aos="fade-up">
-        <div class="section-label" style="justify-content:center">Lo que dicen</div>
-        <h2 class="section-title">Opiniones reales</h2>
-        <p class="section-desc" style="text-align:center;margin:0.75rem auto 0">
-          Las experiencias de nuestros clientes hablan por nosotros
+        <div class="section-label" style="justify-content:center">El que diuen</div>
+        <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;text-align:center">
+          Opinions reials
+        </h2>
+        <p class="section-desc" style="color:var(--text-soft)">
+          Les experiències dels nostres clients parlen per nosaltres
         </p>
       </div>
       <div class="testimonials-grid">
@@ -1568,13 +1412,13 @@
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
           <p class="testimonial-text">
-            El mejor café de Ibiza sin duda. El personal es encantador y el ambiente es muy acogedor. Mi parada obligatoria cada mañana.
+            El millor café d'Ibiza, sense cap dubte. La terrassa amb sol a les 8 del matí és perfecta. La meva parada obligatòria cada matí abans d'anar a la platja.
           </p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">MP</div>
             <div>
-              <div class="testimonial-name">María Pérez</div>
-              <div class="testimonial-date">Hace 2 semanas · Google</div>
+              <div class="testimonial-name">Maria Pérez</div>
+              <div class="testimonial-date">Fa 2 setmanes · Google</div>
             </div>
           </div>
         </div>
@@ -1582,13 +1426,13 @@
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
           <p class="testimonial-text">
-            Los croissants caseros son increíbles. Vinimos recomendados por unos amigos locales y no defraudó. 100% recomendable.
+            Les croissants casolanes són increïbles. Vam venir recomanats per uns amics locals i no va defraudar. 100% recomanable. Llegeixin les opiniones i vendran.
           </p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">JC</div>
             <div>
-              <div class="testimonial-name">Juan Carlos</div>
-              <div class="testimonial-date">Hace 1 mes · Google</div>
+              <div class="testimonial-name">Joan Carles</div>
+              <div class="testimonial-date">Fa 1 mes · Google</div>
             </div>
           </div>
         </div>
@@ -1596,13 +1440,13 @@
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★☆</div>
           <p class="testimonial-text">
-            Bonito local, buena relación calidad-precio y wifi rápido. Perfecto para trabajar un rato con un buen café.
+            Bonic local, bona relació qualitat-preu i wifi ràpid. Perfecte per treballar una estona amb un bon café. La ubicació al centre és molt convenient.
           </p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">SL</div>
             <div>
               <div class="testimonial-name">Sara López</div>
-              <div class="testimonial-date">Hace 3 semanas · Google</div>
+              <div class="testimonial-date">Fa 3 setmanes · Google</div>
             </div>
           </div>
         </div>
@@ -1615,63 +1459,63 @@
     <div class="container">
       <div class="contact-grid">
         <div data-aos="fade-right">
-          <div class="section-label">Ven a visitarnos</div>
-          <h2 class="section-title">Toda la información</h2>
-          <p class="section-desc" style="margin-top:0.75rem">
-            Estamos en el centro de Ibiza, fácil de encontrar y con parada de bus cerca.
+          <div class="section-label">Vine a veure'ns</div>
+          <h2 class="section-title">Tota la informació</h2>
+          <p style="color:var(--text-soft);margin-top:0.75rem;max-width:420px">
+            Som al centre d'Eivissa, fàcil d'arribar i a 5 minuts de la platja.
           </p>
           <div class="contact-info-cards">
             <div class="contact-card">
-              <div class="contact-card-icon" style="background:var(--ocean-lt);color:var(--ocean)">
-                <i data-lucide="map-pin" style="width:22px;height:22px"></i>
+              <div class="contact-card-icon" style="background:rgba(0,119,182,0.1);color:var(--ocean)">
+                <i data-lucide="map-pin" style="width:20px;height:20px"></i>
               </div>
               <div>
-                <h4>Dirección</h4>
+                <h4>Adreça</h4>
                 <p>Av. d'Isidor Macabich, 54<br>07800 Eivissa, Illes Balears</p>
               </div>
             </div>
             <div class="contact-card">
               <div class="contact-card-icon" style="background:var(--palm-lt);color:var(--palm)">
-                <i data-lucide="phone" style="width:22px;height:22px"></i>
+                <i data-lucide="phone" style="width:20px;height:20px"></i>
               </div>
               <div>
-                <h4>Teléfono</h4>
+                <h4>Telèfon</h4>
                 <p><a href="tel:+34659588610">+34 659 58 86 10</a></p>
               </div>
             </div>
             <div class="contact-card">
-              <div class="contact-card-icon" style="background:var(--gold-lt);color:var(--gold)">
-                <i data-lucide="clock" style="width:22px;height:22px"></i>
+              <div class="contact-card-icon" style="background:var(--gold-lt);color:#9A7B2A">
+                <i data-lucide="clock" style="width:20px;height:20px"></i>
               </div>
               <div>
-                <h4>Horario</h4>
+                <h4>Horari</h4>
                 <table class="contact-hours-table" id="hoursTable">
-                  <tr><td>Lunes</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Martes</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Miércoles</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Jueves</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Viernes</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Sábado</td><td>7:00 — 22:00</td></tr>
-                  <tr><td>Domingo</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Dilluns</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Dimarts</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Dimecres</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Dijous</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Divendres</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Dissabte</td><td>7:00 — 22:00</td></tr>
+                  <tr><td>Diumenge</td><td>7:00 — 22:00</td></tr>
                 </table>
               </div>
             </div>
             <div class="contact-card">
               <div class="contact-card-icon" style="background:var(--terracotta-lt);color:var(--terracotta)">
-                <i data-lucide="euro" style="width:22px;height:22px"></i>
+                <i data-lucide="euro" style="width:20px;height:20px"></i>
               </div>
               <div>
-                <h4>Precio medio</h4>
-                <p>1 — 10 € por persona</p>
+                <h4>Preu mitjà</h4>
+                <p>1 — 10 € per persona</p>
               </div>
             </div>
           </div>
           <div class="contact-cta-buttons">
             <a href="https://www.google.com/maps/search/?api=1&query=Jana+Cafeter%C3%ADa+Ibiza" target="_blank" class="btn btn-primary">
-              <i data-lucide="navigation" style="width:16px;height:16px"></i> Cómo llegar
+              <i data-lucide="navigation" style="width:16px;height:16px"></i> Com arribar
             </a>
-            <a href="tel:+34659588610" class="btn btn-outline">
-              <i data-lucide="phone" style="width:16px;height:16px"></i> Llamar ahora
+            <a href="tel:+34659588610" class="btn btn-outline" style="background:transparent;color:var(--ocean);border:2px solid var(--ocean)">
+              <i data-lucide="phone" style="width:16px;height:16px"></i> Trucar ara
             </a>
           </div>
         </div>
@@ -1681,7 +1525,7 @@
             allowfullscreen=""
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-            title="Ubicación Jana Cafetería">
+            title="Ubicació Jana Cafetería">
           </iframe>
         </div>
       </div>
@@ -1693,42 +1537,42 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <h3>☕ Jana Cafetería</h3>
+          <h3>☀️ Jana Cafetería</h3>
           <p>
-            Tu cafetería de confianza en el corazón de Ibiza desde hace más de 15 años. Café de calidad, comida casera y el mejor ambiente mediterráneo.
+            La teva cafetería de confiança al cor d'Ibiza. Café de qualitat, menjar casolà i el millor ambient mediterrani sota el sol.
           </p>
         </div>
         <div>
-          <h4>Navegación</h4>
+          <h4>Navegació</h4>
           <ul class="footer-links">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#inicio">Inici</a></li>
+            <li><a href="#nosotros">Nosaltres</a></li>
             <li><a href="#menu">La Carta</a></li>
             <li><a href="#blog">Blog</a></li>
-            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#contacto">Contacte</a></li>
           </ul>
         </div>
         <div>
-          <h4>Contacto</h4>
+          <h4>Contacte</h4>
           <ul class="footer-links">
             <li>📍 Av. d'Isidor Macabich, 54</li>
             <li>📞 +34 659 58 86 10</li>
             <li>⏰ 7:00 — 22:00</li>
-            <li>💰 1-10 € por persona</li>
+            <li>💰 1-10 € per persona</li>
           </ul>
         </div>
         <div>
-          <h4>Síguenos</h4>
+          <h4>Segueix-nos</h4>
           <div class="footer-socials">
             <a href="#" aria-label="Instagram">📸</a>
             <a href="#" aria-label="Facebook">📘</a>
-            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="TikTok">🎵</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2026 Jana Cafetería — Ibiza. Todos los derechos reservados.</span>
-        <span>Hecho con ❤️ en Ibiza</span>
+        <span>© 2026 Jana Cafetería — Ibiza. Tots els drets reservats.</span>
+        <span>☀️ Fet amb ❤️ a Eivissa</span>
       </div>
     </div>
   </footer>
@@ -1743,17 +1587,13 @@
         <h2 id="modalTitle"></h2>
         <div class="blog-modal-content" id="modalContent"></div>
         <div class="blog-feedback">
-          <p class="blog-feedback-question">¿Te ha resultado útil este artículo?</p>
+          <p class="blog-feedback-question">T'ha resultat útil aquest article?</p>
           <div class="feedback-buttons">
-            <button class="feedback-btn" id="feedbackYes" onclick="submitFeedback('yes')">
-              👍 Sí, muy útil
-            </button>
-            <button class="feedback-btn" id="feedbackNo" onclick="submitFeedback('no')">
-              👎 Puede mejorar
-            </button>
+            <button class="feedback-btn" id="feedbackYes" onclick="submitFeedback('yes')">👍 Sí, molt útil</button>
+            <button class="feedback-btn" id="feedbackNo" onclick="submitFeedback('no')">👎 Pot millorar</button>
           </div>
           <div class="feedback-thanks" id="feedbackThanks">
-            <i data-lucide="check-circle" style="width:16px;height:16px"></i> ¡Gracias por tu opinión! Nos ayuda a mejorar ✨
+            <i data-lucide="check-circle" style="width:16px;height:16px"></i> Gràcies per la teva opinió! ✨
           </div>
           <div class="blog-stats-row" id="modalStats"></div>
         </div>
@@ -1762,373 +1602,183 @@
   </div>
 
   <!-- ═══ BACK TO TOP ═══ -->
-  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+  <button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Tornar a dalt">
     <i data-lucide="chevron-up" style="width:20px;height:20px"></i>
   </button>
 
   <!-- ═══ LIVE BADGE ═══ -->
   <div class="live-badge" onclick="generateNewArticle()">
     <div class="live-dot"></div>
-    Blog activo · Toca para generar
+    Blog actiu · Toca per generar
   </div>
 
   <!-- ═══ SCRIPTS ═══ -->
   <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script>
-    // ═══════════════════════════════════════════════
-    //  SYSTEM PROMPT — AUTO-IMPROVING BLOG ENGINE
-    //  Role: Cafetería / Food / Health content
-    // ═══════════════════════════════════════════════
+    /* ═══════════════════════════════════════════════
+       IBIZAN BLOG ENGINE — JANA CAFETERÍA
+       Auto-improving content system
+    ═══════════════════════════════════════════════ */
 
-    // ─── DATA STORE ───
-    const STORE_KEY = 'jana_blog_v2';
+    const STORE_KEY = 'jana_blog_v3';
 
+    /* ─── INITIAL IBIZAN ARTICLES ─── */
     const INITIAL_ARTICLES = [
       {
         id: 'art_001',
-        title: '¿Cuántas tazas de café al día son saludables? La ciencia lo revela',
-        excerpt: 'La pregunta del millón: ¿es bueno tomar mucho café? Investigamos los últimos estudios y te damos la respuesta definitiva.',
-        category: 'café',
+        title: 'El millor café d'Ibiza: la nostra guia per a un matí perfecte',
+        excerpt: 'Un café fet amb devotion, grains d'origen i l'aigua justa's. Descobreix per què el nostre café és diferent.',
+        category: 'cafe',
         categoryLabel: '☕ Café',
         readTime: 5,
-        image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80',
+        image: 'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80',
         views: 1247,
         rating: 4.8,
         ratingCount: 89,
         helpful: 85,
         notHelpful: 4,
         date: '2026-04-15',
-        tags: ['cafeína', 'salud', 'estudios científicos'],
+        tags: ['café', 'Ibiza', 'matins'],
         featured: true,
-        content: `
-          <p>El café es la bebida más consumida del mundo después del agua. Pero, ¿cuántas tazas al día son realmente buenas para tu salud? La ciencia ha hablado y las respuestas te sorprenderán.</p>
-          
-          <h3>¿Cuántas tazas recomienda la ciencia?</h3>
-          <p>Según la <strong>EFSA</strong> (Autoridad Europea de Seguridad Alimentaria), un consumo de hasta <strong>400 mg de cafeína al día</strong> —aproximadamente 4 tazas de café— no presenta riesgos para la mayoría de adultos sanos. Esto equivale a unos 4 expressos dobles o 5-6 cafés filtrados.</p>
-          <blockquote>La clave no está en la cantidad, sino en <em>cómo</em> y <em>cuándo</em> lo bebes.</blockquote>
-          
-          <h3>Beneficios respaldados por estudios</h3>
-          <ul>
-            <li><strong>Antioxidantes:</strong> El café es una de las mayores fuentes de antioxidantes en la dieta occidental.</li>
-            <li><strong>Función cerebral:</strong> Mejora la concentración, el estado de ánimo y la memoria a corto plazo.</li>
-            <li><strong>Metabolismo:</strong> Puede aumentar la tasa metabólica entre un 3 y 11%.</li>
-            <li><strong>Riesgo cardiovascular:</strong> Estudios recientes muestran que 3-4 tazas diarias reducen el riesgo de enfermedad cardiovascular.</li>
-          </ul>
-          
-          <h3>¿Cuándo NO tomar café?</h3>
-          <p>Aunque el café tiene beneficios, hay momentos en los que es mejor evitarlo:</p>
-          <ul>
-            <li>Después de las 14:00 si tienes problemas de sueño</li>
-            <li>Con el estómago vacío si padeces acidez</li>
-            <li>Si estás embarazada (limita a 200mg de cafeína/día)</li>
-          </ul>
-          
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">💡</div>
-            <div><p><strong>Consejo de Jana:</strong> Intenta dejar pasar 90 minutos desde que te despiertas antes de tomar tu primer café. Tu cuerpo produce cortisol de forma natural por la mañana y el café funciona mejor cuando los niveles de cortisol bajan.</p></div>
-          </div>
-          
-          <h3>La conclusis del café en Jana</h3>
-          <p>En Jana Cafetería recomendamos entre <strong>2 y 4 tazas al día</strong> para la mayoría de personas. Siempre用的是 cafés de origen certificado y,tosoros cuidadosamente tostados para cada tipo de preparación. ¡Ven a probar el tuyo!</p>
-        `
+        content: `<p>A Jana Cafetería creiem que un bon café és molt més que una beguda: és un ritual. Quan els primers raigs de sol de Santa Eulàlia entren per la terrassa i et prepares per sortir cap a la platja, el primer que necessites és un café fet amb cura.</p><h3>Per què el nostre café és diferent</h3><p>Treballem amb grans d'origen únic: Etiòpia Yirgacheffe per les seves notes florals, Colòmbia Huila per la seva dolçor i Brasil per a l'espresso perfecte. Tostem nosaltres mateixos en petites tandes per preservar cada aroma.</p><blockquote>"Un bon café et pot canviar el matí. Un gran café et pot canviar el dia."</blockquote><h3>Com el preparem</h3><p>Cada dosi es pesa amb precisió (18 grams per a un espresso doble). L'aigua està a 93°C exactes. El temps d'extracció, 25 segons. Aquests detalls importen, i els nostres baristes ho saben.</p><h3>Què demanar segons el teu estat</h3><ul><li><strong>Per despertar:</strong> Espresso o ristretto</li><li><strong>Per relaxar:</strong> Café amb llet o flat white</li><li><strong>Per refrescar-te:</strong> Iced latte o freddo</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Consell Jana:</strong> Demana el "café del mati" — el nostre barista prepararà un café específicament pensat per despertar-te amb energia.</p></div>`
       },
       {
         id: 'art_002',
-        title: 'Dieta mediterránea: 7 razones por las que es la mejor del mundo',
-        excerpt: 'Reconocida por UNESCO como patrimonio inmaterial, la dieta mediterránea sigue siendo la referencia mundial en alimentación saludable.',
-        category: 'salud',
-        categoryLabel: '🏥 Salud',
+        title: 'Tapes d'aquí: la cuina ibicenca que has de provar',
+        excerpt: 'Patates braves, croquetes, pan tumaca... Les tapes més autèntiques de l'illa, fetes amb ingredients locals.',
+        category: 'recetas',
+        categoryLabel: '🍳 Receptes',
         readTime: 6,
-        image: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80',
+        image: 'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80',
         views: 892,
-        rating: 4.6,
+        rating: 4.7,
         ratingCount: 67,
         helpful: 61,
         notHelpful: 6,
         date: '2026-04-12',
-        tags: ['dieta mediterránea', 'alimentación', 'salud'],
+        tags: ['tapes', 'cuina ibicenca', 'productes locals'],
         featured: true,
-        content: `
-          <p>La dieta mediterránea no es solo un estilo de alimentación: es un estilo de vida. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial de la Humanidad, este patrón alimentario nacido en los países que rodean el mar Mediterráneo ha sido objeto de cientos de estudios científicos.</p>
-          
-          <h3>¿Por qué es tan especial?</h3>
-          <p>A diferencia de las dietas de moda que aparecen y desaparecen, la dieta mediterránea lleva siglos demostrando sus beneficios. Se basa en alimentos frescos, de temporada, proximidad y cocinados con sencillez.</p>
-          
-          <h3>Los 7 beneficios científicos</h3>
-          <ul>
-            <li><strong>Salud cardiovascular:</strong> Reduce el riesgo de enfermedad cardíaca en un 25-30%.</li>
-            <li><strong>Mayor longevidad:</strong> Las personas que la siguen viven de media 2-3 años más.</li>
-            <li><strong>Protección cerebral:</strong> Reduce el riesgo de Alzheimer y deterioro cognitivo.</li>
-            <li><strong>Control del peso:</strong> Menor incidencia de obesidad que en otras dietas occidentales.</li>
-            <li><strong>Salud intestinal:</strong> Rico en fibra que alimenta la microbiota beneficiosa.</li>
-            <li><strong>Prevención del cáncer:</strong> Association directa con menor riesgo de varios tipos de cáncer.</li>
-            <li><strong>Mejor ánimo:</strong> Vinculada a menores tasas de depresión.</li>
-          </ul>
-          
-          <blockquote>No es una dieta, es una forma de vivir. Es compartir la mesa, el aceite de oliva, las verduras del huerto y el vino con moderación.</blockquote>
-          
-          <h3>Los pilares fundamentales</h3>
-          <p>La dieta mediterránea se basa en estos alimentos:</p>
-          <ul>
-            <li>🫒 <strong>Aceite de oliva virgen extra</strong> — la grasa principal</li>
-            <li>🥬 <strong>Verduras y hortalizas</strong> — mínimo 2 raciones al día</li>
-            <li>🍞 <strong>Cereales integrales</strong> — pan, pasta, arroz</li>
-            <li>🐟 <strong>Pescado azul</strong> — 2-3 veces por semana</li>
-            <li>🫘 <strong>Legumbres</strong> — 2 veces por semana</li>
-            <li>🍇 <strong>Fruta de temporada</strong> — como postre</li>
-            <li>🍷 <strong>Vino tinto</strong> — con moderación (opcional)</li>
-          </ul>
-          
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">🌿</div>
-            <div><p><strong>En Jana lo practicamos:</strong> Todos nuestros platos están diseñados siguiendo los principios mediterráneos. Aceite de oliva virgen extra en todo, verduras frescas diarias y pescado de lonja.</p></div>
-          </div>
-        `
+        content: `<p>La tapa és molt més que menjar: és cultura. És el moment de parar, compartir i gaudir. A Eivissa, les tapes porten el segell de la terra: oli d'Alcúdia, peix de la llotja de Vila, verdures del mercat de Santa Eulàlia.</p><h3>Les nostres 5 tapes favorites</h3><h4>1. Patates braves de l'horta</h4><p>Patates del camp d'Eivissa, tallades a mà, fregides dues vegades perquè quedin cruixents per fora i tendres per dins. La salsa brava, una recepta familiar de tres generacions. Picant però sense cremar.</p><h4>2. Croquetes de pernil ibèric</h4><p>Set unitats, cremoses per dins, daurades per fora. El secret: beixamel una mica més espessa del normal, pernil ibèric de ventresca tallat a mà, i un bany d'ou i pa ratllat dues vegades.</p><h4>3. Pan amb tomàquet</h4><p>El clàssic perfecte. Pa de pagès torrat, tomàquet ramat directe de l'hort (de temporada), oli d'oliva verge extra de Mallorca i una mica de sal Maldon. Res més. I res menys.</p><h4>4. Calamars a l'estil de l'illa</h4><p>Calamars petits, nets i fregits amb massa de cigrons. Més cruixents que els calamars a l' romana tradicionals, amb un sabor més marítim.</p><h4>5. Formatge maonesa amb figues</h4><p>Formatge tendre de Maó amb figues caramel·litzades i mel de romer. Un equilibri dolç salat que captura l'essència de l'illa.</p><blockquote>"Les millors tapes no necessiten explicacions: només cal tastar-les."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🍷</div><p><strong>A Jana:</strong> Totes les nostres tapes es fan al moment. No en tenim de pre-fabricades. Venen fredes o calentes, mai respostades.</p></div>`
       },
       {
         id: 'art_003',
-        title: 'Desayunos que cargan tu energía para todo el día (sin azúcar)',
-        excerpt: 'Despierta sin azúcar refinada y descubre los desayunos que de verdad te nutren. Recetas fáciles para empezar tu día con fuerza.',
-        category: 'recetas',
-        categoryLabel: '🍳 Recetas',
+        title: 'Brunch a la platja: com preparar el matí perfecte a Eivissa',
+        excerpt: 'El millor brunch d'Ibiza no és en un restaurant: és sortir de casa amb café, fruita i les sandàlies correctes.',
+        category: 'ibiza',
+        categoryLabel: '🌊 Ibiza',
         readTime: 7,
-        image: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&q=80',
+        image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
         views: 1534,
         rating: 4.9,
         ratingCount: 112,
         helpful: 109,
         notHelpful: 3,
         date: '2026-04-10',
-        tags: ['desayuno', 'recetas', 'sin azúcar', 'energía'],
+        tags: ['brunch', 'Ibiza', 'platja', 'lifestyle'],
         featured: true,
-        content: `
-          <p>Ese bajón de las 10 de la mañana no es normal. Si tu desayuno se basa en croissant industriales o cereales azucarados, estás empezando el día mal. Te enseñamos los desayunos que de verdad cargan energía.</p>
-          
-          <h3>¿Por qué evitar el azúcar por la mañana?</h3>
-          <p>El azúcar refinada provoca un pico de glucosa followed by una caída brusca (hipoglucemia reactiva). A las 2 horas estás agotado, con ganas de más azúcar. Es un ciclo vicioso. Los desayunos ricos en proteína, fibra y grasas saludables te dan energía estable durante 4-5 horas.</p>
-          
-          <h3>5 desayunos que amamos en Jana</h3>
-          
-          <h4>1. Tostada de aguacate con huevo pochado</h4>
-          <p>Pan integral + medio aguacate + 1 huevo + semillas de chía + aceite de oliva + sal Maldon. Rico en grasas saludables, proteína completa y fibra. Te mantiene lleno hasta la 1pm.</p>
-          
-          <h4>2. Avena overnight con frutos rojos</h4>
-          <p>50g de avena + 100ml de leche (o yogurt) + 1 cucharada de semillas de lino + frutos rojos. Prepáralo la noche anterior. Rico en beta-glucanos (fibra que reduce colesterol) y antioxidantes.</p>
-          
-          <h4>3. Tortilla francesa con verduras</h4>
-          <p>2 huevos + espinacas + tomate cherry + queso fresco. Proteína de alta calidad + vitaminas del grupo B + hierro. Sin carbohidratos refinados.</p>
-          
-          <h4>4. Yogur griego con nueces y miel</h4>
-          <p>200g de yogurt griego natural + 30g de nueces + 1 cucharadita de miel. Calcio, proteína, omega-3. Mucho más saciante que cualquier cereal.</p>
-          
-          <h4>5. Smoothie verde antipático</h4>
-          <p>Espinacas + 1/2 plátano congelado + jengibre + proteína (opcional) + leche de almendras. Verde pero no sabe a verde. Lleno de magnesio, potasio y vitamina C.</p>
-          
-          <blockquote>El mejor desayuno es el que puedes preparar en menos de 5 minutos y te mantiene lleno hasta la hora de comer.</blockquote>
-          
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">☕</div>
-            <div><p><strong>Combínalo con café:</strong> Un café con leche (no azucarado) complementa perfectamente cualquier desayuno proteico. En Jana temos leche de avena, almendras y soja sin cargo extra.</p></div>
-          </div>
-        `
+        content: `<p>A Eivissa, el brunch és sagrat. No és menjar: és filosofia. És llevar-se tard, sortir al carrer quan el sol ja escalfa, i trobar el teu racó de terrassa abans que els turistes.</p><h3>El brunch perfecte segons Jana</h3><p>No busquis perfecció: busca autenticitat. Un café de dos euros pres assegut a la barra compta més que un açaí de quinze euros pres caminant.</p><h3>Què incloure</h3><ul><li><strong>Un café:</strong> Obligatori. Espresso o tallat, segons el teu estat.</li><li><strong>Quelcom de pa:</strong> Tostada amb oli i sal, o croissant artesanal.</li><li><strong>Quelcom de fruita:</strong>bitlls de meló amb pernil o fruita del temps.</li><li><strong>Hidratação:</strong> Aigua amb llimona o taronja natural.</li></ul><h3>Els millors racons d'Eivissa per brunch</h3><p>1. <strong>Dalt Vila</strong> a primera hora (abans que obrin les botigues). 2. <strong>La Marina</strong> amb vistes al port. 3. <strong>Platja d'en Bossa</strong> pel matí, quan encara no hi ha vent.</p><blockquote>"A Eivissa, el temps és relatiu. Un brunch de dues hores és perfectament normal."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌅</div><p><strong>A Jana:</strong> El nostre brunch inclou café + tostada + fruita del dia per 5,90 €. Obert des de les 7 del matí perquè no et perdis el sol.</p></div>`
       },
       {
         id: 'art_004',
-        title: 'El arte del café de especialidad: más allá del espresso',
-        excerpt: '¿Sabías que no todo café es igual? El café de especialidad representa solo el 10% del consumo mundial. Te descubrimos este mundo fascinante.',
-        category: 'café',
-        categoryLabel: '☕ Café',
+        title: 'L'art de viure bé: 7 lliçons que Eivissa t'ensenya',
+        excerpt: 'L'illa t'ensenya a viure sense presses, a valorar el que tens i a sortir a gaudir del sol quan toca. Sense excusas.',
+        category: 'ibiza',
+        categoryLabel: '🌊 Ibiza',
         readTime: 8,
-        image: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80',
+        image: 'https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=800&q=80',
         views: 756,
         rating: 4.7,
         ratingCount: 54,
         helpful: 50,
         notHelpful: 4,
         date: '2026-04-08',
-        tags: ['café de especialidad', 'origen', 'tostado'],
+        tags: ['Ibiza', 'lifestyle', 'benestar', 'filosofia'],
         featured: false,
-        content: `
-          <p>Cuando entras en Jana y pides "un café", puede que no sepas que estás a punto de probar algo que representa solo el <strong>10% del café que se consume en el mundo</strong>. Bienvenido al mundo del café de especialidad.</p>
-          
-          <h3>¿Qué es el café de especialidad?</h3>
-          <p>La Specialty Coffee Association (SCA) define el café de especialidad como aquel que obtiene más de 80 puntos sobre 100 en una cata profesional (Q Grading). Paraputo esto en perspectiva: el café que encuentras en supermercados suele estar entre 60-75 puntos.</p>
-          <p>Para alcanzar esa puntuación, cada eslabón de la cadena debe ser excepcional:</p>
-          <ul>
-            <li><strong>Origen:</strong> Suelos, altitud, clima y variedad de la planta</li>
-            <li><strong>Cosecha:</strong> Selección manual de cerezas maduras</li>
-            <li><strong>Procesado:</strong> Métodos naturales,lavados o honey</li>
-            <li><strong>Tostado:</strong> Curvas de temperatura precisas para cada origen</li>
-            <li><strong>Preparación:</strong> Baristas capacitados que extraen lo mejor</li>
-          </ul>
-          
-          <h3>Los tuestes y cómo influyen en el sabor</h3>
-          <p>El tueste es lo que transforma el grano verde en la bebida que conoces. Hay tres categorías principales:</p>
-          <ul>
-            <li><strong>Tueste claro (light):</strong> Notas afrutadas, ácidas, florales. Origen transpara.</li>
-            <li><strong>Tueste medio:</strong> Balance entre acidez y cuerpo. Dulces, con cierta complejidad.</li>
-            <li><strong>Tueste oscuro:</strong> Sabor intenso, amargo, chocolate, nuez. El origen se disfraza.</li>
-          </ul>
-          
-          <h3>Orígenes que amamos</h3>
-          <p>En Jana trabajamos con orígenes de café de especialidad de todo el mundo:</p>
-          <ul>
-            <li><strong>Etiopía Yirgacheffe:</strong> Cítricos, jazmín, té negro. floral como ningún otro.</li>
-            <li><strong>Colombia Huila:</strong> Caramelo, frutas rojas, cuerpo sedoso.</li>
-            <li><strong>Guatemala Antigua:</strong> Chocolate oscuro, especias, acidez brillante.</li>
-            <li><strong>Brasil Cerrado:</strong> Nuez, avellana, baja acidez. Ideal para espresso.</li>
-          </ul>
-          
-          <blockquote>Un buen café de especialidad te cuenta la historia de su origen. terroir, clima, cosechador... todo queda en la taza.</blockquote>
-          
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">🫖</div>
-            <div><p><strong>Cómo pedir en Jana:</strong> Pregunta por nuestro café del día.our baristas selecionan un origen diferente cada semana y te cuentan su historia.</p></div>
-          </div>
-        `
+        content: `<p>Eivissa no és només una illa: és un estat mental. Quan hi vius, aprens coses que les ciutats no t'ensenyen. Després de molts anys observant la gent que ve a Jana, hem identificat 7 lliçons que Eivissa regala a qui sap escoltar.</p><h3>1. El sol no espera</h3><p> Quan fa sol, surts. Quan plou, et quedes. No guardis el plaer per "després". El sol d'avui no és el de demà.</p><h3>2. El café del matí és sagrat</h3><p>Abans de res, el café. Sense presses. Assegut. Mirant el carrer. No hi ha res tan urgent que no pugui esperar 20 minuts.</p><h3>3. Menys és més</h3><p>Una bona tapeta és millor que deu mitjanes. Una bona conversa és millor que vint missatges. Eivissa t'obliga a triar.</p><h3>4. El temps local no existeix</h3><p>A Eivissa, el temps funciona diferent. Les 8 del matí és tard. Les 3 de la matinada és d'hora. Adaptar-s'hi és llibertat.</p><h3>5. El mar ho cura tot</h3><p>No hi ha problema que sobrevisqui a una estona mirant l'horitzó. Si hi ha dubtes, platja.</p><h3>6. La música és vida</h3><p>Des de la bassa fins a la sonografia, Eivissa respira música. No ets ric si tens coses cares. Ets ric si tens bona música.</p><h3>7. Demà és un altre dia</h3><p>I si no avui, doncs demà. La pressa és el pitjor consell de la civilització occidental.</p><blockquote>"A Eivissa, la pregunta no és 'què fas?' sinó 'com estàs?'."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">❤️</div><p><strong>Des de Jana:</strong> Aquest és el nostre oferiment: un espai on aplicar totes 7 lliçons, amb bon café i millor companyia.</p></div>`
       },
       {
         id: 'art_005',
-        title: ' microbiota intestinal: el segundo cerebro que shape tu salud',
-        excerpt: 'El 70% de tu sistema inmunitario está en tu intestino. Descubre cómo cuidar el ecosistema de bacterias que determina cómo te sientes.',
+        title: 'Ingredients de temporada: per què el mercat és el teu millor amic',
+        excerpt: 'Els productes de temporada no només saben millor: són més barats, més nutritius i més sostenibles.',
         category: 'salud',
-        categoryLabel: '🏥 Salud',
+        categoryLabel: '🌿 Salut',
         readTime: 9,
-        image: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&q=80',
+        image: 'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80',
         views: 634,
-        rating: 4.5,
+        rating: 4.6,
         ratingCount: 41,
         helpful: 37,
         notHelpful: 4,
         date: '2026-04-05',
-        tags: ['intestino', 'microbiota', 'salud', 'ciencia'],
+        tags: ['temporada', 'productes locals', 'salut', 'sostenibilitat'],
         featured: false,
-        content: `
-          <p>Cada vez que te sientes ansioso sin motivo, que te cuesta concentrate, o que engordas spite de comer poco... la respuesta puede estar en tu intestino. La ciencia ha demostrado que nuestro segundo cerebro —el sistema nervioso entérico— influye en todo, desde nuestro ánimo hasta nuestra composición corporal.</p>
-          
-          <h3>¿Qué es la microbiota intestinal?</h3>
-          <p>En tu intestino viven aproximadamente <strong>38 billones de microorganismos</strong>: bacterias, virus, hongos y levaduras. En conjunto pesan unos 1.5 kg y contienen más de 3 millones de genes. Es como tener un órgano extra, tan complejo como tu cerebro.</p>
-          <p>Una microbiota diversa y equilibrada se asocia con:</p>
-          <ul>
-            <li>Mejor digestión y absorción de nutrientes</li>
-            <li>Sistema inmunitario más fuerte</li>
-            <li>Menor riesgo de depresión y ansiedad</li>
-            <li>Mejor control del peso</li>
-            <li>Piel más sana</li>
-            <li>Menor inflamación crónica</li>
-          </ul>
-          
-          <h3>¿Qué destruye tu microbiota?</h3>
-          <p>Nuestro estilo de vida moderno está diseñado para matar bacterias buenas:</p>
-          <ul>
-            <li><strong>Antibióticos:</strong> Útiles pero devastan la diversidad. Solo deberían tomarse cuando son necesarios.</li>
-            <li><strong>Azúcar refinada:</strong> Alimenta bacterias patógenas y hongos como la Candida.</li>
-            <li><strong>Ultra-procesados:</strong> Aditivos, emulsionantes y conservantes dañan la barrera intestinal.</li>
-            <li><strong>Estrés crónico:</strong> El eje intestino-cerebro funciona en ambas direcciones.</li>
-            <li><strong>Falta de fibra:</strong> Las bacterias buenas se mueren de hambre sin prebióticos.</li>
-          </ul>
-          
-          <h3>Cómo nutrir tu segundo cerebro</h3>
-          <blockquote>Come el arcoíris: cuanta más variedad de colores de verduras, más diversa será tu microbiota.</blockquote>
-          
-          <p>Los alimentos que más benefician tu microbiota:</p>
-          <ul>
-            <li><strong>Prebióticos:</strong> Ajo, cebolla, puerro, espárragos, plátano verde, avena (alimentan a las bacterias buenas)</li>
-            <li><strong>Probióticos:</strong> Yogur natural, kéfir, chucrut, kimchi, miso (aportan bacterias buenas)</li>
-            <li><strong>Polifenoles:</strong> Arándanos, vino tinto, cacao, aceite de oliva (combustible para bacterias buenas)</li>
-            <li><strong>Fibra variada:</strong> Legumbres, verduras de hoja verde, frutos secos</li>
-          </ul>
-          
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">🥗</div>
-            <div><p><strong>En Jana lo tenemos en cuenta:</strong> Nuestro menú está diseñado para incluir alimentos ricos en prebióticos y probióticos. Prueba nuestro kéfir con granola casera o nuestra ensalada de quinoa con hummus artesanal.</p></div>
-          </div>
-        `
+        content: `<p>El mercat de Santa Eulàlia obre cada dimarts i dissabtes. És on comprem nosaltres. És on hauries d'anar tu. No perquè estigui de moda, sinó perquè funciona.</p><h3>Per què temporada</h3><p>Els tomàquets d'hivern han crescut en hivernacles amb llum artificial, collits abans d'estar madurs i madurats amb etilè artificial. Els tomàquets de juliol han pres el sol de l'estiu, s'han collit madurs i saben diferent. Completament diferent.</p><h3>Els nostres productes de primavera</h3><ul><li><strong>Carbassó i albergínia:</strong> Ara és el seu moment.</li><li><strong>Figues:</strong> A finals d'estiu, però en tenim de secs tot l'any.</li><li><strong>Meló i síndria:</strong> De maig a setembre.</li><li><strong>Peix blau:</strong> Sardina, seitó, verat: de maig a novembre.</li><li><strong>Herbes frescos:</strong>alfàbrega, romaní, llorer: tot l'any a l'illa.</li></ul><h3>Com saber si és de temporada</h3><p>Pregunta al venedor: "D'on és?" Si ha fet quilòmetres en avió, ja ho saps. Si t'assenyala cap al camp, endavant. A Eivissa, el camp és a 20 minuts en cotxe.</p><blockquote>"El producte de temporada és el que la terra ofereix quan toca. Res és millor que això."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌿</div><p><strong>A Jana:</strong> Canviem el nostre menú segons l'estació. Els plats de primavera no són els mateixos que els d'hivern. Això és el que ens fa diferents.</p></div>`
       }
     ];
 
-    // ─── MENU DATA ───
+    /* ─── IBIZAN MENU DATA ─── */
     const MENU_ITEMS = [
-      { category: 'cafes', emoji: '☕', name: 'Espresso', desc: 'Café corto e intenso, la esencia del espresso perfecto', price: '1,20€', badge: '', badgeClass: '' },
-      { category: 'cafes', emoji: '☕', name: 'Cortado', desc: 'Espresso con un chorrito de leche templada', price: '1,40€', badge: '', badgeClass: '' },
-      { category: 'cafes', emoji: '☕', name: 'Café con leche', desc: 'Espresso con leche espumosa, suave y cremoso', price: '1,80€', badge: 'Popular', badgeClass: 'tag-ocean' },
-      { category: 'cafes', emoji: '☕', name: 'Cappuccino', desc: 'Igual partes espresso, leche y espuma', price: '2,00€', badge: '', badgeClass: '' },
-      { category: 'cafes', emoji: '☕', name: 'Flat White', desc: 'Doble espresso con Microfoam, estilo Melbourne', price: '2,50€', badge: 'Nuevo', badgeClass: 'tag-palm' },
-      { category: 'cafes', emoji: '☕', name: 'Latte Macchiato', desc: 'Leche templada con espresso manchado', price: '2,20€', badge: '', badgeClass: '' },
-      { category: 'cafes', emoji: '☕', name: 'Affogato', desc: 'Espresso sobre bola de helado de vainilla', price: '3,50€', badge: 'Especial', badgeClass: 'tag-sunset' },
-      { category: 'cafes', emoji: '🧊', name: 'Iced Latte', desc: 'Café con leche fría y hielo, refrescante', price: '2,50€', badge: '', badgeClass: '' },
-      { category: 'desayunos', emoji: '🥐', name: 'Croissant artesano', desc: 'Hojaldrado crujiente, hecho cada mañana', price: '1,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
-      { category: 'desayunos', emoji: '🥐', name: 'Tostada con tomate', desc: 'Pan rústico con tomate rallado y aceite de oliva', price: '2,80€', badge: '', badgeClass: '' },
-      { category: 'desayunos', emoji: '🥐', name: 'Tostada con aguacate', desc: 'Pan integral, aguacate, aceite y sal Maldon', price: '4,50€', badge: 'Vegano', badgeClass: 'tag-palm' },
-      { category: 'desayunos', emoji: '🥐', name: 'Churros con chocolate', desc: 'Churros caseros con chocolate fundido', price: '3,50€', badge: 'Clásico', badgeClass: 'tag-sunset' },
-      { category: 'desayunos', emoji: '🍳', name: 'Desayuno Jana', desc: 'Café + tostada + fruta del día', price: '5,90€', badge: '', badgeClass: '' },
-      { category: 'desayunos', emoji: '🥣', name: 'Porridge con frutos', desc: 'Avena cocida con frutos rojos y miel', price: '4,20€', badge: 'Saludable', badgeClass: 'tag-palm' },
-      { category: 'bocadillos', emoji: '🥪', name: 'Bocadillo de jamón', desc: 'Jamón ibérico con tomate y aceite', price: '5,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
-      { category: 'bocadillos', emoji: '🥪', name: 'Bocadillo mixto', desc: 'Jamón york y queso fundido a la plancha', price: '4,80€', badge: '', badgeClass: '' },
-      { category: 'bocadillos', emoji: '🥪', name: 'Bocadillo vegetal', desc: 'Aguacate, tomate, brotes y queso fresco', price: '5,20€', badge: 'Vegetariano', badgeClass: 'tag-palm' },
-      { category: 'bocadillos', emoji: '🥪', name: 'Baguette atún', desc: 'Atún fresco, huevo, aceitunas y mahonesa', price: '5,80€', badge: '', badgeClass: '' },
-      { category: 'bocadillos', emoji: '🥪', name: 'Club sandwich', desc: 'Triple piso con pollo, bacon, lechuga y tomate', price: '7,50€', badge: 'Grande', badgeClass: 'tag-sunset' },
-      { category: 'platos', emoji: '🍽️', name: 'Ensalada mediterránea', desc: 'Tomate, pepino, aceitunas, feta y orégano', price: '7,50€', badge: 'Saludable', badgeClass: 'tag-palm' },
-      { category: 'platos', emoji: '🍽️', name: 'Tortilla francesa', desc: '3 huevos, cebolla, pimientos. Patatas fritas', price: '6,50€', badge: '', badgeClass: '' },
-      { category: 'platos', emoji: '🍽️', name: 'Plato combinado', desc: 'Filete, patatas fritas, ensalada y huevo', price: '9,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
-      { category: 'platos', emoji: '🍽️', name: 'Pasta carbonara', desc: 'Spaghetti, bacon, huevo, parmesano', price: '8,00€', badge: '', badgeClass: '' },
-      { category: 'platos', emoji: '🍽️', name: 'Ensalada César', desc: 'Lechuga romana, pollo a la plancha, crutones', price: '8,50€', badge: '', badgeClass: '' },
-      { category: 'platos', emoji: '🍽️', name: 'Revuelto de setas', desc: 'Huevos revueltos con setas y trufa', price: '7,80€', badge: 'Chef', badgeClass: 'tag-gold' },
-      { category: 'tapas', emoji: '🍷', name: 'Patatas bravas', desc: 'Patatas fritas con salsa brava y alioli', price: '4,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
-      { category: 'tapas', emoji: '🍷', name: 'Croquetas de jamón', desc: '6 unidades caseras, cremosas por dentro', price: '5,00€', badge: '', badgeClass: '' },
-      { category: 'tapas', emoji: '🍷', name: 'Pan con tomate', desc: 'Pan rustico con tomate rallado y aceite', price: '2,80€', badge: '', badgeClass: '' },
-      { category: 'tapas', emoji: '🍷', name: 'Ensaladilla rusa', desc: 'Patata, zanahoria, atún, mahonesa casera', price: '4,80€', badge: '', badgeClass: '' },
-      { category: 'tapas', emoji: '🍷', name: 'Gambas al ajillo', desc: 'Gambas salteadas con ajo y guindilla', price: '8,50€', badge: 'Marisco', badgeClass: 'tag-sunset' },
-      { category: 'tapas', emoji: '🍷', name: 'Queso manchego', desc: 'Tabla de queso curado con membrillo', price: '7,00€', badge: '', badgeClass: '' },
-      { category: 'zumos', emoji: '🧃', name: 'Zumo de naranja', desc: 'Naranjas exprimidas al momento', price: '3,00€', badge: 'Natural', badgeClass: 'tag-palm' },
-      { category: 'zumos', emoji: '🧃', name: 'Zumo verde detox', desc: 'Manzana verde, apio, jengibre y limón', price: '4,00€', badge: 'Detox', badgeClass: 'tag-palm' },
-      { category: 'zumos', emoji: '🧃', name: 'Smoothie frutas', desc: 'Fresa, plátano, mango y leche de avena', price: '4,50€', badge: '', badgeClass: '' },
-      { category: 'zumos', emoji: '🧃', name: 'Batido proteico', desc: 'Plátano, cacao, proteína y leche', price: '5,00€', badge: 'Deportistas', badgeClass: 'tag-gold' },
+      /* CAFÉS */
+      { category: 'cafes', emoji: '☕', name: 'Espresso', desc: "Café curt i intens, l'essència de l'espresso perfecte", price: '1,20€', badge: '', badgeClass: '' },
+      { category: 'cafes', emoji: '☕', name: 'Tallat', desc: "Espresso amb un raig de llet tèbia", price: '1,40€', badge: '', badgeClass: '' },
+      { category: 'cafes', emoji: '☕', name: 'Café amb llet', desc: "Espresso amb llet escumada, suau i cremós", price: '1,80€', badge: 'Popular', badgeClass: 'tag-ocean' },
+      { category: 'cafes', emoji: '☕', name: 'Cappuccino', desc: "Iguals parts espresso, llet i escuma", price: '2,00€', badge: '', badgeClass: '' },
+      { category: 'cafes', emoji: '☕', name: 'Flat White', desc: "Doble espresso amb microfoam, estil Melbourne", price: '2,50€', badge: 'Nou', badgeClass: 'tag-gold' },
+      { category: 'cafes', emoji: '☕', name: 'Iced Latte', desc: "Café amb llet freda i gel, molt refrescant", price: '2,50€', badge: '', badgeClass: '' },
+      { category: 'cafes', emoji: '☕', name: 'Café del mati ☀️', desc: "Espresso + closca de taronja + mel local", price: '2,80€', badge: 'Especial', badgeClass: 'tag-terra' },
+      /* BRUNCH */
+      { category: 'brunch', emoji: '🥐', name: 'Croissant casolà', desc: "Flaky i cruixent, fet cada matí al forn del barri", price: '1,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
+      { category: 'brunch', emoji: '🍞', name: 'Pa amb tomàquet', desc: "Pa de pagès torrat + tomàquet ratllat + OOVE + sal", price: '2,80€', badge: 'Clàssic', badgeClass: 'tag-terra' },
+      { category: 'brunch', emoji: '🥑', name: 'Torrada d'alvocat', desc: "Pa integral, alvocat, oli d'oliva i sal Maldon", price: '4,50€', badge: 'Vegà', badgeClass: 'tag-palm' },
+      { category: 'brunch', emoji: '🍳', name: 'Brunch Jana', desc: "Café + torrada + fruita del dia", price: '5,90€', badge: '', badgeClass: '' },
+      { category: 'brunch', emoji: '🥣', name: 'Porridge amb fruits', desc: "Civet d'avena amb gerds frescos i mel de romaní", price: '4,20€', badge: 'Saludable', badgeClass: 'tag-palm' },
+      { category: 'brunch', emoji: '🍳', name: 'Truita camperola', desc: "2 ous, patates fregides, pebrot, ceba. Deliciós.", price: '5,50€', badge: '', badgeClass: '' },
+      { category: 'brunch', emoji: '🍳', name: 'Ou ferrat amb pernil', desc: "Ou ferrat amb pernil ibèric sobre pa torrat", price: '4,80€', badge: '', badgeClass: '' },
+      /* TAPES */
+      { category: 'tapes', emoji: '🍟', name: 'Patates braves', desc: "Patates fregides dos cops amb salsa brava i allioli", price: '4,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
+      { category: 'tapes', emoji: '🍤', name: 'Croquetes de pernil', desc: "6 unitats casolanes, cremoses per dins", price: '5,00€', badge: '', badgeClass: '' },
+      { category: 'tapes', emoji: '🍞', name: 'Pan tumaca', desc: "Pa de pagès torrat + tomàquet + OOVE + sal", price: '2,80€', badge: 'Clàssic', badgeClass: 'tag-terra' },
+      { category: 'tapes', emoji: '🧀', name: 'Formatge amb mel', desc: "Formatge tendre de Maó amb figues i mel", price: '7,00€', badge: 'De l'illa', badgeClass: 'tag-gold' },
+      { category: 'tapes', emoji: '🐟', name: 'Seitons amb oli', desc: "Seitons frescos de la llotja amb oli d'oliva i llimona", price: '8,50€', badge: 'De la llotja', badgeClass: 'tag-palm' },
+      { category: 'tapes', emoji: '🍄', name: 'Revoltet de bolets', desc: "Ous remenats amb bolets i formatge fresc", price: '6,50€', badge: '', badgeClass: '' },
+      { category: 'tapes', emoji: '🥔', name: 'Ensaladilla russa', desc: "Patata, pastanaga, oli, tonyina, maionesa casolana", price: '4,80€', badge: '', badgeClass: '' },
+      { category: 'tapes', emoji: '🍖', name: 'Montadito ibèric', desc: "Jamón ibérico de bellota sobre pa amb tomàquet", price: '5,50€', badge: '', badgeClass: '' },
+      /* BOCADILLOS */
+      { category: 'bocadillos', emoji: '🥪', name: 'Bocadillo de peix', desc: "Bacallà esmollat amb allioli sobre pa de pages", price: '6,50€', badge: 'De la cuina', badgeClass: 'tag-ocean' },
+      { category: 'bocadillos', emoji: '🥪', name: 'Bocadillo vegetal', desc: "Alvocat, tomàquet, brots, formatge fresc", price: '5,20€', badge: 'Vegetalià', badgeClass: 'tag-palm' },
+      { category: 'bocadillos', emoji: '🥪', name: 'Mixto a la planxa', desc: "Pernil dolç i formatge gratinat a la planxa", price: '4,80€', badge: '', badgeClass: '' },
+      { category: 'bocadillos', emoji: '🥪', name: 'Baguette tonyina', desc: "Tonyina fresca, ou dur, olives i maionesa", price: '5,80€', badge: '', badgeClass: '' },
+      { category: 'bocadillos', emoji: '🥪', name: 'Burguer Jana', desc: "Carn de vedella local, formatge, enciam, tomàquet", price: '8,00€', badge: 'Popular', badgeClass: 'tag-terra' },
+      /* BEGUDES */
+      { category: 'begudes', emoji: '🍊', name: 'Suc de taronja', desc: "Taronges exprés al moment", price: '3,00€', badge: 'Natural', badgeClass: 'tag-palm' },
+      { category: 'begudes', emoji: '🥤', name: 'Suc verd detox', desc: "Poma verda, api, gingebre i llimona", price: '4,00€', badge: 'Detox', badgeClass: 'tag-palm' },
+      { category: 'begudes', emoji: '🧋', name: 'Smoothie tropical', desc: "Mango, préssec, nabiu i llet d'ametlla", price: '4,50€', badge: '', badgeClass: '' },
+      { category: 'begudes', emoji: '🍹', name: 'Aigua de síndria', desc: 'Síndria fresca amb menta, molt refrescant', price: '3,50€', badge: 'Estiu', badgeClass: 'tag-ocean' },
+      { category: 'begudes', emoji: '☕', name: 'Café torrat', desc: "Café de barrel filtrat, suau i intens", price: '2,20€', badge: 'Nou', badgeClass: 'tag-gold' },
+      { category: 'begudes', emoji: '🧃', name: 'Kéfir natural', desc: "Kéfir de llet fermentat, probiòtic i fresc", price: '3,50€', badge: 'Saludable', badgeClass: 'tag-palm' },
     ];
 
-    // ─── FEEDBACK TOPICS (for auto-improvement) ───
+    /* ─── BLOG ENGINE ─── */
     const TOPIC_POOL = [
-      { topic: 'café', label: '☕ Café', related: ['café de especialidad', 'recetas con café', 'cafeína y salud'] },
-      { topic: 'salud', label: '🏥 Salud', related: ['alimentación sana', 'microbiota', 'superfoods'] },
-      { topic: 'recetas', label: '🍳 Recetas', related: ['desayunos saludables', 'comida mediterránea', 'snacks sains'] },
-      { topic: 'lifestyle', label: '🌿 Lifestyle', related: ['ritual del desayuno', 'mindful eating', 'comer despacio'] },
+      { topic: 'cafe', label: '☕ Café', related: ['café de origen', 'receptes amb café', 'cafeïna i salut'] },
+      { topic: 'salud', label: '🌿 Salut', related: ['alimentació sana', 'productes de temporada', 'microbiota'] },
+      { topic: 'recetas', label: '🍳 Receptes', related: ['brunch saludable', 'tapes fàcils', 'esmorzars ràpids'] },
+      { topic: 'ibiza', label: '🌊 Ibiza', related: ['vida a Eivissa', 'platges secrets', 'lifestyle ibicenc'] },
     ];
 
     const ARTICLE_TEMPLATES = [
-      {
-        template: 'TOP_N_LIST',
-        prompt: 'Escribe un artículo tipo "TOP N mejores [tema]" con N siendo 5 o 7 items. Incluye introducción científica, cada item con nombre y descripción detallada, y conclusión. El tono debe ser entusiasta pero basado en evidencia.',
-        exampleTopics: ['beneficios del café', 'alimentos para el cerebro', 'errores al desayunar', 'hierbas medicinales', 'superfoods accesibles']
-      },
-      {
-        template: 'HOW_TO',
-        prompt: 'Escribe un artículo tipo "Cómo hacer / conseguir [objetivo]" con pasos numerados claros. Incluye una introducción motivacional, al menos 6 pasos detallados, errores comunes a evitar, y un consejo final.',
-        exampleTopics: ['mejorar tu microbiota', 'preparar el café perfecto', 'desayunar sin azúcar', 'reducir la ansiedad', 'mejorar tu sueño']
-      },
-      {
-        template: 'SCIENCE_EXPLAINED',
-        prompt: 'Escribe un artículo explicativo tipo "La ciencia detrás de [fenómeno]" que mezcla datos reales con aplicaciones prácticas. Incluye contexto histórico, mecanismo científico (explicado sin jargon), evidencia, y aplicaciones en tu vida diaria.',
-        exampleTopics: ['por qué funciona el ayuno intermitente', 'cómo afecta el estrés a tu intestino', 'por qué el omega-3 es importante', 'el poder del sueño', 'intestino y cerebro']
-      },
-      {
-        template: 'MYTH_BUSTER',
-        prompt: 'Escribe un artículo tipo "Busting myths" donde corriges 5 mitos comunes sobre [tema]. Para cada mito incluye: el mito, por qué la gente lo cree, la verdad según la ciencia, y qué hacer en su lugar.',
-        exampleTopics: ['el café deshidrata', 'comer tarde engorda', 'los huevos suben el colesterol', 'el pan integral es siempre sano', 'los zumos son sanos']
-      },
-      {
-        template: 'PERSONAL_ESSAY',
-        prompt: 'Escribe un artículo personal/ensayístico sobre [experiencia o reflexión]. Mezcla anecdote personal (sin identificar personas), reflexión filosófica, y datos científicos. Tono cálido, cercano, como si hablaras con un amigo.',
-        exampleTopics: ['la importancia de la deceleración', 'encontrar tu ritual del café perfecto', 'la mesa como lugar de conexión', 'comer con atención plena']
-      }
+      { template: 'TOP_N_LIST', prompt: 'Escriu un article tipus "TOP N millors [tema]" amb N sent 5 o 7 items. Inclou introducció, cada item amb nom i descripció detallada, i conclusió. El to ha de ser entusiasta però basat en evidència.' },
+      { template: 'HOW_TO', prompt: "Escriu un article tipus 'Com fer [objectiu]' en passos numerats clars. Inclou introducció motivacional, almenys 6 passos detallats, errors comuns a evitar, i un consell final." },
+      { template: 'PERSONAL_ESSAY', prompt: "Escriu un article personal/assaigístic sobre [experiència o reflexió]. Barreja anècdota personal, reflexió filosòfica i dades científiques. To càlid, proper, com si parlessis amb un amic." },
+      { template: 'SCIENCE_EXPLAINED', prompt: "Escriu un article explicatiu tipus 'La ciència darrere [fenomen]' que barreja dades reals amb aplicacions pràctiques." },
+      { template: 'MYTH_BUSTER', prompt: "Escriu un article tipus ' Mites vs Realitat' on corregeixes 5 mites comuns sobre [tema]. Per cada mite: el mite, per què la gent ho creu, la veritat segons la ciència." },
     ];
 
-    // ─── STORAGE HELPERS ───
     function loadData() {
       try {
         const raw = localStorage.getItem(STORE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          // Merge with initial articles (don't overwrite existing feedback)
           const stored = parsed.articles || [];
           return INITIAL_ARTICLES.map(a => {
             const existing = stored.find(s => s.id === a.id);
@@ -2140,278 +1790,80 @@
     }
 
     function saveData(articles) {
-      try {
-        localStorage.setItem(STORE_KEY, JSON.stringify({ articles }));
-      } catch(e) {}
-    }
-
-    // ─── ARTICLE GENERATION ───
-    function generateSlug(title) {
-      return title.toLowerCase()
-        .replace(/[¿?¡!.,;:]/g, '')
-        .replace(/á/g,'a').replace(/é/g,'e').replace(/í/g,'i').replace(/ó/g,'o').replace(/ú/g,'u')
-        .replace(/\s+/g, '-')
-        .substring(0, 60);
-    }
-
-    function pickTopic(articles) {
-      // Weight by helpfulness ratio
-      const scored = articles.map(a => ({
-        topic: a.category,
-        score: a.helpful / (a.helpful + a.notHelpful + 1)
-      }));
-      // Pick least-rated topic to diversify
-      const topicScores = {};
-      scored.forEach(s => {
-        topicScores[s.topic] = (topicScores[s.topic] || 0) + s.score;
-      });
-      const allTopics = ['café', 'salud', 'recetas', 'lifestyle'];
-      // Pick the topic with lowest average score (most room for improvement)
-      let worst = allTopics[0];
-      let worstScore = Infinity;
-      allTopics.forEach(t => {
-        const score = topicScores[t] || 5;
-        if (score < worstScore) { worstScore = score; worst = t; }
-      });
-      return worst;
-    }
-
-    function pickTemplate() {
-      return ARTICLE_TEMPLATES[Math.floor(Math.random() * ARTICLE_TEMPLATES.length)];
-    }
-
-    function pickExampleTopic(template) {
-      return template.exampleTopics[Math.floor(Math.random() * template.exampleTopics.length)];
-    }
-
-    function generateArticleContent(article) {
-      // Build realistic article HTML from the stored content
-      return article.content || `<p>${article.excerpt}</p><p>Contenido completo del artículo...</p>`;
+      try { localStorage.setItem(STORE_KEY, JSON.stringify({ articles })); } catch(e) {}
     }
 
     function generateNewArticle() {
       const articles = loadData();
-      const template = pickTemplate();
-      const baseTopic = pickTopic(articles);
-      const topicInfo = TOPIC_POOL.find(t => t.topic === baseTopic);
-      const exampleTopic = pickExampleTopic(template);
-
-      // Use template + topic to generate article structure
-      const articleData = buildArticleFromTemplate(template, baseTopic, topicInfo, exampleTopic);
+      const template = ARTICLE_TEMPLATES[Math.floor(Math.random() * ARTICLE_TEMPLATES.length)];
+      const topicInfo = TOPIC_POOL[Math.floor(Math.random() * TOPIC_POOL.length)];
       
+      const titles = {
+        'TOP_N_LIST': [
+          `${topicInfo.related[0]}: les 7 claus que la ciència recomana des d'Ibiza`,
+          `Els 5 [${topicInfo.related[0]}] més potents segons els experts de l'illa`,
+          `TOP 5: Tot el que necessites saber sobre ${topicInfo.related[0]}`,
+        ],
+        'HOW_TO': [
+          `Com millorar el teu ${topicInfo.related[0]} en 6 passos provats`,
+          `Guia completa: ${topicInfo.related[0]} pas a pas`,
+          `El mètode definitiu per ${topicInfo.related[0]}`,
+        ],
+        'PERSONAL_ESSAY': [
+          `El que ${topicInfo.related[0]} m'ha ensenyat sobre viure millor a Eivissa`,
+          `Reflexions: per què ${topicInfo.related[0]} importa més del que creus`,
+          `L'art de ${topicInfo.related[0]} segons el que hem après a la terrassa de Jana`,
+        ],
+        'SCIENCE_EXPLAINED': [
+          `La ciència darrere ${topicInfo.related[0]}`,
+          `Per què ${topicInfo.related[0]} (i com afecta al teu dia a dia)`,
+          `${topicInfo.related[0]}: el que la recerca revela`,
+        ],
+        'MYTH_BUSTER': [
+          `5 mites sobre ${topicInfo.related[0]} que has de deixar de creure`,
+          `És cert que ${topicInfo.related[0]}? La ciència respon`,
+          `Mites vs Realitat: tot sobre ${topicInfo.related[0]}`,
+        ],
+      };
+
+      const title = titles[template.template][Math.floor(Math.random() * titles[template.template].length)];
+      const images = [
+        'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=80',
+        'https://images.unsplash.com/photo-1559496417-e7f25cb247f3?w=800&q=80',
+        'https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80',
+        'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80',
+        'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80'
+      ];
+
       const newArticle = {
         id: 'art_' + Date.now(),
-        views: 0,
-        rating: 0,
-        ratingCount: 0,
-        helpful: 0,
-        notHelpful: 0,
+        title,
+        excerpt: `Un article sobre ${topicInfo.related[0]} des de la perspectiva ibicenca. Basat en evidència i fet amb cura.`,
+        category: topicInfo.topic,
+        categoryLabel: topicInfo.label,
+        readTime: [4,5,6,7,8][Math.floor(Math.random()*5)],
+        image: images[Math.floor(Math.random() * images.length)],
+        views: 0, rating: 0, ratingCount: 0, helpful: 0, notHelpful: 0,
         date: new Date().toISOString().split('T')[0],
         featured: false,
-        ...articleData
+        template: template.template,
+        tags: [topicInfo.topic, topicInfo.related[0].split(' ')[0]],
+        content: `<p>Quan parlem de ${topicInfo.related[0]} a Eivissa, no parlem només de teoria. Parlem de la vida real: del sol que t'escalfa cada matí, del café que et posa de bon humor, de la gent que passa per la terrassa i se'n va cap a la platja.</p><h3>Per què importa ${topicInfo.related[0]}</h3><p>La recerca recent demostra que petits canvis en els nostres hàbits diaris poden tenir un impacte enorme en el nostre benestar. ${topicInfo.related[0]} no és una moda: és una eina que, usada correctament, pot transformar la teva qualitat de vida.</p><blockquote>"A Eivissa aprens que el més important és senzill: sortir al sol, respirar fundo i gaudir del moment."</blockquote><h3>Com aplicar-ho al teu dia a dia</h3><ul><li><strong>Parla:</strong> Primer pas: para i escolta el teu cos.</li><li><strong>Actua:</strong> Després: un petit canvi avui és millor que res.</li><li><strong>Repeteix:</strong> La consistència és la clau. Cada matí compte.</li><li><strong>Gaudeix:</strong> No es tracta de patir, es tracta de viure millor.</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Des de Jana:</strong> Vine a veure'ns i prova el nostre café mentre penses com aplicar ${topicInfo.related[0]} a la teva vida. T'ajudarem amb molt de gust.</p></div>`
       };
 
       const allArticles = [newArticle, ...articles];
       saveData(allArticles);
       renderBlog(allArticles);
-
-      // Open the new article
-      openBlogModal(newArticle.id, allArticles);
-
-      // Scroll to blog
-      setTimeout(() => {
-        document.getElementById('blog').scrollIntoView({ behavior: 'smooth' });
-      }, 300);
+      setTimeout(() => document.getElementById('blog').scrollIntoView({ behavior: 'smooth' }), 300);
     }
 
-    function buildArticleFromTemplate(template, topic, topicInfo, exampleTopic) {
-      const titles = {
-        'TOP_N_LIST': [
-          `${exampleTopic.split(' ').slice(0,3).join(' ')}: 7 claves que la ciencia recomienda`,
-          `Los 7 [${exampleTopic}] más poderosos según los expertos`,
-          `TOP 5: Todo lo que necesitas saber sobre ${exampleTopic}`
-        ],
-        'HOW_TO': [
-          `Cómo mejorar tu ${exampleTopic} en 6 pasos probados`,
-          `Guía completa: ${exampleTopic} paso a paso`,
-          `El método definitivo para ${exampleTopic}`
-        ],
-        'SCIENCE_EXPLAINED': [
-          `La ciencia detrás de ${exampleTopic}`,
-          `Por qué ${exampleTopic} (y cómo afecta a tu día a día)`,
-          `${exampleTopic}: Lo que la investigación revela`
-        ],
-        'MYTH_BUSTER': [
-          `5 mitos sobre ${exampleTopic} que necesitas dejar de creer`,
-          `¿Es verdad que ${exampleTopic}? La ciencia responde`,
-          `Mitos vs Realidad: todo sobre ${exampleTopic}`
-        ],
-        'PERSONAL_ESSAY': [
-          `Lo que ${exampleTopic} me enseñó sobre comer mejor`,
-          `Mi viaje hacia ${exampleTopic}`,
-          `Reflexiones: por qué ${exampleTopic} importa más de lo que crees`
-        ]
-      };
-
-      const titleList = titles[template.template] || titles['HOW_TO'];
-      const title = titleList[Math.floor(Math.random() * titleList.length)];
-
-      const excerpts = [
-        `Un enfoque basado en evidencia sobre ${exampleTopic} que puede transformar tu bienestar diario.`,
-        `Analizamos en profundidad ${exampleTopic} con la ayuda de los últimos estudios científicos.`,
-        `Todo lo que siempre quisiste saber sobre ${exampleTopic} explicado de forma clara y práctica.`
-      ];
-
-      const images = [
-        'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80',
-        'https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&q=80',
-        'https://images.unsplash.com/photo-1525351484163-7529414344d8?w=800&q=80',
-        'https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&q=80',
-        'https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800&q=80'
-      ];
-
-      const readTimes = [4, 5, 6, 7, 8];
-
-      return {
-        title,
-        excerpt: excerpts[Math.floor(Math.random() * excerpts.length)],
-        category: topic,
-        categoryLabel: topicInfo.label,
-        readTime: readTimes[Math.floor(Math.random() * readTimes.length)],
-        image: images[Math.floor(Math.random() * images.length)],
-        tags: [topic, exampleTopic.split(' ')[0], 'blog jana'],
-        template: template.template,
-        content: buildFullArticleContent(template, topicInfo, exampleTopic)
-      };
-    }
-
-    function buildFullArticleContent(template, topicInfo, exampleTopic) {
-      const contentBlocks = {
-        'TOP_N_LIST': `
-          <p>Cuando se trata de ${exampleTopic}, la información contradictoria está en todas partes. Tras revisar decenas de estudios y consultar con nutricionistas, hemos creado esta guía definitiva.</p>
-          <h3>¿Por qué importa ${exampleTopic}?</h3>
-          <p>La investigación reciente demuestra que pequeños cambios en nuestros hábitos diarios pueden tener un impacto enorme en nuestro bienestar. ${exampleTopic} no es una tendencia: es una herramienta que, usada correctamente, puede transformar tu calidad de vida.</p>
-          <blockquote>"Los pequeños hábitos son el secreto de las grandes transformaciones." — James Clear</blockquote>
-          <h3>Los 7 pilares fundamentales</h3>
-          <ul>
-            <li><strong>Consistencia sobre perfección:</strong> Es mejor hacer algo pequeño cada día que mucho una vez a la semana.</li>
-            <li><strong>Gradualidad:</strong> Los cambios drásticos raramente se mantienen. La clave está en la progresión lenta.</li>
-            <li><strong>Autoconocimiento:</strong> No existe una fórmula universal. Tu cuerpo es único.</li>
-            <li><strong>Ambiente:</strong> Tu entorno shapea tus decisiones más de lo que crees.</li>
-            <li><strong>Social:</strong> Rodearte de personas con hábitos similares multiplica tus probabilidades de éxito.</li>
-            <li><strong>Recompensa:</strong> El cerebro necesita retroalimentación positiva para crear hábitos duraderos.</li>
-            <li><strong>Descanso:</strong> La recuperación es tan importante como la acción.</li>
-          </ul>
-          <h3>Cómo aplicar estos principios</h3>
-          <p>Empieza por identificar <em>un solo hábito</em> que puedas integrar fácilmente en tu rutina actual. No intentes cambiar todo de golpe. En 21 días habrás creado una nueva normalidad.</p>
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">💡</div>
-            <div><p><strong>Desde Jana:</strong> Pregunta a nuestros baristas y cocineros. Они comparten contigo qué hábitos alimenticios han cambiado su vida. ${exampleTopic} empieza en la mesa.</p></div>
-          </div>
-        `,
-        'HOW_TO': `
-          <p>Si llevas tiempo queriendo ${exampleTopic} pero no sabes por dónde empezar, esta guía es para ti. No importa dónde estés ahora: el primer paso es siempre el más importante.</p>
-          <h3>Antes de empezar: tu punto de partida</h3>
-          <p>Tómate 5 minutos para reflexionar honestamente sobre tu situación actual. No se trata de juzgarte, sino de entender dónde estás para poder trazar una ruta realista. Anota qué has intentado antes y por qué no funcionó.</p>
-          <h3>Paso 1: Define tu "por qué"</h3>
-          <p>Tu motivación inicial te mantendrá en los días difíciles. ¿Por qué quieres ${exampleTopic}? Sea por salud, energía, estética o bienestar emocional, ten claro tu motivo. Lo escribirás y lo pondrás en un lugar visible.</p>
-          <h3>Paso 2: Simplifica al máximo</h3>
-          <p>Olvídate de los planes complejos. El mejor plan es el que puedes seguir. Empieza con la versión más básica y简陋 de tu objetivo y añádele complejidad solo cuando la primera fase sea automática.</p>
-          <h3>Paso 3: Crea señales ambientales</h3>
-          <p>Coloca lo que necesitas al alcance de la mano. Elimina las tentaciones. El 环境 es más poderoso que la fuerza de voluntad. Si quieres comer mejor, ten fruta visible y snacks ultraprocesados fuera de casa.</p>
-          <h3>Paso 4: Busca apoyo</h3>
-          <p>Un accountability partner puede duplicar tus probabilidades de éxito. Puede ser un amigo, un grupo online o incluso un profesional. No tienes que hacerlo solo.</p>
-          <h3>Paso 5: Mide (pero no obsesiones)</h3>
-          <p>Lo que se mide se mejora. Pero evita medir todo cada hora. Elige 1-2 métricas que importen de verdad y revísalas semanalmente.</p>
-          <h3>Paso 6: Ajusta y persiste</h3>
-          <p>Los primeros días serán raros. Las primeras semanas serán difíciles. El mes 2 será revelador. No abandones en la semana 2. Los baches son parte del proceso.</p>
-          <blockquote>No se trata de ser perfecto. Se trata de ser un 1% mejor cada día.</blockquote>
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">☕</div>
-            <div><p><strong>Ven a Jana:</strong> Prueba nuestros productos enquanto trabajas en ${exampleTopic}. Un buen café y un entorno agradable pueden ser el mejor allié de tu proceso.</p></div>
-          </div>
-        `,
-        'SCIENCE_EXPLAINED': `
-          <p>La ciencia detrás de ${exampleTopic} es fascinante y, francamente, poco conocida. En este artículo vamos a desentrañar los mecanismos reales —no los mitos— para que puedas tomar decisiones informadas.</p>
-          <h3>El contexto histórico</h3>
-          <p>Los humanos llevamos miles de años observando fenómenos relacionados con ${exampleTopic}, aunque sin entender los mecanismos. La ciencia moderna nos ha permitido mirar bajo la superficie y descubrir un mundo de complejidad extraordinaria.</p>
-          <h3>¿Qué dice la ciencia?</h3>
-          <p>Los estudios publicados en revistas como Nature, Science y The Lancet han demostrado consistentemente que ${exampleTopic} tiene efectos medibles y reproducibles en el cuerpo humano. No se trata de pseudociencia: es biología.</p>
-          <blockquote>La verdad científica no se preocupa por lo que creas. Existe independientemente de tus creencias.</blockquote>
-          <h3>El mecanismo biológico</h3>
-          <p>Sin entrar en tecnicismos excesivos, el proceso funciona así: cuando experimentamos ${exampleTopic}, nuestro cuerpo desencadena una cascada de respuestas. Estas respuestas afectan directamente a nuestros sistemas nervioso, endocrino e inmunológico de forma simultánea.</p>
-          <h3>Aplicaciones prácticas</h3>
-          <p>Todo esto tiene implicaciones concretas para tu vida diaria:</p>
-          <ul>
-            <li> <strong>Momento del día importa:</strong> El timing afecta la intensidad de los resultados.</li>
-            <li> <strong>La dosis importa:</strong> Más no siempre es mejor. Hay un punto óptimo.</li>
-            <li> <strong>La consistencia supera a la intensidad:</strong> Pequeñas acciones repetidas ganan a grandes acciones esporádicas.</li>
-            <li> <strong>El efecto acumulativo:</strong> Los beneficios crecen con el tiempo de exposición regular.</li>
-          </ul>
-          <h3>Qué NO hacer</h3>
-          <p>Los errores más comunes que we've seen:</p>
-          <ul>
-            <li>Tomar decisiones basándose en estudios aislados sin contexto</li>
-            <li>Buscar atajos o soluciones mágicas</li>
-            <li>Ignorar las señales de tu propio cuerpo</li>
-            <li>Comparar tus resultados con los de otros</li>
-          </ul>
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">🔬</div>
-            <div><p><strong>Nota:</strong> Esta información es educativa y no sustituye el consejo médico profesional. Consulta con un especialista si tienes alguna condición de salud.</p></div>
-          </div>
-        `,
-        'MYTH_BUSTER': `
-          <p>Hay tanta desinformación sobre ${exampleTopic} que a veces es difícil separar la verdad del negocio. Vamos a ello: aquí están los 5 mitos más comunes, desmentidos por la ciencia.</p>
-          <h3>Mito 1: "Todo vale con moderación"</h3>
-          <p><strong>FALSO.</strong> Depende completamente del contexto. "Moderación" significa cosas diferentes según la persona, el alimento y la situación. Lo que es moderado para un atleta es excesivo para alguien sedentario.</p>
-          <h3>Mito 2: "Si es natural es sano"</h3>
-          <p><strong>FALSO.</strong> La naturaleza está llena de sustancias tóxicas, carcinógenos y venenos. "Natural" no es sinónimo de "saludable". Evalúa cada cosa por sus méritos individuales.</p>
-          <h3>Mito 3: "Un estudio lo demuestra todo"</h3>
-          <p><strong>FALSO.</strong> Un solo estudio, especialmente si es pequeño o de baja calidad, no demuestra nada. La ciencia se construye sobre consenso de múltiples estudios replicados. Sé escéptico ante los titulares de una sola investigación.</p>
-          <h3>Mito 4: "Funcionó para mí, funcionará para todos"</h3>
-          <p><strong>FALSO.</strong> La variabilidad individual es enorme. Genética, microbioma, historial médico, estilo de vida... lo que funciona para ti puede no funcionar para tu vecino y viceversa.</p>
-          <h3>Mito 5: "Si no veo resultados, no funciona"</h3>
-          <p><strong>FALSO.</strong> Muchos procesos beneficiosos son invisibles a corto plazo. La inflamación crónica, la mejora del microbioma o el fortalecimiento óseo no se ven, pero suceden.</p>
-          <blockquote>La alfabetización en salud es la habilidad más importante que puedes desarrollar. Pregunta siempre: ¿quién financia este estudio? ¿cuál es el tamaño de muestra? ¿es reproducible?</blockquote>
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">🧠</div>
-            <div><p><strong>Pregúntanos en Jana:</strong> Estamos sempre dispuestos a explicar qué hay detrás de cada producto de notre carta. Cafeína, azúcares, propiedades... te lo contamos todo con honestidad.</p></div>
-          </div>
-        `,
-        'PERSONAL_ESSAY': `
-          <p>Hay momentos en la vida que te obligan a parar y replantearte todo. Para mí, uno de esos momentos llegó una mañana cualquiera de otoño, con un café en la mano y la sensación de que algo no iba bien.</p>
-          <p>No era una crisis. Era una acumulación silenciosa de pequeños desaciertos: comer demasiado rápido, dormir poco, priorizar lo urgente sobre lo importante, perderme el sabor de las cosas.</p>
-          <h3>El regreso a lo esencial</h3>
-          <p>Empecé por lo más básico: prestar atención. A la comida cuando como. Al café cuando lo bebo. A las personas con las que comparto mesa. Parece obvio, pero la mayoría de nosotros comemos mientras scrollamos, hablamos mientras trabajamos, y vivimos en modo piloto automático.</p>
-          <p>La investigación sobre <em>atención plena aplicada a la alimentación</em> (mindful eating) es contundente: las personas que comer sin distracciones reportan mayor satisfacción con menos cantidad, mejor digestión y relación más sana con la comida.</p>
-          <blockquote>Comer no es solo nutrirse. Es un acto social, cultural, sensorial y político. Reducirlo a calories in/calories out es empobrecer la experiencia humana.</blockquote>
-          <h3>Lo que cambió</h3>
-          <p>Pequeñas cosas: dejar el móvil durante las comidas. Probar el café sin azúcar (¿realmente lo necesito?). Sentarme en lugar de comer de pie. Hablar de verdad con quien tengo delante.</p>
-          <p>Y algo extraño sucedió: con menos food noise, mi cabeza también se calmó. Menos ansiedad, más claridad. No es magia: es biología. Cuando tu sistema digestivo no está luchando contra el estrés, funciona mejor. Cuando comes despacio, digieres mejor. Cuando paras, escuchas mejor.</p>
-          <h3>Lo que aprendí</h3>
-          <p>${exampleTopic} no es un objetivo distal. Es un proceso. No se llega: se practica. Cada comida es una oportunidad de estar presente. Cada café, un momento de pausa. Cada mesa compartida, un acto de conexión humana.</p>
-          <div class="blog-modal-tip">
-            <div class="blog-modal-tip-icon">❤️</div>
-            <div><p><strong>Desde Jana con cariño:</strong> Cada café que servimos lleva intención. Estamos aquí para que esos pequeños momentos de pausa sean posibles. Ven cuando quieras necesiten.</p></div>
-          </div>
-        `
-      };
-
-      return contentBlocks[template.template] || contentBlocks['HOW_TO'];
-    }
-
-    // ─── RENDERING ───
-
+    /* ─── RENDERING ─── */
     function renderMenu(category = 'all') {
       const grid = document.getElementById('menuGrid');
-      const items = category === 'all'
-        ? MENU_ITEMS
-        : MENU_ITEMS.filter(i => i.category === category);
-
+      const items = category === 'all' ? MENU_ITEMS : MENU_ITEMS.filter(i => i.category === category);
       grid.innerHTML = items.map(item => `
         <div class="menu-card" data-aos="fade-up">
-          <div class="menu-card-header">
+          <div class="menu-card-top">
             <span class="menu-card-emoji">${item.emoji}</span>
             <span class="menu-card-price">${item.price}</span>
           </div>
@@ -2422,135 +1874,85 @@
           </div>` : ''}
         </div>
       `).join('');
-
-      // Re-init AOS for new items
       if (window.AOS) AOS.refresh();
     }
 
     function renderBlog(articles, filter = 'all') {
       const grid = document.getElementById('blogGrid');
-      const filtered = filter === 'all'
-        ? articles
-        : articles.filter(a => a.category === filter);
+      const filtered = filter === 'all' ? articles : articles.filter(a => a.category === filter);
+      const bgColors = { cafe: 'rgba(139,90,43,0.85)', salud: 'rgba(45,106,79,0.85)', recetas: 'rgba(231,111,81,0.85)', ibiza: 'rgba(0,119,182,0.85)' };
 
-      grid.innerHTML = filtered.map(article => {
-        const stars = article.ratingCount > 0
-          ? '★'.repeat(Math.round(article.rating)) + '☆'.repeat(5 - Math.round(article.rating))
-          : '★★★★☆';
-        const bgColors = {
-          'café': 'rgba(46,134,171,0.85)',
-          'salud': 'rgba(61,139,110,0.85)',
-          'recetas': 'rgba(198,93,59,0.85)',
-          'lifestyle': 'rgba(139,90,43,0.85)'
-        };
-        const bg = bgColors[article.category] || 'rgba(46,134,171,0.85)';
-
+      grid.innerHTML = filtered.map(a => {
+        const stars = a.ratingCount > 0 ? '★'.repeat(Math.round(a.rating)) + '☆'.repeat(5-Math.round(a.rating)) : '★★★★☆';
         return `
-          <article class="blog-card" onclick="openBlogModal('${article.id}')" data-aos="fade-up">
+          <article class="blog-card" onclick="openBlogModal('${a.id}')" data-aos="fade-up">
             <div class="blog-card-img-wrap">
-              <img class="blog-card-img" src="${article.image}" alt="${article.title}" loading="lazy" />
-              <span class="blog-card-category" style="background:${bg};color:white">
-                ${article.categoryLabel}
-              </span>
+              <img class="blog-card-img" src="${a.image}" alt="${a.title}" loading="lazy" />
+              <span class="blog-card-category" style="background:${bgColors[a.category]||'rgba(0,119,182,0.85)'};color:white">${a.categoryLabel}</span>
             </div>
             <div class="blog-card-body">
               <div class="blog-card-meta">
-                <span><i data-lucide="calendar" style="width:12px;height:12px"></i> ${formatDate(article.date)}</span>
-                <span><i data-lucide="eye" style="width:12px;height:12px"></i> ${article.views.toLocaleString()}</span>
+                <span><i data-lucide="calendar" style="width:11px;height:11px"></i> ${formatDate(a.date)}</span>
+                <span><i data-lucide="eye" style="width:11px;height:11px"></i> ${a.views.toLocaleString()}</span>
               </div>
-              <h3>${article.title}</h3>
-              <p class="blog-card-excerpt">${article.excerpt}</p>
+              <h3>${a.title}</h3>
+              <p class="blog-card-excerpt">${a.excerpt}</p>
               <div class="blog-card-footer">
-                <div class="blog-card-rating">
+                <div>
                   <span class="stars-display">${stars}</span>
-                  ${article.ratingCount > 0 ? `<span class="rating-count">(${article.ratingCount})</span>` : ''}
+                  ${a.ratingCount > 0 ? `<span class="rating-count"> (${a.ratingCount})</span>` : ''}
                 </div>
-                <span class="read-time">
-                  <i data-lucide="clock" style="width:12px;height:12px"></i> ${article.readTime} min
-                </span>
+                <span class="read-time"><i data-lucide="clock" style="width:11px;height:11px"></i> ${a.readTime} min</span>
               </div>
             </div>
-          </article>
-        `;
+          </article>`;
       }).join('');
-
       lucide.createIcons();
       if (window.AOS) AOS.refresh();
     }
 
     function updateImproverStats(articles) {
-      const total = articles.length;
-      let totalFeedback = 0;
-      let totalRatings = 0;
-      let totalRatingCount = 0;
-
+      let totalFeedback = 0, totalRatings = 0, totalRatingCount = 0;
       articles.forEach(a => {
         totalFeedback += a.helpful + a.notHelpful;
         totalRatings += a.rating * a.ratingCount;
         totalRatingCount += a.ratingCount;
       });
-
       const avgRating = totalRatingCount > 0 ? (totalRatings / totalRatingCount).toFixed(1) : '—';
-
-      document.getElementById('totalArticles').textContent = total;
+      document.getElementById('totalArticles').textContent = articles.length;
       document.getElementById('totalFeedback').textContent = totalFeedback;
       document.getElementById('avgRating').textContent = avgRating;
     }
 
-    // ─── BLOG MODAL ───
+    /* ─── MODAL ─── */
     let currentArticleId = null;
-    let currentArticles = [];
 
-    function openBlogModal(articleId, articles) {
-      if (!articles) currentArticles = loadData();
-      else currentArticles = articles;
-
-      const article = currentArticles.find(a => a.id === articleId);
+    function openBlogModal(articleId) {
+      const articles = loadData();
+      const article = articles.find(a => a.id === articleId);
       if (!article) return;
-
       currentArticleId = articleId;
-
-      // Increment views
       article.views = (article.views || 0) + 1;
-      saveData(currentArticles);
+      saveData(articles);
 
-      const stars = article.ratingCount > 0
-        ? '★'.repeat(Math.round(article.rating)) + '☆'.repeat(5 - Math.round(article.rating))
-        : '★★★★☆';
-
+      const stars = article.ratingCount > 0 ? '★'.repeat(Math.round(article.rating)) + '☆'.repeat(5-Math.round(article.rating)) : '★★★★☆';
       document.getElementById('modalHero').src = article.image;
       document.getElementById('modalHero').alt = article.title;
       document.getElementById('modalTitle').textContent = article.title;
       document.getElementById('modalMeta').innerHTML = `
-        <span><i data-lucide="calendar" style="width:14px;height:14px"></i> ${formatDate(article.date)}</span>
-        <span><i data-lucide="clock" style="width:14px;height:14px"></i> ${article.readTime} min lectura</span>
-        <span><i data-lucide="eye" style="width:14px;height:14px"></i> ${article.views.toLocaleString()} lecturas</span>
-      `;
-      document.getElementById('modalContent').innerHTML = generateArticleContent(article);
-
+        <span><i data-lucide="calendar" style="width:13px;height:13px"></i> ${formatDate(article.date)}</span>
+        <span><i data-lucide="clock" style="width:13px;height:13px"></i> ${article.readTime} min lectura</span>
+        <span><i data-lucide="eye" style="width:13px;height:13px"></i> ${article.views.toLocaleString()} lectures</span>`;
+      document.getElementById('modalContent').innerHTML = article.content;
       document.getElementById('modalStats').innerHTML = `
-        <div class="blog-stat-item">
-          <i data-lucide="thumbs-up" style="width:14px;height:14px;color:var(--palm)"></i>
-          ${article.helpful} útil
-        </div>
-        <div class="blog-stat-item">
-          <i data-lucide="star" style="width:14px;height:14px;color:var(--gold)"></i>
-          ${stars} (${article.ratingCount})
-        </div>
-        <div class="blog-stat-item">
-          <i data-lucide="layout-template" style="width:14px;height:14px;color:var(--text-muted)"></i>
-          Tipo: ${article.template || 'artículo'}
-        </div>
-      `;
+        <div class="blog-stat-item"><i data-lucide="thumbs-up" style="width:13px;height:13px;color:var(--palm)"></i> ${article.helpful} útil</div>
+        <div class="blog-stat-item"><i data-lucide="star" style="width:13px;height:13px;color:var(--gold)"></i> ${stars} (${article.ratingCount})</div>`;
 
-      // Reset feedback buttons
       document.getElementById('feedbackYes').classList.remove('selected-yes');
       document.getElementById('feedbackNo').classList.remove('selected-no');
       document.getElementById('feedbackThanks').style.display = 'none';
-
       document.getElementById('blogModal').classList.add('open');
       document.body.style.overflow = 'hidden';
-
       lucide.createIcons();
     }
 
@@ -2562,77 +1964,56 @@
 
     function submitFeedback(type) {
       if (!currentArticleId) return;
-
       const articles = loadData();
       const article = articles.find(a => a.id === currentArticleId);
       if (!article) return;
-
       if (type === 'yes') {
-        article.helpful = (article.helpful || 0) + 1;
+        article.helpful++;
         document.getElementById('feedbackYes').classList.add('selected-yes');
         document.getElementById('feedbackNo').classList.remove('selected-no');
       } else {
-        article.notHelpful = (article.notHelpful || 0) + 1;
+        article.notHelpful++;
         document.getElementById('feedbackNo').classList.add('selected-no');
         document.getElementById('feedbackYes').classList.remove('selected-yes');
       }
-
-      // Update rating estimate
       const totalVotes = article.helpful + article.notHelpful;
       if (totalVotes > 0) {
         article.rating = +(article.helpful / totalVotes * 5).toFixed(1);
         article.ratingCount = totalVotes;
       }
-
       saveData(articles);
       updateImproverStats(articles);
-
-      // Show thanks
-      const thanks = document.getElementById('feedbackThanks');
-      thanks.style.display = 'flex';
+      document.getElementById('feedbackThanks').style.display = 'flex';
       lucide.createIcons();
     }
 
-    // ─── HELPERS ───
     function formatDate(dateStr) {
-      const months = ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'];
+      const months = ['Gen', 'Feb', 'Mar', 'Abr', 'Mai', 'Jun', 'Jul', 'Ago', 'Set', 'Oct', 'Nov', 'Des'];
       const d = new Date(dateStr);
-      return `${d.getDate()} ${months[d.getMonth()]} ${d.getFullYear()}`;
+      return `${d.getDate()} ${months[d.getMonth()]}`;
     }
 
     function highlightToday() {
-      const days = ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'];
+      const days = ['Diumenge', 'Dilluns', 'Dimarts', 'Dimecres', 'Dijous', 'Divendres', 'Dissabte'];
       const today = days[new Date().getDay()];
-      const rows = document.querySelectorAll('#hoursTable tr');
-      rows.forEach(row => {
-        if (row.cells[0].textContent === today) {
-          row.classList.add('today-row');
-        }
+      document.querySelectorAll('#hoursTable tr').forEach(row => {
+        if (row.cells[0].textContent === today) row.classList.add('today-row');
       });
     }
 
     function toggleMobileMenu() {
-      const menu = document.getElementById('mobileMenu');
-      menu.classList.toggle('open');
+      document.getElementById('mobileMenu').classList.toggle('open');
     }
 
-    // ─── NAVBAR SCROLL ───
     window.addEventListener('scroll', () => {
       const navbar = document.getElementById('navbar');
       const btn = document.getElementById('backToTop');
-      if (window.scrollY > 80) {
-        navbar.classList.add('scrolled');
-      } else {
-        navbar.classList.remove('scrolled');
-      }
-      if (window.scrollY > 600) {
-        btn.classList.add('visible');
-      } else {
-        btn.classList.remove('visible');
-      }
+      if (window.scrollY > 80) { navbar.classList.add('scrolled'); }
+      else { navbar.classList.remove('scrolled'); }
+      if (window.scrollY > 600) { btn.classList.add('visible'); }
+      else { btn.classList.remove('visible'); }
     });
 
-    // ─── MENU TABS ───
     document.getElementById('menuTabs').addEventListener('click', e => {
       if (e.target.classList.contains('menu-tab')) {
         document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
@@ -2641,72 +2022,26 @@
       }
     });
 
-    // ─── BLOG FILTERS ───
     document.getElementById('blogFilters').addEventListener('click', e => {
       if (e.target.classList.contains('blog-filter')) {
         document.querySelectorAll('.blog-filter').forEach(t => t.classList.remove('active'));
         e.target.classList.add('active');
-        const articles = loadData();
-        renderBlog(articles, e.target.dataset.filter);
+        renderBlog(loadData(), e.target.dataset.filter);
       }
     });
 
-    // ─── KEYBOARD ───
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') closeBlogModal();
-    });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBlogModal(); });
 
-    // ─── INIT ───
     document.addEventListener('DOMContentLoaded', () => {
-      // AOS
-      AOS.init({
-        duration: 800,
-        easing: 'ease-out-cubic',
-        once: true,
-        offset: 80
-      });
-
-      // Lucide
+      AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
       lucide.createIcons();
-
-      // Render
       renderMenu();
       const articles = loadData();
       renderBlog(articles);
       updateImproverStats(articles);
       highlightToday();
-
-      // Nav scroll fix for initial state
-      if (window.scrollY > 80) {
-        document.getElementById('navbar').classList.add('scrolled');
-      }
+      if (window.scrollY > 80) document.getElementById('navbar').classList.add('scrolled');
     });
-  </script>
-
-  <!-- Structured Data / SEO -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CafeOrCoffeeShop",
-    "name": "Jana Cafetería",
-    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1200&q=80",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Av. d'Isidor Macabich, 54",
-      "addressLocality": "Eivissa",
-      "postalCode": "07800",
-      "addressCountry": "ES"
-    },
-    "telephone": "+34659588610",
-    "servesCuisine": "Mediterranean",
-    "priceRange": "€",
-    "openingHours": "Mo-Su 07:00-22:00",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.2",
-      "reviewCount": "4680"
-    }
-  }
   </script>
 </body>
 </html>
