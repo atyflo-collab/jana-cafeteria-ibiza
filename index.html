@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jana Cafetería — Ibiza</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --sand:      #F7F0E6;
+      --ocean:     #2E86AB;
+      --ocean-dk:  #1B4965;
+      --terracotta:#C65D3B;
+      --sunset:    #E8A87C;
+      --palm:      #3D8B6E;
+      --text:      #2C2C2C;
+      --white:     #FFFFFF;
+      --radius:     16px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--sand);
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      background:
+        linear-gradient(160deg, rgba(27,73,101,0.55) 0%, rgba(198,93,59,0.35) 100%),
+        url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 120px;
+      background: linear-gradient(transparent, var(--sand));
+    }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.35);
+      color: var(--white);
+      font-size: 0.78rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      padding: 6px 20px;
+      border-radius: 50px;
+      margin-bottom: 1.5rem;
+      z-index: 1;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 8vw, 6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.05;
+      text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+      z-index: 1;
+    }
+    .hero-script {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--sunset);
+      margin-top: 0.3rem;
+      text-shadow: 0 2px 20px rgba(0,0,0,0.25);
+      z-index: 1;
+    }
+    .hero-stars {
+      margin-top: 1.2rem;
+      font-size: 1.3rem;
+      letter-spacing: 4px;
+      z-index: 1;
+    }
+    .hero-stars span { color: #FFD700; }
+
+    .hero-cta {
+      margin-top: 2.5rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      z-index: 1;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 32px;
+      border-radius: 50px;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-primary {
+      background: var(--terracotta);
+      color: var(--white);
+    }
+    .btn-primary:hover { background: #b04e2d; transform: translateY(-2px); }
+    .btn-outline {
+      background: rgba(255,255,255,0.15);
+      color: var(--white);
+      border: 2px solid rgba(255,255,255,0.5);
+      backdrop-filter: blur(8px);
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.28); transform: translateY(-2px); }
+
+    /* ─── STATS BAR ─── */
+    .stats-bar {
+      background: var(--ocean-dk);
+      color: var(--white);
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0;
+      padding: 2rem 1rem;
+      position: relative;
+      z-index: 2;
+      margin-top: -60px;
+    }
+    .stat {
+      text-align: center;
+      padding: 1rem 3rem;
+      border-right: 1px solid rgba(255,255,255,0.15);
+    }
+    .stat:last-child { border-right: none; }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--sunset);
+    }
+    .stat-label {
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.75;
+      margin-top: 4px;
+    }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 5rem 2rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .section-tag {
+      font-size: 0.75rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 0.6rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      color: var(--ocean-dk);
+      margin-bottom: 1.5rem;
+      line-height: 1.2;
+    }
+
+    /* ─── ABOUT ─── */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .about-img {
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+    }
+    .about-text p {
+      font-size: 1.05rem;
+      line-height: 1.85;
+      color: #555;
+      margin-bottom: 1.2rem;
+    }
+    .about-text .highlight {
+      color: var(--terracotta);
+      font-weight: 700;
+    }
+
+    /* ─── MENU ─── */
+    #menu {
+      background: var(--white);
+    }
+    .menu-note {
+      text-align: center;
+      background: #FFF8E1;
+      border: 1px solid #FFE082;
+      border-radius: var(--radius);
+      padding: 1rem 1.5rem;
+      margin: 2rem auto 0;
+      max-width: 600px;
+      font-size: 0.88rem;
+      color: #6D4C00;
+    }
+
+    /* Tab navigation */
+    .menu-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 2.5rem;
+      margin-bottom: 3rem;
+    }
+    .menu-tab {
+      padding: 10px 22px;
+      border-radius: 50px;
+      border: 2px solid var(--ocean);
+      color: var(--ocean);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      background: transparent;
+      transition: all 0.25s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .menu-tab:hover, .menu-tab.active {
+      background: var(--ocean);
+      color: var(--white);
+    }
+
+    /* Full menu layout */
+    .menu-body {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 0;
+    }
+    .menu-col-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      color: var(--ocean-dk);
+      margin-bottom: 1.5rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 3px solid var(--terracotta);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      border-bottom: 1px dashed #e0d8cc;
+    }
+    .menu-item:last-child { border-bottom: none; }
+    .menu-item-info { flex: 1; }
+    .menu-item-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .menu-item-desc {
+      font-size: 0.82rem;
+      color: #999;
+      margin-top: 3px;
+      line-height: 1.5;
+    }
+    .menu-item-price {
+      font-weight: 700;
+      color: var(--terracotta);
+      font-size: 1.05rem;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .menu-divider {
+      margin: 2rem 0;
+      border: none;
+      border-top: 1px solid #e8e0d4;
+    }
+    .menu-section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--palm);
+      margin: 1.5rem 0 0.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    /* ─── INFO GRID ─── */
+    #info { background: var(--sand); }
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+    .info-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 2.5rem 2rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.3s ease;
+    }
+    .info-card:hover { transform: translateY(-4px); }
+    .info-icon {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .info-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--ocean-dk);
+      margin-bottom: 0.8rem;
+    }
+    .info-card p {
+      font-size: 0.9rem;
+      color: #666;
+      line-height: 1.7;
+    }
+    .info-card a {
+      color: var(--ocean);
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .info-card a:hover { text-decoration: underline; }
+
+    /* ─── MAP ─── */
+    #map-section {
+      background: var(--ocean-dk);
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    #map-section .section-title { color: var(--white); }
+    #map-section .section-tag { color: var(--sunset); }
+    .map-wrapper {
+      max-width: 1100px;
+      margin: 2rem auto 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    }
+    .map-wrapper iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #0f2d3d;
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    footer h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    footer p { font-size: 0.85rem; margin-top: 0.5rem; }
+    footer .socials {
+      margin-top: 1.5rem;
+      display: flex;
+      justify-content: center;
+      gap: 1.2rem;
+    }
+    footer .socials a {
+      color: var(--sunset);
+      font-size: 1.3rem;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    footer .socials a:hover { color: var(--white); }
+
+    /* ─── OPEN STATUS ─── */
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+    .status-badge.closed {
+      background: #fde8e8;
+      color: #c0392b;
+    }
+    .status-badge.open {
+      background: #e8f5e9;
+      color: #2e7d32;
+    }
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2rem; }
+      .about-img { height: 300px; }
+      .info-grid { grid-template-columns: 1fr; }
+      .stat { padding: 1rem 1.5rem; }
+      .hero-stars { font-size: 1rem; }
+      .menu-body { grid-template-columns: 1fr; }
+      .menu-tabs { gap: 0.4rem; }
+      .menu-tab { padding: 8px 16px; font-size: 0.82rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ HERO ══ -->
+  <header class="hero">
+    <div class="hero-badge">☀️ Ibiza, España</div>
+    <h1>Jana<br>Cafetería</h1>
+    <p class="hero-script">El corazón de Eivissa desde hace años</p>
+    <div class="hero-stars">
+      <span>★</span><span>★</span><span>★</span><span>★</span><span>☆</span>
+      &nbsp;4.680 reseñas en Google
+    </div>
+
+    <div class="hero-cta">
+      <a href="tel:+34659588610" class="btn btn-primary">📞 Llamar ahora</a>
+      <a href="https://maps.google.com/?q=Av.+d'Isidor+Macabich+54+07800+Eivissa" target="_blank" class="btn btn-outline">📍 Cómo llegar</a>
+      <a href="https://www.google.com/maps/place/Jana+Cafeter%C3%ADa" target="_blank" class="btn btn-outline">⭐ Ver reseñas</a>
+    </div>
+  </header>
+
+  <!-- ══ STATS ══ -->
+  <div class="stats-bar">
+    <div class="stat">
+      <div class="stat-num">4.680</div>
+      <div class="stat-label">Reseñas Google</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">1–10 €</div>
+      <div class="stat-label">Precio por persona</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">7:00</div>
+      <div class="stat-label">Apertura (lunes)</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">☕</div>
+      <div class="stat-label">Cafetería en Ibiza</div>
+    </div>
+  </div>
+
+  <!-- ══ SOBRE NOSOTROS ══ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800&q=80"
+            alt="Interior de Jana Cafetería, ambiente cálido mediterráneo"
+            class="about-img"
+          />
+        </div>
+        <div class="about-text">
+          <div class="section-tag">Nuestra historia</div>
+          <h2 class="section-title">Donde los ibicencos comienzan su día</h2>
+          <p>
+            En el corazón de <strong>Eivissa</strong>, <span class="highlight">Jana Cafetería</span> es ese lugar especial donde el aroma del café recién hecho se mezcla con la brisa mediterránea. Un rincón tranquilo en plena ciudad, perfecto para empezar la mañana con energía.
+          </p>
+          <p>
+            Con <span class="highlight">4.680 reseñas</span> en Google y una puntuación que refleja el cariño de nuestros clientes, servimos café de calidad, desayunos caseros y mucho más, cada día desde primera hora.
+          </p>
+          <p>
+            Ya seas vecino de la isla o游客 de paso, aquí siempre serás bienvenido. <span class="highlight">Ven tal como estás.</span>
+          </p>
+          <a href="tel:+34659588610" class="btn btn-primary" style="margin-top:1rem">📞 +34 659 58 86 10</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MENÚ ══ -->
+  <section id="menu">
+    <div class="container">
+
+      <div style="text-align:center">
+        <div class="section-tag">Nuestra carta</div>
+        <h2 class="section-title">Qué servimos</h2>
+        <p style="color:#777;max-width:540px;margin:0 auto;font-size:1rem">
+          Productos frescos cada día. Precisa el personal si tienes alguna alergia o intolerancia.
+        </p>
+      </div>
+
+      <div class="menu-note">
+        📋 Los precios son orientativos. Consulta la carta actualizada con el personal.
+      </div>
+
+      <!-- Tab navigation -->
+      <div class="menu-tabs">
+        <a href="#cafe" class="menu-tab active">☕ Café</a>
+        <a href="#desayunos" class="menu-tab">🥐 Desayunos</a>
+        <a href="#bocadillos" class="menu-tab">🥪 Bocadillos</a>
+        <a href="#platos" class="menu-tab">🍽️ Platos</a>
+        <a href="#bebidas" class="menu-tab">🧃 Bebidas</a>
+        <a href="#postres" class="menu-tab">🍰 Postres</a>
+      </div>
+
+      <div class="menu-body">
+
+        <!-- Columna izquierda -->
+        <div>
+          <!-- CAFÉS -->
+          <div id="cafe">
+            <div class="menu-col-title">☕ Café y Desayunos</div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café solo / Americano</div>
+                <div class="menu-item-desc">Café espresso o americano de tueste ibicenco</div>
+              </div>
+              <div class="menu-item-price">1,20 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Cortado</div>
+                <div class="menu-item-desc">Espresso con un chorrito de leche</div>
+              </div>
+              <div class="menu-item-price">1,30 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café con leche</div>
+                <div class="menu-item-desc">Mitad café, mitad leche caliente</div>
+              </div>
+              <div class="menu-item-price">1,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Capuchino</div>
+                <div class="menu-item-desc">Espresso, leche vaporizada y espuma</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Latte</div>
+                <div class="menu-item-desc">Café con abundante leche suave</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café con hielo (Iced Coffee)</div>
+                <div class="menu-item-desc">Café espresso frío con hielo</div>
+              </div>
+              <div class="menu-item-price">2,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café bombón</div>
+                <div class="menu-item-desc">Espresso con leche condensada</div>
+              </div>
+              <div class="menu-item-price">1,60 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Infusión (té / manzanilla)</div>
+                <div class="menu-item-desc">Selección de tés e infusiones</div>
+              </div>
+              <div class="menu-item-price">1,20 €</div>
+            </div>
+
+            <hr class="menu-divider" />
+
+            <!-- DESAYUNOS -->
+            <div id="desayunos">
+              <div class="menu-col-title">🥐 Desayunos</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café + tostada con tomate</div>
+                <div class="menu-item-desc">Café a elegir + tostada con tomate y aceite de oliva</div>
+              </div>
+              <div class="menu-item-price">3,20 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café + croissant</div>
+                <div class="menu-item-desc">Café a elegir + croissant tostado</div>
+              </div>
+              <div class="menu-item-price">3,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Tostada con tomate y aceite</div>
+                <div class="menu-item-desc">Pan tostado con tomate rallado y aceite de oliva virgen</div>
+              </div>
+              <div class="menu-item-price">2,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Tostada con aguacate</div>
+                <div class="menu-item-desc">Pan tostado con aguacate, sal y aceite</div>
+              </div>
+              <div class="menu-item-price">3,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Tostada con jamón serrano</div>
+                <div class="menu-item-desc">Pan tostado con jamón serrano y tomate</div>
+              </div>
+              <div class="menu-item-price">4,20 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Croissant tostado</div>
+                <div class="menu-item-desc">Croissantrecién horneado</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Tortilla francesa</div>
+                <div class="menu-item-desc">Tortilla de huevos con cebolla (2 huevos)</div>
+              </div>
+              <div class="menu-item-price">3,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Huevos revueltos con bacon</div>
+                <div class="menu-item-desc">Huevos revueltos suaves con bacon crujiente</div>
+              </div>
+              <div class="menu-item-price">4,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bollería variada</div>
+                <div class="menu-item-desc">Croissant, palmera, ensaimada</div>
+              </div>
+              <div class="menu-item-price">1,50 €</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna derecha -->
+        <div>
+          <!-- BOCADILLOS -->
+          <div id="bocadillos">
+            <div class="menu-col-title">🥪 Bocadillos y Sándwiches</div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bocadillo de jamón serrano</div>
+                <div class="menu-item-desc">Pan recién hecho con jamón serrano</div>
+              </div>
+              <div class="menu-item-price">4,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bocadillo de queso</div>
+                <div class="menu-item-desc">Pan con queso manchego o semicurado</div>
+              </div>
+              <div class="menu-item-price">3,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bocadillo mixto (jamón + queso)</div>
+                <div class="menu-item-desc">Clásico bocadillo a la plancha</div>
+              </div>
+              <div class="menu-item-price">4,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bocadillo de atún</div>
+                <div class="menu-item-desc">Pan con atún, tomate y aceitunas</div>
+              </div>
+              <div class="menu-item-price">3,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bocadillo de tortilla</div>
+                <div class="menu-item-desc">Pan con tortilla francesa</div>
+              </div>
+              <div class="menu-item-price">3,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Sándwich caliente</div>
+                <div class="menu-item-desc">Pan de molde con pollo, bacon, lechuga y salsa</div>
+              </div>
+              <div class="menu-item-price">5,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Baguette integral</div>
+                <div class="menu-item-desc">Con aguacate, huevo y salmón (opcional)</div>
+              </div>
+              <div class="menu-item-price">5,50 €</div>
+            </div>
+
+            <hr class="menu-divider" />
+
+            <!-- PLATOS -->
+            <div id="platos">
+              <div class="menu-col-title">🍽️ Platos y Picar</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Plato combinado</div>
+                <div class="menu-item-desc">Bistec, huevos fritos, patatas y ensalada</div>
+              </div>
+              <div class="menu-item-price">8,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Ensalada fresca</div>
+                <div class="menu-item-desc">Lechuga, tomate, cebolla, aceitunas y atún</div>
+              </div>
+              <div class="menu-item-price">6,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-name">Ensalada César</div>
+              <div class="menu-item-desc">Pollo, parmesano, crutones y salsa César</div>
+              <div class="menu-item-price">7,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Patatas bravas</div>
+                <div class="menu-item-desc">Patatas fritas con salsa brava y alioli</div>
+              </div>
+              <div class="menu-item-price">4,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Croquetas caseras</div>
+                <div class="menu-item-desc">6 croquetas cremosas caseras (pollo o atún)</div>
+              </div>
+              <div class="menu-item-price">5,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Café / Zumo + Fruta</div>
+                <div class="menu-item-desc">Bebida + pieza de fruta fresca del día</div>
+              </div>
+              <div class="menu-item-price">3,00 €</div>
+            </div>
+
+            <hr class="menu-divider" />
+
+            <!-- BEBIDAS -->
+            <div id="bebidas">
+              <div class="menu-col-title">🧃 Bebidas</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Zumo de naranja natural</div>
+                <div class="menu-item-desc">Zumo exprimido al momento</div>
+              </div>
+              <div class="menu-item-price">2,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Zumo de naranja + fresa</div>
+                <div class="menu-item-desc">Zumo mixto de temporada</div>
+              </div>
+              <div class="menu-item-price">3,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Batido de fresa / plátano</div>
+                <div class="menu-item-desc">Leche fría con fruta natural y helado</div>
+              </div>
+              <div class="menu-item-price">3,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Agua mineral (grande)</div>
+                <div class="menu-item-desc">Agua mineral 75cl</div>
+              </div>
+              <div class="menu-item-price">1,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Refresco (coca-cola / fanta / sprite)</div>
+                <div class="menu-item-desc">Lata 33cl</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Cerveza</div>
+                <div class="menu-item-desc">Caña (200ml) / Jarra (500ml)</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+
+            <hr class="menu-divider" />
+
+            <!-- POSTRES -->
+            <div id="postres">
+              <div class="menu-col-title">🍰 Postres Caseros</div>
+            </div>
+
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Tarta de queso casera</div>
+                <div class="menu-item-desc">Tarta casera de queso cremoso</div>
+              </div>
+              <div class="menu-item-price">3,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Bizcocho del día</div>
+                <div class="menu-item-desc">Casero y diferente cada día</div>
+              </div>
+              <div class="menu-item-price">2,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Flan casero</div>
+                <div class="menu-item-desc">Flan de huevo con caramelo</div>
+              </div>
+              <div class="menu-item-price">2,50 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Mousse de chocolate</div>
+                <div class="menu-item-desc">Cremoso mousse de chocolate negro</div>
+              </div>
+              <div class="menu-item-price">3,00 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Fruta del tiempo</div>
+                <div class="menu-item-desc">Pieza de fruta fresca de temporada</div>
+              </div>
+              <div class="menu-item-price">1,80 €</div>
+            </div>
+            <div class="menu-item">
+              <div class="menu-item-info">
+                <div class="menu-item-name">Helado (2 bolas)</div>
+                <div class="menu-item-desc">Vainilla, chocolate, fresa, pistacho</div>
+              </div>
+              <div class="menu-item-price">2,00 €</div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.menu-body -->
+    </div>
+  </section>
+
+  <!-- ══ INFO ══ -->
+  <section id="info">
+    <div class="container">
+      <div style="text-align:center">
+        <div class="section-tag">Encuéntranos</div>
+        <h2 class="section-title">Toda la información</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-icon">📍</div>
+          <h3>Dirección</h3>
+          <p>Av. d'Isidor Macabich, 54<br>07800 Eivissa<br>Illes Balears, España</p>
+          <br>
+          <a href="https://maps.google.com/?q=Av.+d'Isidor+Macabich+54+07800+Eivissa" target="_blank">Abrir en Google Maps →</a>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">🕐</div>
+          <h3>Horario</h3>
+          <p>
+            <strong>Lunes:</strong> 7:00 — ???<br>
+            Martes — Domingo<br>
+            <em>Consulta el horario actualizado<br>en Google Maps</em>
+          </p>
+          <br>
+          <a href="https://www.google.com/maps/place/Jana+Cafeter%C3%ADa" target="_blank">Ver horarios completos →</a>
+        </div>
+        <div class="info-card">
+          <div class="info-icon">📞</div>
+          <h3>Contacto</h3>
+          <p>
+            <strong>Teléfono:</strong><br>
+            <a href="tel:+34659588610">+34 659 58 86 10</a>
+          </p>
+          <br>
+          <a href="tel:+34659588610" class="btn btn-primary" style="font-size:0.85rem;padding:10px 24px">📞 Llamar ahora</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ MAPA ══ -->
+  <section id="map-section">
+    <div class="section-tag">Ubicación</div>
+    <h2 class="section-title">Encuéntranos en el centro de Eivissa</h2>
+    <div class="map-wrapper">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3128.4!2d1.4326!3d38.9067!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x129e428d1!2sAv.%20d&#39;Isidor%20Macabich%2054%2C%2007800%20Eivissa!5e0!3m2!1ses!2ses!4v1"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Jana Cafetería en el mapa"
+      ></iframe>
+    </div>
+    <br>
+    <a href="https://www.google.com/maps/place/Jana+Cafeter%C3%ADa" target="_blank" class="btn btn-outline" style="margin-top:1.5rem">
+      📍 Abrir en Google Maps
+    </a>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <h2>☀️ Jana Cafetería</h2>
+    <p>Av. d'Isidor Macabich, 54 · 07800 Eivissa · Illes Balears</p>
+    <p>+34 659 58 86 10 &nbsp;|&nbsp; 4.680 reseñas ⭐ en Google</p>
+    <div class="socials">
+      <a href="https://www.google.com/maps/place/Jana+Cafeter%C3%ADa" target="_blank" title="Google Maps">📍</a>
+      <a href="tel:+34659588610" title="Llamar">📞</a>
+    </div>
+    <br>
+    <p style="font-size:0.75rem;opacity:0.4">© 2026 Jana Cafetería · Eivissa, Ibiza</p>
+  </footer>
+
+</body>
+</html>
