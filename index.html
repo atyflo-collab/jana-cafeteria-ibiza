@@ -29,27 +29,32 @@
        VARIABLES
     ═══════════════════════════════════════════ */
     :root {
-      --sand:        #FAF3E8;
-      --sand-dk:     #EDD9C0;
-      --ocean:       #0077B6;
-      --ocean-lt:    #90E0EF;
-      --ocean-dk:    #023E8A;
-      --terracotta:  #E76F51;
-      --terracotta-lt:#F4A896;
-      --palm:        #2D6A4F;
-      --palm-lt:     #D8F3DC;
-      --gold:        #E9C46A;
-      --gold-lt:     #FFF1BD;
+      /* ── Vibra beach-club Ibiza: atardecer eléctrico ── */
+      --sand:        #FFF4EC;   /* fondo crema cálido */
+      --sand-dk:     #FCE0D0;
+      --ocean:       #00C2CB;   /* turquesa eléctrico */
+      --ocean-lt:    #72EFDD;
+      --ocean-dk:    #7209B7;   /* morado noche */
+      --terracotta:  #FF3D71;   /* rosa coral (CTA) */
+      --terracotta-lt:#FFD1DE;
+      --palm:        #06D6A0;   /* menta */
+      --palm-lt:     #C8FFEE;
+      --gold:        #FFC531;   /* sol */
+      --gold-lt:     #FFF0C2;
+      --magenta:     #FF2E93;   /* neón atardecer */
+      --sunset:      #FF7A45;   /* naranja atardecer */
       --white:       #FFFFFF;
-      --text:        #1A1A1A;
-      --text-soft:   #5A5A5A;
-      --text-muted:  #999999;
-      --shadow-sm:   0 2px 8px rgba(0,0,0,0.06);
-      --shadow-md:   0 8px 32px rgba(0,0,0,0.10);
-      --shadow-lg:   0 20px 60px rgba(0,0,0,0.15);
-      --radius-sm:   8px;
-      --radius-md:   16px;
-      --radius-lg:   24px;
+      --text:        #1B1033;   /* casi negro violáceo */
+      --text-soft:   #5B5470;
+      --text-muted:  #9A93AD;
+      --shadow-sm:   0 2px 10px rgba(114,9,183,0.08);
+      --shadow-md:   0 10px 36px rgba(114,9,183,0.14);
+      --shadow-lg:   0 24px 70px rgba(114,9,183,0.22);
+      --glow-pink:   0 8px 30px rgba(255,61,113,0.45);
+      --glow-cyan:   0 8px 30px rgba(0,194,203,0.40);
+      --radius-sm:   10px;
+      --radius-md:   18px;
+      --radius-lg:   26px;
       --radius-xl:   40px;
       --transition:  all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
       --font-display: 'Playfair Display', Georgia, serif;
@@ -59,18 +64,28 @@
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
+    /* Red de seguridad: si AOS no se inicializa, mostrar todo el contenido igualmente */
+    html.no-aos [data-aos] { opacity: 1 !important; transform: none !important; }
     
     body {
       font-family: var(--font-body);
-      background: var(--sand);
+      background:
+        radial-gradient(90% 40% at 85% 0%, rgba(255,46,147,0.06) 0%, rgba(255,46,147,0) 60%),
+        radial-gradient(80% 40% at 0% 30%, rgba(0,194,203,0.06) 0%, rgba(0,194,203,0) 60%),
+        var(--sand);
       color: var(--text);
       line-height: 1.7;
       overflow-x: hidden;
     }
 
-    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar { width: 10px; }
     ::-webkit-scrollbar-track { background: var(--sand-dk); }
-    ::-webkit-scrollbar-thumb { background: var(--ocean); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(var(--magenta), var(--ocean));
+      border-radius: 6px;
+    }
+    ::selection { background: var(--magenta); color: #fff; }
 
     /* ═══════════════════════════════════════════
        UTILITIES
@@ -105,14 +120,18 @@
       transition: var(--transition);
       white-space: nowrap;
     }
+    .btn { letter-spacing: 0.02em; text-transform: uppercase; font-size: 0.85rem; }
     .btn-primary {
-      background: linear-gradient(135deg, var(--terracotta) 0%, #c1442a 100%);
+      background: linear-gradient(120deg, var(--magenta) 0%, var(--terracotta) 45%, var(--sunset) 100%);
+      background-size: 180% 180%;
       color: white;
-      box-shadow: 0 4px 20px rgba(231,111,81,0.40);
+      box-shadow: var(--glow-pink);
+      transition: var(--transition), background-position 0.6s ease;
     }
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(231,111,81,0.50);
+      transform: translateY(-3px);
+      background-position: 100% 0;
+      box-shadow: 0 12px 40px rgba(255,46,147,0.55);
     }
     .btn-outline {
       background: rgba(255,255,255,0.15);
@@ -129,13 +148,13 @@
     }
     .btn-ghost:hover { background: rgba(255,255,255,0.35); }
     .btn-ibiza {
-      background: linear-gradient(135deg, var(--ocean) 0%, var(--ocean-dk) 100%);
+      background: linear-gradient(120deg, var(--ocean) 0%, var(--ocean-dk) 100%);
       color: white;
-      box-shadow: 0 4px 20px rgba(0,119,182,0.35);
+      box-shadow: var(--glow-cyan);
     }
     .btn-ibiza:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(0,119,182,0.50);
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(0,194,203,0.55);
     }
 
     /* ═══════════════════════════════════════════
@@ -149,6 +168,49 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      /* Atardecer beach-club de Ibiza — garantizado sin depender de ningún CDN */
+      background:
+        radial-gradient(60% 45% at 50% 78%, rgba(255,197,49,0.55) 0%, rgba(255,197,49,0) 60%),
+        linear-gradient(200deg,
+          #7209B7 0%,
+          #B5179E 26%,
+          #FF2E93 48%,
+          #FF5C5C 63%,
+          #FF7A45 74%,
+          #FFB03A 88%,
+          #FFD166 100%);
+      background-size: 100% 100%, 200% 200%;
+      animation: sunsetShift 16s ease-in-out infinite alternate;
+    }
+    @keyframes sunsetShift {
+      from { background-position: 50% 78%, 0% 30%; }
+      to   { background-position: 50% 82%, 100% 70%; }
+    }
+    /* Sol poniéndose sobre el mar */
+    .video-hero::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      bottom: 8%;
+      width: 240px; height: 240px;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(255,241,189,0.95) 0%, rgba(255,209,102,0.55) 40%, rgba(255,209,102,0) 70%);
+      border-radius: 50%;
+      z-index: 0;
+      animation: sunGlow 6s ease-in-out infinite;
+    }
+    @keyframes sunGlow {
+      0%,100% { opacity: 0.85; transform: translateX(-50%) scale(1); }
+      50%     { opacity: 1;    transform: translateX(-50%) scale(1.08); }
+    }
+    /* Reflejo del mar en la base */
+    .video-hero::after {
+      content: '';
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 26%;
+      background: linear-gradient(180deg, rgba(0,40,90,0) 0%, rgba(6,10,40,0.55) 100%);
+      z-index: 0;
     }
     .video-hero video {
       position: absolute;
@@ -161,12 +223,8 @@
     .video-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(
-        to bottom,
-        rgba(0,0,0,0.2) 0%,
-        rgba(0,60,100,0.55) 50%,
-        rgba(0,40,70,0.75) 100%
-      );
+      background:
+        radial-gradient(70% 55% at 50% 42%, rgba(27,16,51,0.10) 0%, rgba(27,16,51,0.42) 100%);
       z-index: 1;
     }
     .video-content {
@@ -180,10 +238,10 @@
 
     /* The Logo */
     .logo-main {
-      display: inline-flex;
+      display: flex;
       flex-direction: column;
       align-items: center;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
       animation: fadeInDown 1s ease both;
     }
     .logo-icon {
@@ -210,15 +268,17 @@
     .logo-script span {
       display: block;
       font-family: var(--font-display);
-      font-size: 3.2rem;
+      font-size: clamp(4rem, 11vw, 7rem);
       font-weight: 900;
       font-style: italic;
-      background: linear-gradient(135deg, #FFE8D6, #FFD166);
+      background: linear-gradient(135deg, #FFFFFF 0%, #FFF1BD 45%, #FFC531 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
-      line-height: 1.1;
-      letter-spacing: 0.02em;
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      text-shadow: 0 8px 40px rgba(255,46,147,0.35);
+      filter: drop-shadow(0 6px 24px rgba(114,9,183,0.4));
     }
 
     .hero-tagline {
@@ -480,6 +540,8 @@
       box-shadow: var(--shadow-lg);
       position: absolute;
       top: 0; left: 0;
+      background: linear-gradient(135deg, var(--magenta), var(--ocean));
+      color: transparent;
     }
     .about-img-float {
       width: 50%;
@@ -490,6 +552,8 @@
       position: absolute;
       bottom: 0; right: 0;
       border: 6px solid var(--sand);
+      background: linear-gradient(135deg, var(--gold), var(--sunset));
+      color: transparent;
     }
     .about-exp-badge {
       position: absolute;
@@ -1176,7 +1240,7 @@
       <source src="https://www.pexels.com/download/video/3243275/?fps=25.0&h=1080&w=1920" type="video/mp4" />
       <source src="https://cdn.coverr.co/videos/coverr-waves-on-the-beach-1574/1080p.mp4" type="video/mp4" />
     </video>
-    <!-- Fallback gradient if video doesn't load -->
+    <!-- Fallback gradient if video doesn’t load -->
     <div class="video-overlay"></div>
 
     <div class="video-content">
@@ -1250,7 +1314,7 @@
         <div class="feature-icon green"><i data-lucide="sun" style="width:22px;height:22px"></i></div>
         <div>
           <h4>Terraza soleada</h4>
-          <p>El millor sol d'Eivissa cada día</p>
+          <p>El millor sol d’Eivissa cada día</p>
         </div>
       </div>
       <div class="feature-item">
@@ -1263,7 +1327,7 @@
       <div class="feature-item">
         <div class="feature-icon gold"><i data-lucide="map-pin" style="width:22px;height:22px"></i></div>
         <div>
-          <h4>Centre d'Ibiza</h4>
+          <h4>Centre d’Ibiza</h4>
           <p>A 5 min del port i la Platja</p>
         </div>
       </div>
@@ -1281,14 +1345,14 @@
                alt="Café con vistas al mar" class="about-img-float" />
           <div class="about-exp-badge">
             <span class="about-exp-num">15+</span>
-            <span class="about-exp-label">Anys d'experiència</span>
+            <span class="about-exp-label">Anys d’experiència</span>
           </div>
         </div>
         <div class="about-text" data-aos="fade-left">
           <div class="section-label">La nostra història</div>
           <h2 class="section-title">Tradició ibicenca<br><em>sota el sol</em></h2>
           <p>
-            Jana Cafetería neix de l'amor per l'illa i el bon fer de la vida mediterrània. Al cor d'Eivissa, som el punt de trobada on locals i visitants comparteixen un café, un plat de tapes o un brunch davant el mar.
+            Jana Cafetería neix de l’amor per l’illa i el bon fer de la vida mediterrània. Al cor d’Eivissa, som el punt de trobada on locals i visitants comparteixen un café, un plat de tapes o un brunch davant el mar.
           </p>
           <p>
             Cada matí seleccionem el millor de cada cosa: el café dels millors orígens, el pa calent del forn del barri, la fruita del mercat de Santa Eulàlia. Perquè a Ibiza, el detall importa.
@@ -1313,10 +1377,10 @@
       <div class="menu-header" data-aos="fade-up">
         <div class="section-label" style="justify-content:center">La nostra carta</div>
         <h2 style="font-family:var(--font-display);font-size:clamp(1.8rem,3.5vw,2.8rem);font-weight:900;text-align:center">
-          Sabors d'aquí i d'avui
+          Sabors d’aquí i d’avui
         </h2>
         <p class="section-desc" style="text-align:center">
-          Cuina mediterrània amb ingredients de l'illa. Tot fet al moment, amb molt d'amor.
+          Cuina mediterrània amb ingredients de l’illa. Tot fet al moment, amb molt d’amor.
         </p>
       </div>
 
@@ -1412,7 +1476,7 @@
           <div class="testimonial-quote">"</div>
           <div class="testimonial-stars">★★★★★</div>
           <p class="testimonial-text">
-            El millor café d'Ibiza, sense cap dubte. La terrassa amb sol a les 8 del matí és perfecta. La meva parada obligatòria cada matí abans d'anar a la platja.
+            El millor café d’Ibiza, sense cap dubte. La terrassa amb sol a les 8 del matí és perfecta. La meva parada obligatòria cada matí abans d’anar a la platja.
           </p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">MP</div>
@@ -1459,10 +1523,10 @@
     <div class="container">
       <div class="contact-grid">
         <div data-aos="fade-right">
-          <div class="section-label">Vine a veure'ns</div>
+          <div class="section-label">Vine a veure’ns</div>
           <h2 class="section-title">Tota la informació</h2>
           <p style="color:var(--text-soft);margin-top:0.75rem;max-width:420px">
-            Som al centre d'Eivissa, fàcil d'arribar i a 5 minuts de la platja.
+            Som al centre d’Eivissa, fàcil d’arribar i a 5 minuts de la platja.
           </p>
           <div class="contact-info-cards">
             <div class="contact-card">
@@ -1471,7 +1535,7 @@
               </div>
               <div>
                 <h4>Adreça</h4>
-                <p>Av. d'Isidor Macabich, 54<br>07800 Eivissa, Illes Balears</p>
+                <p>Av. d’Isidor Macabich, 54<br>07800 Eivissa, Illes Balears</p>
               </div>
             </div>
             <div class="contact-card">
@@ -1539,7 +1603,7 @@
         <div class="footer-brand">
           <h3>☀️ Jana Cafetería</h3>
           <p>
-            La teva cafetería de confiança al cor d'Ibiza. Café de qualitat, menjar casolà i el millor ambient mediterrani sota el sol.
+            La teva cafetería de confiança al cor d’Ibiza. Café de qualitat, menjar casolà i el millor ambient mediterrani sota el sol.
           </p>
         </div>
         <div>
@@ -1555,7 +1619,7 @@
         <div>
           <h4>Contacte</h4>
           <ul class="footer-links">
-            <li>📍 Av. d'Isidor Macabich, 54</li>
+            <li>📍 Av. d’Isidor Macabich, 54</li>
             <li>📞 +34 659 58 86 10</li>
             <li>⏰ 7:00 — 22:00</li>
             <li>💰 1-10 € per persona</li>
@@ -1587,7 +1651,7 @@
         <h2 id="modalTitle"></h2>
         <div class="blog-modal-content" id="modalContent"></div>
         <div class="blog-feedback">
-          <p class="blog-feedback-question">T'ha resultat útil aquest article?</p>
+          <p class="blog-feedback-question">T’ha resultat útil aquest article?</p>
           <div class="feedback-buttons">
             <button class="feedback-btn" id="feedbackYes" onclick="submitFeedback('yes')">👍 Sí, molt útil</button>
             <button class="feedback-btn" id="feedbackNo" onclick="submitFeedback('no')">👎 Pot millorar</button>
@@ -1626,8 +1690,8 @@
     const INITIAL_ARTICLES = [
       {
         id: 'art_001',
-        title: 'El millor café d'Ibiza: la nostra guia per a un matí perfecte',
-        excerpt: 'Un café fet amb devotion, grains d'origen i l'aigua justa's. Descobreix per què el nostre café és diferent.',
+        title: 'El millor café d’Ibiza: la nostra guia per a un matí perfecte',
+        excerpt: 'Un café fet amb devotion, grains d’origen i l’aigua justa’s. Descobreix per què el nostre café és diferent.',
         category: 'cafe',
         categoryLabel: '☕ Café',
         readTime: 5,
@@ -1640,12 +1704,12 @@
         date: '2026-04-15',
         tags: ['café', 'Ibiza', 'matins'],
         featured: true,
-        content: `<p>A Jana Cafetería creiem que un bon café és molt més que una beguda: és un ritual. Quan els primers raigs de sol de Santa Eulàlia entren per la terrassa i et prepares per sortir cap a la platja, el primer que necessites és un café fet amb cura.</p><h3>Per què el nostre café és diferent</h3><p>Treballem amb grans d'origen únic: Etiòpia Yirgacheffe per les seves notes florals, Colòmbia Huila per la seva dolçor i Brasil per a l'espresso perfecte. Tostem nosaltres mateixos en petites tandes per preservar cada aroma.</p><blockquote>"Un bon café et pot canviar el matí. Un gran café et pot canviar el dia."</blockquote><h3>Com el preparem</h3><p>Cada dosi es pesa amb precisió (18 grams per a un espresso doble). L'aigua està a 93°C exactes. El temps d'extracció, 25 segons. Aquests detalls importen, i els nostres baristes ho saben.</p><h3>Què demanar segons el teu estat</h3><ul><li><strong>Per despertar:</strong> Espresso o ristretto</li><li><strong>Per relaxar:</strong> Café amb llet o flat white</li><li><strong>Per refrescar-te:</strong> Iced latte o freddo</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Consell Jana:</strong> Demana el "café del mati" — el nostre barista prepararà un café específicament pensat per despertar-te amb energia.</p></div>`
+        content: `<p>A Jana Cafetería creiem que un bon café és molt més que una beguda: és un ritual. Quan els primers raigs de sol de Santa Eulàlia entren per la terrassa i et prepares per sortir cap a la platja, el primer que necessites és un café fet amb cura.</p><h3>Per què el nostre café és diferent</h3><p>Treballem amb grans d’origen únic: Etiòpia Yirgacheffe per les seves notes florals, Colòmbia Huila per la seva dolçor i Brasil per a l’espresso perfecte. Tostem nosaltres mateixos en petites tandes per preservar cada aroma.</p><blockquote>"Un bon café et pot canviar el matí. Un gran café et pot canviar el dia."</blockquote><h3>Com el preparem</h3><p>Cada dosi es pesa amb precisió (18 grams per a un espresso doble). L’aigua està a 93°C exactes. El temps d’extracció, 25 segons. Aquests detalls importen, i els nostres baristes ho saben.</p><h3>Què demanar segons el teu estat</h3><ul><li><strong>Per despertar:</strong> Espresso o ristretto</li><li><strong>Per relaxar:</strong> Café amb llet o flat white</li><li><strong>Per refrescar-te:</strong> Iced latte o freddo</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Consell Jana:</strong> Demana el "café del mati" — el nostre barista prepararà un café específicament pensat per despertar-te amb energia.</p></div>`
       },
       {
         id: 'art_002',
-        title: 'Tapes d'aquí: la cuina ibicenca que has de provar',
-        excerpt: 'Patates braves, croquetes, pan tumaca... Les tapes més autèntiques de l'illa, fetes amb ingredients locals.',
+        title: 'Tapes d’aquí: la cuina ibicenca que has de provar',
+        excerpt: 'Patates braves, croquetes, pan tumaca... Les tapes més autèntiques de l’illa, fetes amb ingredients locals.',
         category: 'recetas',
         categoryLabel: '🍳 Receptes',
         readTime: 6,
@@ -1658,12 +1722,12 @@
         date: '2026-04-12',
         tags: ['tapes', 'cuina ibicenca', 'productes locals'],
         featured: true,
-        content: `<p>La tapa és molt més que menjar: és cultura. És el moment de parar, compartir i gaudir. A Eivissa, les tapes porten el segell de la terra: oli d'Alcúdia, peix de la llotja de Vila, verdures del mercat de Santa Eulàlia.</p><h3>Les nostres 5 tapes favorites</h3><h4>1. Patates braves de l'horta</h4><p>Patates del camp d'Eivissa, tallades a mà, fregides dues vegades perquè quedin cruixents per fora i tendres per dins. La salsa brava, una recepta familiar de tres generacions. Picant però sense cremar.</p><h4>2. Croquetes de pernil ibèric</h4><p>Set unitats, cremoses per dins, daurades per fora. El secret: beixamel una mica més espessa del normal, pernil ibèric de ventresca tallat a mà, i un bany d'ou i pa ratllat dues vegades.</p><h4>3. Pan amb tomàquet</h4><p>El clàssic perfecte. Pa de pagès torrat, tomàquet ramat directe de l'hort (de temporada), oli d'oliva verge extra de Mallorca i una mica de sal Maldon. Res més. I res menys.</p><h4>4. Calamars a l'estil de l'illa</h4><p>Calamars petits, nets i fregits amb massa de cigrons. Més cruixents que els calamars a l' romana tradicionals, amb un sabor més marítim.</p><h4>5. Formatge maonesa amb figues</h4><p>Formatge tendre de Maó amb figues caramel·litzades i mel de romer. Un equilibri dolç salat que captura l'essència de l'illa.</p><blockquote>"Les millors tapes no necessiten explicacions: només cal tastar-les."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🍷</div><p><strong>A Jana:</strong> Totes les nostres tapes es fan al moment. No en tenim de pre-fabricades. Venen fredes o calentes, mai respostades.</p></div>`
+        content: `<p>La tapa és molt més que menjar: és cultura. És el moment de parar, compartir i gaudir. A Eivissa, les tapes porten el segell de la terra: oli d’Alcúdia, peix de la llotja de Vila, verdures del mercat de Santa Eulàlia.</p><h3>Les nostres 5 tapes favorites</h3><h4>1. Patates braves de l’horta</h4><p>Patates del camp d’Eivissa, tallades a mà, fregides dues vegades perquè quedin cruixents per fora i tendres per dins. La salsa brava, una recepta familiar de tres generacions. Picant però sense cremar.</p><h4>2. Croquetes de pernil ibèric</h4><p>Set unitats, cremoses per dins, daurades per fora. El secret: beixamel una mica més espessa del normal, pernil ibèric de ventresca tallat a mà, i un bany d’ou i pa ratllat dues vegades.</p><h4>3. Pan amb tomàquet</h4><p>El clàssic perfecte. Pa de pagès torrat, tomàquet ramat directe de l’hort (de temporada), oli d’oliva verge extra de Mallorca i una mica de sal Maldon. Res més. I res menys.</p><h4>4. Calamars a l’estil de l’illa</h4><p>Calamars petits, nets i fregits amb massa de cigrons. Més cruixents que els calamars a l' romana tradicionals, amb un sabor més marítim.</p><h4>5. Formatge maonesa amb figues</h4><p>Formatge tendre de Maó amb figues caramel·litzades i mel de romer. Un equilibri dolç salat que captura l’essència de l’illa.</p><blockquote>"Les millors tapes no necessiten explicacions: només cal tastar-les."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🍷</div><p><strong>A Jana:</strong> Totes les nostres tapes es fan al moment. No en tenim de pre-fabricades. Venen fredes o calentes, mai respostades.</p></div>`
       },
       {
         id: 'art_003',
         title: 'Brunch a la platja: com preparar el matí perfecte a Eivissa',
-        excerpt: 'El millor brunch d'Ibiza no és en un restaurant: és sortir de casa amb café, fruita i les sandàlies correctes.',
+        excerpt: 'El millor brunch d’Ibiza no és en un restaurant: és sortir de casa amb café, fruita i les sandàlies correctes.',
         category: 'ibiza',
         categoryLabel: '🌊 Ibiza',
         readTime: 7,
@@ -1676,12 +1740,12 @@
         date: '2026-04-10',
         tags: ['brunch', 'Ibiza', 'platja', 'lifestyle'],
         featured: true,
-        content: `<p>A Eivissa, el brunch és sagrat. No és menjar: és filosofia. És llevar-se tard, sortir al carrer quan el sol ja escalfa, i trobar el teu racó de terrassa abans que els turistes.</p><h3>El brunch perfecte segons Jana</h3><p>No busquis perfecció: busca autenticitat. Un café de dos euros pres assegut a la barra compta més que un açaí de quinze euros pres caminant.</p><h3>Què incloure</h3><ul><li><strong>Un café:</strong> Obligatori. Espresso o tallat, segons el teu estat.</li><li><strong>Quelcom de pa:</strong> Tostada amb oli i sal, o croissant artesanal.</li><li><strong>Quelcom de fruita:</strong>bitlls de meló amb pernil o fruita del temps.</li><li><strong>Hidratação:</strong> Aigua amb llimona o taronja natural.</li></ul><h3>Els millors racons d'Eivissa per brunch</h3><p>1. <strong>Dalt Vila</strong> a primera hora (abans que obrin les botigues). 2. <strong>La Marina</strong> amb vistes al port. 3. <strong>Platja d'en Bossa</strong> pel matí, quan encara no hi ha vent.</p><blockquote>"A Eivissa, el temps és relatiu. Un brunch de dues hores és perfectament normal."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌅</div><p><strong>A Jana:</strong> El nostre brunch inclou café + tostada + fruita del dia per 5,90 €. Obert des de les 7 del matí perquè no et perdis el sol.</p></div>`
+        content: `<p>A Eivissa, el brunch és sagrat. No és menjar: és filosofia. És llevar-se tard, sortir al carrer quan el sol ja escalfa, i trobar el teu racó de terrassa abans que els turistes.</p><h3>El brunch perfecte segons Jana</h3><p>No busquis perfecció: busca autenticitat. Un café de dos euros pres assegut a la barra compta més que un açaí de quinze euros pres caminant.</p><h3>Què incloure</h3><ul><li><strong>Un café:</strong> Obligatori. Espresso o tallat, segons el teu estat.</li><li><strong>Quelcom de pa:</strong> Tostada amb oli i sal, o croissant artesanal.</li><li><strong>Quelcom de fruita:</strong>bitlls de meló amb pernil o fruita del temps.</li><li><strong>Hidratação:</strong> Aigua amb llimona o taronja natural.</li></ul><h3>Els millors racons d’Eivissa per brunch</h3><p>1. <strong>Dalt Vila</strong> a primera hora (abans que obrin les botigues). 2. <strong>La Marina</strong> amb vistes al port. 3. <strong>Platja d’en Bossa</strong> pel matí, quan encara no hi ha vent.</p><blockquote>"A Eivissa, el temps és relatiu. Un brunch de dues hores és perfectament normal."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌅</div><p><strong>A Jana:</strong> El nostre brunch inclou café + tostada + fruita del dia per 5,90 €. Obert des de les 7 del matí perquè no et perdis el sol.</p></div>`
       },
       {
         id: 'art_004',
-        title: 'L'art de viure bé: 7 lliçons que Eivissa t'ensenya',
-        excerpt: 'L'illa t'ensenya a viure sense presses, a valorar el que tens i a sortir a gaudir del sol quan toca. Sense excusas.',
+        title: 'L’art de viure bé: 7 lliçons que Eivissa t’ensenya',
+        excerpt: 'L’illa t’ensenya a viure sense presses, a valorar el que tens i a sortir a gaudir del sol quan toca. Sense excusas.',
         category: 'ibiza',
         categoryLabel: '🌊 Ibiza',
         readTime: 8,
@@ -1694,7 +1758,7 @@
         date: '2026-04-08',
         tags: ['Ibiza', 'lifestyle', 'benestar', 'filosofia'],
         featured: false,
-        content: `<p>Eivissa no és només una illa: és un estat mental. Quan hi vius, aprens coses que les ciutats no t'ensenyen. Després de molts anys observant la gent que ve a Jana, hem identificat 7 lliçons que Eivissa regala a qui sap escoltar.</p><h3>1. El sol no espera</h3><p> Quan fa sol, surts. Quan plou, et quedes. No guardis el plaer per "després". El sol d'avui no és el de demà.</p><h3>2. El café del matí és sagrat</h3><p>Abans de res, el café. Sense presses. Assegut. Mirant el carrer. No hi ha res tan urgent que no pugui esperar 20 minuts.</p><h3>3. Menys és més</h3><p>Una bona tapeta és millor que deu mitjanes. Una bona conversa és millor que vint missatges. Eivissa t'obliga a triar.</p><h3>4. El temps local no existeix</h3><p>A Eivissa, el temps funciona diferent. Les 8 del matí és tard. Les 3 de la matinada és d'hora. Adaptar-s'hi és llibertat.</p><h3>5. El mar ho cura tot</h3><p>No hi ha problema que sobrevisqui a una estona mirant l'horitzó. Si hi ha dubtes, platja.</p><h3>6. La música és vida</h3><p>Des de la bassa fins a la sonografia, Eivissa respira música. No ets ric si tens coses cares. Ets ric si tens bona música.</p><h3>7. Demà és un altre dia</h3><p>I si no avui, doncs demà. La pressa és el pitjor consell de la civilització occidental.</p><blockquote>"A Eivissa, la pregunta no és 'què fas?' sinó 'com estàs?'."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">❤️</div><p><strong>Des de Jana:</strong> Aquest és el nostre oferiment: un espai on aplicar totes 7 lliçons, amb bon café i millor companyia.</p></div>`
+        content: `<p>Eivissa no és només una illa: és un estat mental. Quan hi vius, aprens coses que les ciutats no t’ensenyen. Després de molts anys observant la gent que ve a Jana, hem identificat 7 lliçons que Eivissa regala a qui sap escoltar.</p><h3>1. El sol no espera</h3><p> Quan fa sol, surts. Quan plou, et quedes. No guardis el plaer per "després". El sol d’avui no és el de demà.</p><h3>2. El café del matí és sagrat</h3><p>Abans de res, el café. Sense presses. Assegut. Mirant el carrer. No hi ha res tan urgent que no pugui esperar 20 minuts.</p><h3>3. Menys és més</h3><p>Una bona tapeta és millor que deu mitjanes. Una bona conversa és millor que vint missatges. Eivissa t’obliga a triar.</p><h3>4. El temps local no existeix</h3><p>A Eivissa, el temps funciona diferent. Les 8 del matí és tard. Les 3 de la matinada és d’hora. Adaptar-s’hi és llibertat.</p><h3>5. El mar ho cura tot</h3><p>No hi ha problema que sobrevisqui a una estona mirant l’horitzó. Si hi ha dubtes, platja.</p><h3>6. La música és vida</h3><p>Des de la bassa fins a la sonografia, Eivissa respira música. No ets ric si tens coses cares. Ets ric si tens bona música.</p><h3>7. Demà és un altre dia</h3><p>I si no avui, doncs demà. La pressa és el pitjor consell de la civilització occidental.</p><blockquote>"A Eivissa, la pregunta no és 'què fas?' sinó 'com estàs?'."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">❤️</div><p><strong>Des de Jana:</strong> Aquest és el nostre oferiment: un espai on aplicar totes 7 lliçons, amb bon café i millor companyia.</p></div>`
       },
       {
         id: 'art_005',
@@ -1712,14 +1776,14 @@
         date: '2026-04-05',
         tags: ['temporada', 'productes locals', 'salut', 'sostenibilitat'],
         featured: false,
-        content: `<p>El mercat de Santa Eulàlia obre cada dimarts i dissabtes. És on comprem nosaltres. És on hauries d'anar tu. No perquè estigui de moda, sinó perquè funciona.</p><h3>Per què temporada</h3><p>Els tomàquets d'hivern han crescut en hivernacles amb llum artificial, collits abans d'estar madurs i madurats amb etilè artificial. Els tomàquets de juliol han pres el sol de l'estiu, s'han collit madurs i saben diferent. Completament diferent.</p><h3>Els nostres productes de primavera</h3><ul><li><strong>Carbassó i albergínia:</strong> Ara és el seu moment.</li><li><strong>Figues:</strong> A finals d'estiu, però en tenim de secs tot l'any.</li><li><strong>Meló i síndria:</strong> De maig a setembre.</li><li><strong>Peix blau:</strong> Sardina, seitó, verat: de maig a novembre.</li><li><strong>Herbes frescos:</strong>alfàbrega, romaní, llorer: tot l'any a l'illa.</li></ul><h3>Com saber si és de temporada</h3><p>Pregunta al venedor: "D'on és?" Si ha fet quilòmetres en avió, ja ho saps. Si t'assenyala cap al camp, endavant. A Eivissa, el camp és a 20 minuts en cotxe.</p><blockquote>"El producte de temporada és el que la terra ofereix quan toca. Res és millor que això."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌿</div><p><strong>A Jana:</strong> Canviem el nostre menú segons l'estació. Els plats de primavera no són els mateixos que els d'hivern. Això és el que ens fa diferents.</p></div>`
+        content: `<p>El mercat de Santa Eulàlia obre cada dimarts i dissabtes. És on comprem nosaltres. És on hauries d’anar tu. No perquè estigui de moda, sinó perquè funciona.</p><h3>Per què temporada</h3><p>Els tomàquets d’hivern han crescut en hivernacles amb llum artificial, collits abans d’estar madurs i madurats amb etilè artificial. Els tomàquets de juliol han pres el sol de l’estiu, s’han collit madurs i saben diferent. Completament diferent.</p><h3>Els nostres productes de primavera</h3><ul><li><strong>Carbassó i albergínia:</strong> Ara és el seu moment.</li><li><strong>Figues:</strong> A finals d’estiu, però en tenim de secs tot l’any.</li><li><strong>Meló i síndria:</strong> De maig a setembre.</li><li><strong>Peix blau:</strong> Sardina, seitó, verat: de maig a novembre.</li><li><strong>Herbes frescos:</strong>alfàbrega, romaní, llorer: tot l’any a l’illa.</li></ul><h3>Com saber si és de temporada</h3><p>Pregunta al venedor: "D’on és?" Si ha fet quilòmetres en avió, ja ho saps. Si t’assenyala cap al camp, endavant. A Eivissa, el camp és a 20 minuts en cotxe.</p><blockquote>"El producte de temporada és el que la terra ofereix quan toca. Res és millor que això."</blockquote><div class="blog-modal-tip"><div class="blog-modal-tip-icon">🌿</div><p><strong>A Jana:</strong> Canviem el nostre menú segons l’estació. Els plats de primavera no són els mateixos que els d’hivern. Això és el que ens fa diferents.</p></div>`
       }
     ];
 
     /* ─── IBIZAN MENU DATA ─── */
     const MENU_ITEMS = [
       /* CAFÉS */
-      { category: 'cafes', emoji: '☕', name: 'Espresso', desc: "Café curt i intens, l'essència de l'espresso perfecte", price: '1,20€', badge: '', badgeClass: '' },
+      { category: 'cafes', emoji: '☕', name: 'Espresso', desc: "Café curt i intens, l’essència de l’espresso perfecte", price: '1,20€', badge: '', badgeClass: '' },
       { category: 'cafes', emoji: '☕', name: 'Tallat', desc: "Espresso amb un raig de llet tèbia", price: '1,40€', badge: '', badgeClass: '' },
       { category: 'cafes', emoji: '☕', name: 'Café amb llet', desc: "Espresso amb llet escumada, suau i cremós", price: '1,80€', badge: 'Popular', badgeClass: 'tag-ocean' },
       { category: 'cafes', emoji: '☕', name: 'Cappuccino', desc: "Iguals parts espresso, llet i escuma", price: '2,00€', badge: '', badgeClass: '' },
@@ -1729,17 +1793,17 @@
       /* BRUNCH */
       { category: 'brunch', emoji: '🥐', name: 'Croissant casolà', desc: "Flaky i cruixent, fet cada matí al forn del barri", price: '1,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
       { category: 'brunch', emoji: '🍞', name: 'Pa amb tomàquet', desc: "Pa de pagès torrat + tomàquet ratllat + OOVE + sal", price: '2,80€', badge: 'Clàssic', badgeClass: 'tag-terra' },
-      { category: 'brunch', emoji: '🥑', name: 'Torrada d'alvocat', desc: "Pa integral, alvocat, oli d'oliva i sal Maldon", price: '4,50€', badge: 'Vegà', badgeClass: 'tag-palm' },
+      { category: 'brunch', emoji: '🥑', name: 'Torrada d’alvocat', desc: "Pa integral, alvocat, oli d’oliva i sal Maldon", price: '4,50€', badge: 'Vegà', badgeClass: 'tag-palm' },
       { category: 'brunch', emoji: '🍳', name: 'Brunch Jana', desc: "Café + torrada + fruita del dia", price: '5,90€', badge: '', badgeClass: '' },
-      { category: 'brunch', emoji: '🥣', name: 'Porridge amb fruits', desc: "Civet d'avena amb gerds frescos i mel de romaní", price: '4,20€', badge: 'Saludable', badgeClass: 'tag-palm' },
+      { category: 'brunch', emoji: '🥣', name: 'Porridge amb fruits', desc: "Civet d’avena amb gerds frescos i mel de romaní", price: '4,20€', badge: 'Saludable', badgeClass: 'tag-palm' },
       { category: 'brunch', emoji: '🍳', name: 'Truita camperola', desc: "2 ous, patates fregides, pebrot, ceba. Deliciós.", price: '5,50€', badge: '', badgeClass: '' },
       { category: 'brunch', emoji: '🍳', name: 'Ou ferrat amb pernil', desc: "Ou ferrat amb pernil ibèric sobre pa torrat", price: '4,80€', badge: '', badgeClass: '' },
       /* TAPES */
       { category: 'tapes', emoji: '🍟', name: 'Patates braves', desc: "Patates fregides dos cops amb salsa brava i allioli", price: '4,50€', badge: 'Popular', badgeClass: 'tag-ocean' },
       { category: 'tapes', emoji: '🍤', name: 'Croquetes de pernil', desc: "6 unitats casolanes, cremoses per dins", price: '5,00€', badge: '', badgeClass: '' },
       { category: 'tapes', emoji: '🍞', name: 'Pan tumaca', desc: "Pa de pagès torrat + tomàquet + OOVE + sal", price: '2,80€', badge: 'Clàssic', badgeClass: 'tag-terra' },
-      { category: 'tapes', emoji: '🧀', name: 'Formatge amb mel', desc: "Formatge tendre de Maó amb figues i mel", price: '7,00€', badge: 'De l'illa', badgeClass: 'tag-gold' },
-      { category: 'tapes', emoji: '🐟', name: 'Seitons amb oli', desc: "Seitons frescos de la llotja amb oli d'oliva i llimona", price: '8,50€', badge: 'De la llotja', badgeClass: 'tag-palm' },
+      { category: 'tapes', emoji: '🧀', name: 'Formatge amb mel', desc: "Formatge tendre de Maó amb figues i mel", price: '7,00€', badge: 'De l’illa', badgeClass: 'tag-gold' },
+      { category: 'tapes', emoji: '🐟', name: 'Seitons amb oli', desc: "Seitons frescos de la llotja amb oli d’oliva i llimona", price: '8,50€', badge: 'De la llotja', badgeClass: 'tag-palm' },
       { category: 'tapes', emoji: '🍄', name: 'Revoltet de bolets', desc: "Ous remenats amb bolets i formatge fresc", price: '6,50€', badge: '', badgeClass: '' },
       { category: 'tapes', emoji: '🥔', name: 'Ensaladilla russa', desc: "Patata, pastanaga, oli, tonyina, maionesa casolana", price: '4,80€', badge: '', badgeClass: '' },
       { category: 'tapes', emoji: '🍖', name: 'Montadito ibèric', desc: "Jamón ibérico de bellota sobre pa amb tomàquet", price: '5,50€', badge: '', badgeClass: '' },
@@ -1752,7 +1816,7 @@
       /* BEGUDES */
       { category: 'begudes', emoji: '🍊', name: 'Suc de taronja', desc: "Taronges exprés al moment", price: '3,00€', badge: 'Natural', badgeClass: 'tag-palm' },
       { category: 'begudes', emoji: '🥤', name: 'Suc verd detox', desc: "Poma verda, api, gingebre i llimona", price: '4,00€', badge: 'Detox', badgeClass: 'tag-palm' },
-      { category: 'begudes', emoji: '🧋', name: 'Smoothie tropical', desc: "Mango, préssec, nabiu i llet d'ametlla", price: '4,50€', badge: '', badgeClass: '' },
+      { category: 'begudes', emoji: '🧋', name: 'Smoothie tropical', desc: "Mango, préssec, nabiu i llet d’ametlla", price: '4,50€', badge: '', badgeClass: '' },
       { category: 'begudes', emoji: '🍹', name: 'Aigua de síndria', desc: 'Síndria fresca amb menta, molt refrescant', price: '3,50€', badge: 'Estiu', badgeClass: 'tag-ocean' },
       { category: 'begudes', emoji: '☕', name: 'Café torrat', desc: "Café de barrel filtrat, suau i intens", price: '2,20€', badge: 'Nou', badgeClass: 'tag-gold' },
       { category: 'begudes', emoji: '🧃', name: 'Kéfir natural', desc: "Kéfir de llet fermentat, probiòtic i fresc", price: '3,50€', badge: 'Saludable', badgeClass: 'tag-palm' },
@@ -1800,8 +1864,8 @@
       
       const titles = {
         'TOP_N_LIST': [
-          `${topicInfo.related[0]}: les 7 claus que la ciència recomana des d'Ibiza`,
-          `Els 5 [${topicInfo.related[0]}] més potents segons els experts de l'illa`,
+          `${topicInfo.related[0]}: les 7 claus que la ciència recomana des d’Ibiza`,
+          `Els 5 [${topicInfo.related[0]}] més potents segons els experts de l’illa`,
           `TOP 5: Tot el que necessites saber sobre ${topicInfo.related[0]}`,
         ],
         'HOW_TO': [
@@ -1810,9 +1874,9 @@
           `El mètode definitiu per ${topicInfo.related[0]}`,
         ],
         'PERSONAL_ESSAY': [
-          `El que ${topicInfo.related[0]} m'ha ensenyat sobre viure millor a Eivissa`,
+          `El que ${topicInfo.related[0]} m’ha ensenyat sobre viure millor a Eivissa`,
           `Reflexions: per què ${topicInfo.related[0]} importa més del que creus`,
-          `L'art de ${topicInfo.related[0]} segons el que hem après a la terrassa de Jana`,
+          `L’art de ${topicInfo.related[0]} segons el que hem après a la terrassa de Jana`,
         ],
         'SCIENCE_EXPLAINED': [
           `La ciència darrere ${topicInfo.related[0]}`,
@@ -1848,7 +1912,7 @@
         featured: false,
         template: template.template,
         tags: [topicInfo.topic, topicInfo.related[0].split(' ')[0]],
-        content: `<p>Quan parlem de ${topicInfo.related[0]} a Eivissa, no parlem només de teoria. Parlem de la vida real: del sol que t'escalfa cada matí, del café que et posa de bon humor, de la gent que passa per la terrassa i se'n va cap a la platja.</p><h3>Per què importa ${topicInfo.related[0]}</h3><p>La recerca recent demostra que petits canvis en els nostres hàbits diaris poden tenir un impacte enorme en el nostre benestar. ${topicInfo.related[0]} no és una moda: és una eina que, usada correctament, pot transformar la teva qualitat de vida.</p><blockquote>"A Eivissa aprens que el més important és senzill: sortir al sol, respirar fundo i gaudir del moment."</blockquote><h3>Com aplicar-ho al teu dia a dia</h3><ul><li><strong>Parla:</strong> Primer pas: para i escolta el teu cos.</li><li><strong>Actua:</strong> Després: un petit canvi avui és millor que res.</li><li><strong>Repeteix:</strong> La consistència és la clau. Cada matí compte.</li><li><strong>Gaudeix:</strong> No es tracta de patir, es tracta de viure millor.</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Des de Jana:</strong> Vine a veure'ns i prova el nostre café mentre penses com aplicar ${topicInfo.related[0]} a la teva vida. T'ajudarem amb molt de gust.</p></div>`
+        content: `<p>Quan parlem de ${topicInfo.related[0]} a Eivissa, no parlem només de teoria. Parlem de la vida real: del sol que t’escalfa cada matí, del café que et posa de bon humor, de la gent que passa per la terrassa i se’n va cap a la platja.</p><h3>Per què importa ${topicInfo.related[0]}</h3><p>La recerca recent demostra que petits canvis en els nostres hàbits diaris poden tenir un impacte enorme en el nostre benestar. ${topicInfo.related[0]} no és una moda: és una eina que, usada correctament, pot transformar la teva qualitat de vida.</p><blockquote>"A Eivissa aprens que el més important és senzill: sortir al sol, respirar fundo i gaudir del moment."</blockquote><h3>Com aplicar-ho al teu dia a dia</h3><ul><li><strong>Parla:</strong> Primer pas: para i escolta el teu cos.</li><li><strong>Actua:</strong> Després: un petit canvi avui és millor que res.</li><li><strong>Repeteix:</strong> La consistència és la clau. Cada matí compte.</li><li><strong>Gaudeix:</strong> No es tracta de patir, es tracta de viure millor.</li></ul><div class="blog-modal-tip"><div class="blog-modal-tip-icon">☀️</div><p><strong>Des de Jana:</strong> Vine a veure’ns i prova el nostre café mentre penses com aplicar ${topicInfo.related[0]} a la teva vida. T’ajudarem amb molt de gust.</p></div>`
       };
 
       const allArticles = [newArticle, ...articles];
@@ -1907,7 +1971,7 @@
             </div>
           </article>`;
       }).join('');
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
       if (window.AOS) AOS.refresh();
     }
 
@@ -1953,7 +2017,7 @@
       document.getElementById('feedbackThanks').style.display = 'none';
       document.getElementById('blogModal').classList.add('open');
       document.body.style.overflow = 'hidden';
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
     }
 
     function closeBlogModal(e) {
@@ -1984,7 +2048,7 @@
       saveData(articles);
       updateImproverStats(articles);
       document.getElementById('feedbackThanks').style.display = 'flex';
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
     }
 
     function formatDate(dateStr) {
@@ -2033,8 +2097,17 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBlogModal(); });
 
     document.addEventListener('DOMContentLoaded', () => {
-      AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
-      lucide.createIcons();
+      // Guardas: si algún CDN (AOS / Lucide) falla, la página NO debe quedarse en blanco.
+      try {
+        if (window.AOS) {
+          AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
+        } else {
+          document.documentElement.classList.add('no-aos');
+        }
+      } catch (e) { document.documentElement.classList.add('no-aos'); }
+
+      try { if (window.lucide) lucide.createIcons(); } catch (e) {}
+
       renderMenu();
       const articles = loadData();
       renderBlog(articles);
