@@ -59,6 +59,9 @@
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+
+    /* Red de seguridad: si AOS no se inicializa, mostrar todo el contenido igualmente */
+    html.no-aos [data-aos] { opacity: 1 !important; transform: none !important; }
     
     body {
       font-family: var(--font-body);
@@ -149,6 +152,10 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      /* Fondo Ibiza garantizado aunque el vídeo del CDN no cargue */
+      background:
+        radial-gradient(120% 80% at 50% -10%, #FFE29A 0%, rgba(255,226,154,0) 45%),
+        linear-gradient(180deg, #48CAE4 0%, #0096C7 42%, #0077B6 70%, #023E8A 100%);
     }
     .video-hero video {
       position: absolute;
@@ -180,10 +187,10 @@
 
     /* The Logo */
     .logo-main {
-      display: inline-flex;
+      display: flex;
       flex-direction: column;
       align-items: center;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2rem;
       animation: fadeInDown 1s ease both;
     }
     .logo-icon {
@@ -1907,7 +1914,7 @@
             </div>
           </article>`;
       }).join('');
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
       if (window.AOS) AOS.refresh();
     }
 
@@ -1953,7 +1960,7 @@
       document.getElementById('feedbackThanks').style.display = 'none';
       document.getElementById('blogModal').classList.add('open');
       document.body.style.overflow = 'hidden';
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
     }
 
     function closeBlogModal(e) {
@@ -1984,7 +1991,7 @@
       saveData(articles);
       updateImproverStats(articles);
       document.getElementById('feedbackThanks').style.display = 'flex';
-      lucide.createIcons();
+      window.lucide && lucide.createIcons();
     }
 
     function formatDate(dateStr) {
@@ -2033,8 +2040,17 @@
     document.addEventListener('keydown', e => { if (e.key === 'Escape') closeBlogModal(); });
 
     document.addEventListener('DOMContentLoaded', () => {
-      AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
-      lucide.createIcons();
+      // Guardas: si algún CDN (AOS / Lucide) falla, la página NO debe quedarse en blanco.
+      try {
+        if (window.AOS) {
+          AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 80 });
+        } else {
+          document.documentElement.classList.add('no-aos');
+        }
+      } catch (e) { document.documentElement.classList.add('no-aos'); }
+
+      try { if (window.lucide) lucide.createIcons(); } catch (e) {}
+
       renderMenu();
       const articles = loadData();
       renderBlog(articles);
